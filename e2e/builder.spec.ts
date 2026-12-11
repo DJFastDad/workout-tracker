@@ -1,10 +1,11 @@
 import { expect, test } from '@playwright/test';
+import { start } from './helpers';
 
 const nav = (page: import('@playwright/test').Page, name: string) =>
   page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click();
 
 test('generate a program, preview it and save it to Mine', async ({ page }) => {
-  await page.goto('/');
+  await start(page, '/');
   await nav(page, 'Programs');
   await page.getByRole('link', { name: 'Generate program' }).click();
   await page
@@ -24,14 +25,14 @@ test('generate a program, preview it and save it to Mine', async ({ page }) => {
 });
 
 test('generator works with limited equipment', async ({ page }) => {
-  await page.goto('/#/generate');
+  await start(page, '/#/generate');
   await page.getByLabel('Equipment').selectOption('home');
   await page.getByRole('button', { name: 'Generate', exact: true }).click();
   await expect(page.getByTestId('generated')).toBeVisible();
 });
 
 test('builder: create, week-by-week differences, save, edit and keep changes', async ({ page }) => {
-  await page.goto('/#/builder/new');
+  await start(page, '/#/builder/new');
   await page.getByLabel('Title', { exact: true }).fill('My Bench Block');
   await page.getByRole('button', { name: 'Add exercise' }).click();
   await page.getByRole('searchbox', { name: 'Search exercises' }).fill('barbell bench');
@@ -92,7 +93,7 @@ test('builder: create, week-by-week differences, save, edit and keep changes', a
 });
 
 test('editing a built-in program edits a copy', async ({ page }) => {
-  await page.goto('/');
+  await start(page, '/');
   await nav(page, 'Programs');
   await page.getByRole('link', { name: /Upper Lower Strength/ }).click();
   await page.getByRole('button', { name: 'Edit' }).click();

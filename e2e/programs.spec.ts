@@ -1,11 +1,12 @@
 import { expect, test } from '@playwright/test';
+import { start } from './helpers';
 import { readFileSync } from 'node:fs';
 
 const nav = (page: import('@playwright/test').Page, name: string) =>
   page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click();
 
 test('programs: filter, search, start with training maxes, export and import', async ({ page }) => {
-  await page.goto('/');
+  await start(page, '/');
   await nav(page, 'Programs');
   await expect(page.getByTestId('program-card')).toHaveCount(10);
 

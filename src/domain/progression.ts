@@ -32,6 +32,8 @@ export interface ProgressionContext {
   /** Newest session first. */
   history: PastSession[];
   lowerBody: boolean;
+  /** The user's own default step sizes in kg, when set. A rule's own increment still wins. */
+  defaultIncrements?: { upperKg?: number | null; lowerKg?: number | null };
   round: (kg: number) => number;
   /** Formats a weight change for the reason text, for example "+5 lb". */
   fmtDelta?: (kg: number) => string;
@@ -45,6 +47,8 @@ const topSets = (s: PastSession): SessionSet[] => s.sets.filter((x) => x.weightK
 
 function incrementFor(ctx: ProgressionContext): number {
   if (ctx.rule.incrementKg !== undefined) return ctx.rule.incrementKg;
+  const own = ctx.lowerBody ? ctx.defaultIncrements?.lowerKg : ctx.defaultIncrements?.upperKg;
+  if (own) return own;
   return ctx.lowerBody ? cfg.lowerIncrementKg : cfg.upperIncrementKg;
 }
 

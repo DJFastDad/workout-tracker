@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { start } from './helpers';
 
 const nav = (page: import('@playwright/test').Page, name: string) =>
   page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click();
@@ -32,7 +33,7 @@ async function logBench(page: import('@playwright/test').Page, weights: string[]
 test('progress: records, weekly report, exercise page, calendar, bodyweight, photos', async ({
   page,
 }) => {
-  await page.goto('/');
+  await start(page, '/');
   await nav(page, 'Progress');
   await expect(page.getByText('No workouts logged yet.')).toBeVisible();
 
@@ -69,13 +70,13 @@ test('progress: records, weekly report, exercise page, calendar, bodyweight, pho
 });
 
 test('bodyweight and photos', async ({ page }) => {
-  await page.goto('/#/progress/bodyweight');
+  await start(page, '/#/progress/bodyweight');
   await page.getByRole('textbox', { name: /Bodyweight \(kg\)/ }).fill('82.5');
   await page.getByRole('button', { name: 'Save' }).click();
   await expect(page.getByRole('img', { name: 'Bodyweight' })).toBeVisible();
   await expect(page.getByText('82.5 kg').first()).toBeVisible();
 
-  await page.goto('/#/progress/photos');
+  await start(page, '/#/progress/photos');
   await page.getByLabel('Choose photos').setInputFiles([
     { name: 'a.png', mimeType: 'image/png', buffer: PNG },
     { name: 'b.png', mimeType: 'image/png', buffer: PNG },
@@ -90,18 +91,18 @@ test('bodyweight and photos', async ({ page }) => {
 });
 
 test('strength score, muscle tracker and trends', async ({ page }) => {
-  await page.goto('/');
+  await start(page, '/');
   await logBench(page, ['100']);
   await page.getByRole('link', { name: /Back to Train/ }).click();
 
   // Without bodyweight there is a prompt, not a score.
-  await page.goto('/#/progress/strength');
+  await start(page, '/#/progress/strength');
   await expect(page.getByText(/Add your bodyweight/)).toBeVisible();
-  await page.goto('/#/progress/bodyweight');
+  await start(page, '/#/progress/bodyweight');
   await page.getByRole('textbox', { name: /Bodyweight \(kg\)/ }).fill('80');
   await page.getByRole('button', { name: 'Save' }).click();
 
-  await page.goto('/#/progress/strength');
+  await start(page, '/#/progress/strength');
   await expect(page.getByTestId('score-card')).toContainText('68');
   await expect(page.getByTestId('score-card')).toContainText('Advanced');
   for (const v of ['Level', 'Max', 'Balance']) {
@@ -109,7 +110,7 @@ test('strength score, muscle tracker and trends', async ({ page }) => {
   }
   await expect(page.getByText(/lowest scoring lift|at least two lifts/)).toBeVisible();
 
-  await page.goto('/#/progress/muscles');
+  await start(page, '/#/progress/muscles');
   await expect(page.getByTestId('heatmap')).toBeVisible();
   await page.getByRole('button', { name: 'Radar' }).click();
   await expect(page.getByTestId('radar')).toBeVisible();
@@ -119,6 +120,6 @@ test('strength score, muscle tracker and trends', async ({ page }) => {
   await page.getByRole('button', { name: 'Last week' }).click();
   await expect(page.getByText('No sets in this period.')).toBeVisible();
 
-  await page.goto('/#/progress/trends');
+  await start(page, '/#/progress/trends');
   await expect(page.getByRole('img', { name: /Weekly volume/ })).toBeVisible();
 });

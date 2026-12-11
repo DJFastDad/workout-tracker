@@ -6,6 +6,7 @@ import { Programs } from './features/Programs';
 import { ProgramDetail } from './features/ProgramDetail';
 import { Toast } from './components/Toast';
 import { WorkoutScreen } from './features/Workout';
+import { FirstRun } from './features/FirstRun';
 import { Builder } from './features/Builder';
 import { Generate } from './features/Generate';
 import { Progress } from './features/Progress';
@@ -17,6 +18,7 @@ import { History } from './features/progress/History';
 import { Strength } from './features/progress/Strength';
 import { Muscles } from './features/progress/Muscles';
 import { Trends } from './features/progress/Trends';
+import { YearReview } from './features/progress/YearReview';
 import { SettingsScreen } from './features/Settings';
 import { useApp } from './features/store';
 import { applyTheme } from './features/theme';
@@ -64,6 +66,16 @@ export function App() {
 
 function Shell() {
   const full = useLocation().pathname.startsWith('/workout/');
+  const firstRunDone = useApp((s) => s.settings?.firstRunDone ?? true);
+  if (!firstRunDone)
+    return (
+      <div className="app">
+        <main>
+          <FirstRun />
+        </main>
+        <Toast />
+      </div>
+    );
   return (
     <>
       <div className={`app${full ? ' full' : ''}`}>
@@ -85,6 +97,7 @@ function Shell() {
             <Route path="/progress/strength" element={<Strength />} />
             <Route path="/progress/muscles" element={<Muscles />} />
             <Route path="/progress/trends" element={<Trends />} />
+            <Route path="/progress/review" element={<YearReview />} />
             <Route path="/settings" element={<SettingsScreen />} />
           </Routes>
         </main>

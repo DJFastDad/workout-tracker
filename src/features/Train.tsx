@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { PlateSheet } from '../components/PlateSheet';
+import { backupDue, dailyDue, weeklyDue } from '../domain/reminders';
+import { dayKey, weekKey } from '../domain/weekly';
 import { Link, useNavigate } from 'react-router-dom';
 import { db } from '../data/db';
 import { getProgramDetail } from '../data/programs';
@@ -12,9 +14,42 @@ import {
 } from '../data/workouts';
 import { useApp } from './store';
 
+const dismissedKey = (k: string) => `lt-dismiss-${k}`;
+const readDismissed = (k: string): string | null => {
+  try {
+    return localStorage.getItem(dismissedKey(k));
+  } catch {
+    return null;
+  }
+};
+const BACKUP_SNOOZE_DAYS = 3;
+
 export function Train() {
   const nav = useNavigate();
   const [plates, setPlates] = useState(false);
+  const settings = useApp((st) => st.settings);
+  const [dismissed, setDismissed] = useState<Record<string, string | null>>({});
+  const dismiss = (k: string, value: string) => {
+    try {
+      localStorage.setItem(dismissedKey(k), value);
+    } catch {
+      /* private mode: the card returns next visit */
+    }
+    setDismissed((d) => ({ ...d, [k]: value }));
+  };
+  const seen = (k: string) => (k in dismissed ? dismissed[k] : readDismissed(k));
+  const hasData = useLiveQuery(async () => (await db.workouts.count()) > 0, []);
+  const trainedToday = useLiveQuery(async () => {
+    const start = new Date();
+    start.setHours(0, 0, 0, 0);
+    return (
+      (await db.workouts
+        .where('startedAt')
+        .aboveOrEqual(start.toISOString())
+        .filter((w) => w.endedAt !== null)
+        .count()) > 0
+    );
+  }, []);
   const toast = useApp((s) => s.showToast);
   const open = useLiveQuery(async () => (await getOpenWorkout()) ?? null, []);
   const runs = useLiveQuery(async () => {
@@ -55,7 +90,29 @@ export function Train() {
     }
   };
 
-  if (open === undefined || runs === undefined) return null;
+  if (open === undefined || runs === undefined || !settings) return null;
+  const now = new Date();
+  const today = dayKey(now);
+  const week = weekKey(now, settings.weekStartDay);
+  const showBackup =
+    backupDue(settings.lastBackupAt, !!hasData, now) &&
+    (() => {
+      const d = seen('backup');
+      return !d || (now.getTime() - new Date(d).getTime()) / 86400000 >= BACKUP_SNOOZE_DAYS;
+    })();
+  const showDaily =
+    dailyDue(
+      settings.reminders.dailyTime,
+      now,
+      !!trainedToday,
+      runs.some((r) => r.today),
+    ) &&
+    seen('daily') !== today &&
+    !open;
+  const showWeekly =
+    weeklyDue(settings.reminders.weeklyPreview, now, settings.weekStartDay) &&
+    seen('weekly') !== week &&
+    runs.length > 0;
   const openStarted = open ? new Date(open.startedAt) : null;
 
   return (
@@ -72,6 +129,53 @@ export function Train() {
           <Link className="btn primary" to={`/workout/${open.id}`}>
             Resume workout
           </Link>
+        </div>
+      )}
+
+      {showDaily && (
+        <div className="banner" data-testid="daily-reminder">
+          <strong>Workout today</strong>
+          <p className="muted">
+            {runs
+              .filter((r) => r.today)
+              .map((r) => `${r.detail.program.title}: ${r.today?.day.name}`)
+              .join(', ')}
+          </p>
+          <button className="link" onClick={() => dismiss('daily', today)}>
+            Dismiss
+          </button>
+        </div>
+      )}
+
+      {showWeekly && (
+        <div className="banner" data-testid="weekly-preview">
+          <strong>This week</strong>
+          {runs.map((r) => (
+            <p className="muted" key={r.up.id}>
+              {r.detail.program.title}: {r.weekDays.map((d) => d.day.name).join(', ')}
+            </p>
+          ))}
+          <button className="link" onClick={() => dismiss('weekly', week)}>
+            Dismiss
+          </button>
+        </div>
+      )}
+
+      {showBackup && (
+        <div className="banner" data-testid="backup-reminder">
+          <strong>Back up your data</strong>
+          <p className="muted">
+            {settings.lastBackupAt
+              ? 'It has been a while since your last backup.'
+              : 'You have not made a backup yet.'}{' '}
+            Your workouts live only on this device.
+          </p>
+          <Link className="btn" to="/settings">
+            Open backup
+          </Link>{' '}
+          <button className="link" onClick={() => dismiss('backup', now.toISOString())}>
+            Later
+          </button>
         </div>
       )}
 

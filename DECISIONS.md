@@ -98,3 +98,14 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - **Editing a built-in program edits a copy** ("Copy of ...") so the bundled programs stay as shipped. Your own, imported and generated programs are edited in place and keep their favorite, rating and notes. Programs you already started keep running from their own copy, so editing does not change a run in progress.
 - **Drag to reorder** is not built. Reordering uses up and down buttons everywhere, which the spec lists as the accessible alternative. Dragging would be a nice addition on a touch screen. This is a deliberate gap, listed in the final report.
 - **The generator** is the M2 pure generator, now with a screen: goal, experience, days (2 to 6), session minutes, equipment, weeks, and exercises to avoid. It never contacts anything; it shows any constraint it had to relax as notes before you save.
+
+## M10: backup, settings, reminders, share images, year in review
+
+- **Reminders are in-app cards only.** A Home Screen web app on iPhone cannot schedule notifications or run in the background, so the backup, daily and weekly-preview reminders show as cards on the Train screen when the app is opened. Backup reminder default: 14 days, snooze 3 days (config).
+- **Restore has two modes.** Merge adds rows whose ids are not present and keeps your current settings. Replace everything downloads a safety backup first, clears, then writes everything in one transaction, so a bad file leaves data untouched. Derived records are rebuilt only after a merge.
+- **CSV** has `weight_kg` and `weight_display` (a plain number in your unit) so it opens cleanly in a spreadsheet. Cells starting with `= + - @` get an apostrophe prefix to stop formula injection.
+- **Coach marks:** at most three tips in a workout, shown one at a time, each waits for the thing it explains. Skip tips ends them for good (stored in localStorage).
+- **First run** is one screen (units, sex, birth year, bodyweight), all optional.
+- **Number fields** clamp to their range when you leave the field, not while typing, so typing 1985 into a year works.
+- **Share images** are drawn on a canvas on the device and saved or shared as PNG. Nothing is uploaded. Layout is simple on purpose; the look is a decision you may want to change.
+- **Year in review** counts finished workouts and working sets only. "Streak" means consecutive calendar weeks with at least one workout (a daily streak would be near zero for most lifters). Biggest records rank by best estimated 1RM per exercise across the year.

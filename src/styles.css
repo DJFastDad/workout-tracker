@@ -954,3 +954,25 @@ table.wt input.num {
   border-top: 1px solid var(--border);
   padding: 8px 0;
 }
+.seg-one[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: transparent;
+  font-weight: 600;
+}
+
+.swipe {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+}
+.swipe-card {
+  flex: 0 0 88%;
+  scroll-snap-align: center;
+}
+ol.plain {
+  padding-left: 20px;
+  margin: 8px 0;
+}

@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { renderShareCard, type ShareCard } from '../lib/shareImage';
+import { saveFile, slug } from '../lib/files';
 import { useLiveQuery } from 'dexie-react-hooks';
 import {
   addWarmups,
@@ -32,6 +34,7 @@ import { originalProgramId, setRating, startNextCycle } from '../data/programs';
 import { useApp, useUnit } from './store';
 import { Sheet } from '../components/Sheet';
 import { PlateSheet } from '../components/PlateSheet';
+import { CoachMark } from '../components/CoachMark';
 import { RestBar } from '../components/RestBar';
 import { useRest, unlockAudio } from './rest';
 import { useWakeLock } from './useWakeLock';
@@ -117,11 +120,19 @@ export function WorkoutScreen() {
   const [confirmFinish, setConfirmFinish] = useState(false);
   const [notesFor, setNotesFor] = useState<string | null>(null);
   const [prLine, setPrLine] = useState<string | null>(null);
+  const shareImage = async (card: ShareCard, name: string) => {
+    try {
+      await saveFile(`lifting-${name}.png`, await renderShareCard(card), 'image/png');
+    } catch (e) {
+      fail(e);
+    }
+  };
   const [finished, setFinished] = useState<FinishResult | null>(null);
 
   const ended = view?.workout.endedAt != null;
   const startRest = useRest((r) => r.start);
   const stopRest = useRest((r) => r.stop);
+  const restActive = useRest((r) => r.endsAt !== null);
   const [plateFor, setPlateFor] = useState<number | null>(null);
   useWakeLock(view !== undefined && view !== null && !ended);
   useEffect(() => {
@@ -244,9 +255,21 @@ export function WorkoutScreen() {
         )}
       </header>
 
+      {!ended && (
+        <CoachMark
+          ready={[true, restActive, cards.some((c) => c.sets.some((x) => x.completedAt !== null))]}
+        />
+      )}
+
       {prLine && (
         <div className="banner pr" role="status" data-testid="pr-banner">
           <span>🏆 {prLine}</span>
+          <button
+            className="link"
+            onClick={() => void shareImage({ eyebrow: 'New record', title: prLine }, 'record')}
+          >
+            Save image
+          </button>
           <button className="link" onClick={() => setPrLine(null)}>
             Dismiss
           </button>
@@ -274,6 +297,25 @@ export function WorkoutScreen() {
               {summary.prs}
             </div>
           </div>
+          <button
+            onClick={() =>
+              void shareImage(
+                {
+                  eyebrow: 'Workout done',
+                  title: view?.workout.name ?? 'Workout',
+                  stats: [
+                    { label: 'Time', value: `${summary.durationMin} min` },
+                    { label: 'Sets', value: String(summary.sets) },
+                    { label: 'Volume', value: formatWeight(summary.volumeKg, unit) },
+                    { label: 'Records', value: String(summary.prs) },
+                  ],
+                },
+                slug(view?.workout.name ?? 'workout'),
+              )
+            }
+          >
+            Save share image
+          </button>
         </div>
       )}
 

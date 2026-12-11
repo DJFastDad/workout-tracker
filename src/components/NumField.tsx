@@ -10,7 +10,7 @@ interface Props {
   className?: string;
 }
 
-/** Number input that lets you clear and retype. Empty means null. Out-of-range values are clamped. */
+/** Number input that lets you clear and retype. Empty means null. Out-of-range values are clamped when you leave the field. */
 export function NumField({
   value,
   onChange,
@@ -20,6 +20,10 @@ export function NumField({
   max = 9999,
   className = 'num',
 }: Props) {
+  const parse = (t: string): number | null => {
+    const n = decimal ? parseFloat(t.replace(',', '.')) : parseInt(t, 10);
+    return Number.isNaN(n) ? null : n;
+  };
   const shown = value === null ? '' : String(value);
   const [text, setText] = useState(shown);
   const [synced, setSynced] = useState(shown);
@@ -35,10 +39,17 @@ export function NumField({
       value={text}
       onChange={(e) => {
         setText(e.target.value);
-        const n = decimal
-          ? parseFloat(e.target.value.replace(',', '.'))
-          : parseInt(e.target.value, 10);
-        onChange(Number.isNaN(n) ? null : Math.min(max, Math.max(min, n)));
+        const n = parse(e.target.value);
+        if (n === null) onChange(null);
+        // Half-typed values such as "1" on the way to "1985" are not sent until they are in range.
+        else if (n >= min && n <= max) onChange(n);
+      }}
+      onBlur={() => {
+        const n = parse(text);
+        if (n === null) return;
+        const clamped = Math.min(max, Math.max(min, n));
+        setText(String(clamped));
+        if (clamped !== n || clamped !== value) onChange(clamped);
       }}
     />
   );

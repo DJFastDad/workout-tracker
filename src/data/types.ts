@@ -28,6 +28,9 @@ export interface Settings extends BaseRecord {
   largeText: boolean;
   restSound: boolean;
   restVibrate: boolean;
+  /** Auto progression and next-cycle step sizes in kg. Unset means use the defaults in config. */
+  incrementUpperKg?: number | null;
+  incrementLowerKg?: number | null;
   firstRunDone: boolean;
   seedVersion: number;
 }

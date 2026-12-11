@@ -168,6 +168,10 @@ export async function startWorkoutFromProgram(userProgramId: string): Promise<st
         },
         history,
         lowerBody: LOWER.has(exercise.movementPattern),
+        defaultIncrements: {
+          upperKg: settings.incrementUpperKg,
+          lowerKg: settings.incrementLowerKg,
+        },
         round: (kg) => roundForEquipment(kg, ctx),
       });
       if (s) {

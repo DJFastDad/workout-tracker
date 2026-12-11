@@ -1,5 +1,5 @@
 import { db } from './db';
-import { cloneProgram, insertProgramTree, replaceProgramTree } from './repo';
+import { cloneProgram, insertProgramTree, replaceProgramTree, settingsRepo } from './repo';
 import { phaseProblems } from '../domain/builder';
 import { nowIso } from './ids';
 import { validateProgramTree } from './validate';
@@ -350,13 +350,14 @@ export async function originalProgramId(programId: string): Promise<string> {
 export async function startNextCycle(userProgramId: string): Promise<string> {
   const up = await db.userPrograms.get(userProgramId);
   if (!up) throw new Error('Program run not found');
+  const settings = await settingsRepo.get();
   const bumped: Record<string, number> = {};
   for (const [exerciseId, kg] of Object.entries(up.trainingMaxes)) {
     const ex = await db.exercises.get(exerciseId);
     const bump =
       ex && LOWER_PATTERNS.has(ex.movementPattern)
-        ? programFinish.lowerBumpKg
-        : programFinish.upperBumpKg;
+        ? (settings.incrementLowerKg ?? programFinish.lowerBumpKg)
+        : (settings.incrementUpperKg ?? programFinish.upperBumpKg);
     bumped[exerciseId] = kg + bump;
   }
   return startProgram(await originalProgramId(up.programId), bumped);

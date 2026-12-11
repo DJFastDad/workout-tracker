@@ -1,7 +1,8 @@
 import { expect, test } from '@playwright/test';
+import { start } from './helpers';
 
 test('shell loads, seeds once, and reloads offline', async ({ page, context }) => {
-  await page.goto('/');
+  await start(page, '/');
   await expect(page.getByTestId('train-empty')).toBeVisible();
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;

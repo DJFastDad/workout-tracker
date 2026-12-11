@@ -164,3 +164,15 @@ export const builder = {
   defaultRestSec: 90,
   defaultMinutes: 60,
 };
+
+/** Share images and the Year in Review. */
+export const share = {
+  widthPx: 1080,
+  heightPx: 1350,
+  topLifts: 5,
+  biggestPrs: 5,
+  accent: '#2f6df6',
+  background: '#0f1115',
+  text: '#f4f5f7',
+  muted: '#9aa1ad',
+} as const;

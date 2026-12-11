@@ -17,5 +17,5 @@ Resume here in a fresh session. Re-read the matching spec section at the start o
 - [x] 7. Progress: PR board, weekly report, history calendar, bodyweight, photos, exercise records and charts
 - [x] 8. Scores and analytics: Strength Score (4 views), Muscle Tracker (heatmap, radar, table), Training Trends, auto progression wired in
 - [x] 9. Builder (plan view, week-by-week table, phases, duplicate week and day, reorder, progression rules) and generator screen
-- [ ] 10. Backup, CSV, settings, reminders, share images, year in review
+- [x] 10. Backup, CSV, settings, reminders, share images, year in review (16 e2e, 235 unit)
 - [ ] 11. Polish, README, final end-to-end online and offline

@@ -1,10 +1,11 @@
 import { expect, test } from '@playwright/test';
+import { start } from './helpers';
 
 const nav = (page: import('@playwright/test').Page, name: string) =>
   page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click();
 
 async function startProgram(page: import('@playwright/test').Page) {
-  await page.goto('/');
+  await start(page, '/');
   await nav(page, 'Programs');
   await page.getByRole('link', { name: /Upper Lower Strength/ }).click();
   await page.getByRole('button', { name: 'Start Program' }).click();
@@ -47,7 +48,7 @@ test('log a program workout, survive a reload, finish and advance', async ({ pag
 });
 
 test('quick workout: zero weight is blocked, swap and discard work', async ({ page }) => {
-  await page.goto('/');
+  await start(page, '/');
   await page.getByTestId('quick-workout').click();
   await page.getByRole('button', { name: 'Add exercise' }).click();
   await page.getByRole('searchbox', { name: 'Search exercises' }).fill('barbell bench');
@@ -78,7 +79,7 @@ test('quick workout: zero weight is blocked, swap and discard work', async ({ pa
 });
 
 test('rest timer starts after a set, plate calculator and warm-ups work', async ({ page }) => {
-  await page.goto('/');
+  await start(page, '/');
   await page.getByTestId('quick-workout').click();
   await page.getByRole('button', { name: 'Add exercise' }).click();
   await page.getByRole('searchbox', { name: 'Search exercises' }).fill('barbell bench');
@@ -102,6 +103,6 @@ test('rest timer starts after a set, plate calculator and warm-ups work', async 
   await card.getByRole('button', { name: 'Complete set 1' }).click();
   await expect(page.getByTestId('rest-bar')).toBeVisible();
   await page.getByRole('button', { name: 'Add 15 seconds' }).click();
-  await page.getByRole('button', { name: 'Skip' }).click();
+  await page.getByTestId('rest-bar').getByRole('button', { name: 'Skip' }).click();
   await expect(page.getByTestId('rest-bar')).toHaveCount(0);
 });

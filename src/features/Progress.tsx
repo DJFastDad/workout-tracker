@@ -156,6 +156,10 @@ export function Progress() {
           <span>Training trends</span>
           <span>›</span>
         </Link>
+        <Link className="navrow" to="/progress/review">
+          <span>Year in review</span>
+          <span>›</span>
+        </Link>
         <Link className="navrow" to="/progress/exercises">
           <span>Exercises, records and charts</span>
           <span>›</span>
