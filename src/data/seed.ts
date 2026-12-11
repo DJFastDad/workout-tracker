@@ -27,9 +27,9 @@ export async function loadSeed(bundle: SeedBundle): Promise<boolean> {
     [db.settings, db.exercises, db.programs, db.programDays, db.programExercises, db.programSets],
     async () => {
       if (newEx.length) await db.exercises.bulkAdd(newEx);
-      for (const tree of bundle.programs) {
+      for (const [i, tree] of bundle.programs.entries()) {
         if (tree.seedKey && existingPr.has(tree.seedKey)) continue;
-        await insertProgramTree(tree, 'seed');
+        await insertProgramTree(tree, 'seed', { seedOrder: i });
       }
       await settingsRepo.update({ seedVersion: bundle.version });
     },

@@ -4,6 +4,8 @@ import type { Settings } from '../data/types';
 import type { StorageStatus } from '../data/storage';
 
 interface AppState {
+  toast: string | null;
+  showToast: (message: string) => void;
   settings: Settings | null;
   storage: StorageStatus;
   setSettings: (s: Settings) => void;
@@ -11,7 +13,15 @@ interface AppState {
   patchSettings: (p: Partial<Settings>) => Promise<void>;
 }
 
+let toastTimer: ReturnType<typeof setTimeout> | undefined;
+
 export const useApp = create<AppState>((set) => ({
+  toast: null,
+  showToast: (message) => {
+    clearTimeout(toastTimer);
+    set({ toast: message });
+    toastTimer = setTimeout(() => set({ toast: null }), 3500);
+  },
   settings: null,
   storage: 'unsupported',
   setSettings: (settings) => set({ settings }),
@@ -21,3 +31,5 @@ export const useApp = create<AppState>((set) => ({
     set({ settings: next });
   },
 }));
+
+export const useUnit = (): 'kg' | 'lb' => useApp((s) => s.settings?.unit ?? 'kg');

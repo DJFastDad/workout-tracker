@@ -68,6 +68,8 @@ export interface Program extends BaseRecord {
   userRating: number | null;
   notes: string;
   seedKey?: string;
+  /** Position in the bundled seed list, for the Recommended sort. */
+  seedOrder?: number;
   phases?: { name: string; startWeek: number; endWeek: number }[];
 }
 
@@ -148,7 +150,8 @@ export type RecordType = 'bestSet' | 'e1rm' | 'maxSetVolume' | 'repsAtN';
 export interface PersonalRecord extends BaseRecord {
   exerciseId: string;
   recordType: RecordType;
-  repCount: number | null;
+  /** 0 when the record type has no rep count; IndexedDB cannot index null. */
+  repCount: number;
   valueKg: number;
   loggedSetId: string;
   achievedAt: string;

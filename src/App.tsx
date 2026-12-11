@@ -3,6 +3,8 @@ import { HashRouter, Route, Routes } from 'react-router-dom';
 import { TabBar } from './components/TabBar';
 import { Train } from './features/Train';
 import { Programs } from './features/Programs';
+import { ProgramDetail } from './features/ProgramDetail';
+import { Toast } from './components/Toast';
 import { Progress } from './features/Progress';
 import { SettingsScreen } from './features/Settings';
 import { useApp } from './features/store';
@@ -49,11 +51,13 @@ export function App() {
           <Routes>
             <Route path="/" element={<Train />} />
             <Route path="/programs" element={<Programs />} />
+            <Route path="/programs/:id" element={<ProgramDetail />} />
             <Route path="/progress" element={<Progress />} />
             <Route path="/settings" element={<SettingsScreen />} />
           </Routes>
         </main>
         <TabBar />
+        <Toast />
       </div>
     </HashRouter>
   );

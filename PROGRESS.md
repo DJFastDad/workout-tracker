@@ -8,7 +8,9 @@ Resume here in a fresh session. Re-read the matching spec section at the start o
 - [x] 2. Pure domain logic with tests: 102 unit tests pass, `src/domain` coverage 97.5% statements, 89.8% branches
   - e1RM, volume, units, plates, roundToLoadable, percent loads, warm-ups, progression (4 rules), PR records, muscle sets, weekly report and streak, Strength Score, generator (720-combination table test)
 - [x] 3. Seed content and schema validation: 162 exercises, 10 programs, standards; 117 unit tests pass; e2e shows 10 programs
-- [ ] 4. Programs: library, filters, detail, start with training maxes, import/export
+- [x] 4. Programs: library, filters, detail, start with training maxes, import/export
+  - 145 unit tests, 2 e2e flows pass (filter chips, search, start with training maxes, export, import, bad file, favorites)
+  - Edit, New and Generate buttons arrive with milestone 9
 - [ ] 5. Workout logger
 - [ ] 6. Tools: rest timer, wake lock, plates, warm-ups
 - [ ] 7. Progress: PRs, weekly report, calendar, bodyweight, photos, records

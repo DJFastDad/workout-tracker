@@ -58,6 +58,7 @@ export const programRepo = {
 export async function insertProgramTree(
   tree: ProgramTree,
   origin: Program['origin'],
+  extra: Partial<Program> = {},
 ): Promise<string> {
   const exercises = await db.exercises.toArray();
   const bySeed = new Map(
@@ -81,6 +82,7 @@ export async function insertProgramTree(
     notes: '',
     seedKey: tree.seedKey,
     phases: tree.phases,
+    ...extra,
   };
 
   const newExercises: Exercise[] = [];
@@ -100,13 +102,16 @@ export async function insertProgramTree(
     day.exercises.forEach((ex, order) => {
       let exerciseId = bySeed.get(ex.exercise) ?? byName.get(ex.exercise.toLowerCase());
       if (!exerciseId) {
+        const def = tree.customExercises?.find(
+          (c) => c.name.toLowerCase() === ex.exercise.toLowerCase(),
+        );
         const custom: Exercise = {
           ...stamp({}),
           name: ex.exercise,
-          primaryMuscles: [],
-          secondaryMuscles: [],
-          equipment: 'bodyweight',
-          movementPattern: 'isolation_upper',
+          primaryMuscles: def?.primaryMuscles ?? [],
+          secondaryMuscles: def?.secondaryMuscles ?? [],
+          equipment: def?.equipment ?? 'bodyweight',
+          movementPattern: def?.movementPattern ?? 'isolation_upper',
           strengthLift: null,
           instructions: '',
           isCustom: true,

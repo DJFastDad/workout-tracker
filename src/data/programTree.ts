@@ -30,6 +30,15 @@ export interface TreeDay {
   exercises: TreeExercise[];
 }
 
+/** Definition of a user-made exercise carried inside an exported program. */
+export interface ExerciseDef {
+  name: string;
+  primaryMuscles: string[];
+  secondaryMuscles: string[];
+  equipment: string;
+  movementPattern: string;
+}
+
 export interface ProgramTree {
   schemaVersion: number;
   seedKey?: string;
@@ -40,5 +49,6 @@ export interface ProgramTree {
   equipmentTags: string[];
   minutesPerWorkout: number;
   phases?: { name: string; startWeek: number; endWeek: number }[];
+  customExercises?: ExerciseDef[];
   days: TreeDay[];
 }

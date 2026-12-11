@@ -36,3 +36,11 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - Equipment tags used for filtering: full_gym, garage_gym, dumbbell_only, at_home.
 - Exercises tagged for Strength Score: back and front squat (squat), conventional and sumo deadlift (deadlift), barbell bench press (bench), standing overhead press (ohp), pull-up, chin-up, weighted pull-up and barbell row (pull).
 - Bodyweight exercises (pull-ups, dips): the logger stores the added weight in `weightKg`, and records and e1RM use bodyweight plus added weight. This is wired up in Milestone 5.
+
+## Milestone 4
+- `personalRecords.repCount` is stored as 0 (not null) when a record type has no rep count, because IndexedDB cannot index null in the compound index.
+- Deleting a seed program is always a soft delete, so a later seed update cannot bring it back. Deleting a user program with history is soft; an unused one is hard-deleted with its days, exercises and sets.
+- Segments: Library = seed and imported programs, Mine = created or generated, Saved = favorites.
+- Search matches the start of any word in the title. Chips and the filters sheet share one filter state.
+- Exported programs carry definitions of custom exercises so they import on a fresh install.
+- Starting a program with percent-based sets asks for every referenced lift's training max. Suggestions come from the best recorded e1RM times 0.9.
