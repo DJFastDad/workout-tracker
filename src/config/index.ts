@@ -14,7 +14,9 @@ export const defaults = {
   theme: 'system' as 'light' | 'dark' | 'system',
 };
 
-export const seedVersion = 2;
+export const seedVersion = 3;
+/** Seed programs replaced by a corrected version: hidden on the next seed load, history kept. */
+export const retiredSeedPrograms = ['program-bodybuilding-transformation-beginner'];
 export const dbName = 'lifting-tracker';
 export const schemaVersion = 1;
 

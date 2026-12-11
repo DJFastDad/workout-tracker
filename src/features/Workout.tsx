@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { renderShareCard, type ShareCard } from '../lib/shareImage';
 import { saveFile, slug } from '../lib/files';
@@ -51,6 +51,14 @@ import {
 import { clock } from '../domain/format';
 import { displayWeight, formatWeight } from '../domain/units';
 import type { Exercise, LoggedSet } from '../data/types';
+
+function targetText(s: LoggedSet): string {
+  if (s.targetRepsMin === undefined || s.setType === 'warmup') return '';
+  const max = s.targetRepsMax ?? s.targetRepsMin;
+  const reps = max === s.targetRepsMin ? `${max}` : `${s.targetRepsMin}-${max}`;
+  const rpe = s.targetRpe != null ? `, RPE ${s.targetRpe}` : '';
+  return `Target: ${reps} reps${rpe}${s.setType === 'failure' ? ', take to failure' : ''}`;
+}
 
 const RPE_OPTIONS = [6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10];
 const TYPE_NAME = { warmup: 'Warm-up', working: 'Working', drop: 'Drop set', failure: 'Failure' };
@@ -580,57 +588,63 @@ function ExerciseCard({
         const p = previousFor(previous, types, i);
         const done = s.completedAt !== null;
         return (
-          <div
-            key={s.id}
-            className={`set-row${done ? ' done' : ''}${activeId === s.id ? ' active' : ''}`}
-            data-testid="set-row"
-          >
-            <button
-              className={`set-type t-${s.setType}`}
-              aria-label={`Set ${i + 1}, ${TYPE_NAME[s.setType]}. Tap to change type`}
-              onClick={() => updateSet(s.id, { setType: nextSetType(s.setType) })}
+          <Fragment key={s.id}>
+            <div
+              className={`set-row${done ? ' done' : ''}${activeId === s.id ? ' active' : ''}`}
+              data-testid="set-row"
             >
-              {labels[i]}
-            </button>
-            <span className="prev muted">
-              {p ? `${displayWeight(p.weightKg, unit)} x ${p.reps}` : '-'}
-            </span>
-            <WeightInput
-              valueKg={s.weightKg}
-              unit={unit}
-              label={`Set ${i + 1} weight`}
-              onChangeKg={(kg) => updateSet(s.id, { weightKg: kg ?? 0 })}
-            />
-            <IntInput
-              value={s.reps}
-              label={`Set ${i + 1} reps`}
-              onChange={(n) => updateSet(s.id, { reps: n })}
-            />
-            <select
-              className="rpe"
-              aria-label={`Set ${i + 1} RPE`}
-              value={s.rpe ?? ''}
-              onChange={(e) => {
-                const v = e.target.value === '' ? null : Number(e.target.value);
-                updateSet(s.id, { rpe: v, rir: v === null ? null : Math.max(0, 10 - v) });
-              }}
-            >
-              <option value="">-</option>
-              {RPE_OPTIONS.map((r) => (
-                <option key={r} value={r}>
-                  {r}
-                </option>
-              ))}
-            </select>
-            <button
-              className={`check${done ? ' on' : ''}`}
-              aria-label={done ? `Undo set ${i + 1}` : `Complete set ${i + 1}`}
-              aria-pressed={done}
-              onClick={() => onToggle(s)}
-            >
-              ✓
-            </button>
-          </div>
+              <button
+                className={`set-type t-${s.setType}`}
+                aria-label={`Set ${i + 1}, ${TYPE_NAME[s.setType]}. Tap to change type`}
+                onClick={() => updateSet(s.id, { setType: nextSetType(s.setType) })}
+              >
+                {labels[i]}
+              </button>
+              <span className="prev muted">
+                {p ? `${displayWeight(p.weightKg, unit)} x ${p.reps}` : '-'}
+              </span>
+              <WeightInput
+                valueKg={s.weightKg}
+                unit={unit}
+                label={`Set ${i + 1} weight`}
+                onChangeKg={(kg) => updateSet(s.id, { weightKg: kg ?? 0 })}
+              />
+              <IntInput
+                value={s.reps}
+                label={`Set ${i + 1} reps`}
+                onChange={(n) => updateSet(s.id, { reps: n })}
+              />
+              <select
+                className="rpe"
+                aria-label={`Set ${i + 1} RPE`}
+                value={s.rpe ?? ''}
+                onChange={(e) => {
+                  const v = e.target.value === '' ? null : Number(e.target.value);
+                  updateSet(s.id, { rpe: v, rir: v === null ? null : Math.max(0, 10 - v) });
+                }}
+              >
+                <option value="">-</option>
+                {RPE_OPTIONS.map((r) => (
+                  <option key={r} value={r}>
+                    {r}
+                  </option>
+                ))}
+              </select>
+              <button
+                className={`check${done ? ' on' : ''}`}
+                aria-label={done ? `Undo set ${i + 1}` : `Complete set ${i + 1}`}
+                aria-pressed={done}
+                onClick={() => onToggle(s)}
+              >
+                ✓
+              </button>
+            </div>
+            {targetText(s) && (
+              <div className="set-target muted" data-testid="set-target">
+                {targetText(s)}
+              </div>
+            )}
+          </Fragment>
         );
       })}
       <div className="actions tight">

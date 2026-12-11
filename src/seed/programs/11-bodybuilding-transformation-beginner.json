@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "seedKey": "program-bodybuilding-transformation-beginner",
+  "seedKey": "program-bodybuilding-transformation-beginner-2",
   "title": "Bodybuilding Transformation System (Beginner)",
   "description": "A 12-week, 5-day muscle-building program: Upper and Lower with a strength focus, then Pull, Push and Legs for size. Weeks 1 to 5 are the Foundation block and weeks 6 to 12 the Ramping block, with an intro week at the start of each. Reach the top of the rep range on every set, then add weight. Each exercise lists two alternatives you can swap in. Days are usually Mon, Tue, Thu, Fri and Sat. Rest days are not scheduled in the app.",
   "goal": "muscle",
@@ -27,8 +27,8 @@
       "notes": "Usually Monday. Intro week: one set per exercise at a lower effort.",
       "exercises": [
         {
-          "exercise": "incline-barbell-press",
-          "alternatives": ["incline-dumbbell-press", "incline-machine-press"],
+          "exercise": "45-incline-barbell-press",
+          "alternatives": ["45-incline-db-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -50,7 +50,7 @@
         },
         {
           "exercise": "cable-crossover-ladder",
-          "alternatives": ["pec-deck", "dumbbell-fly"],
+          "alternatives": ["pec-deck-program", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Do one set with the cable low, one at medium height and one high. With one or two sets, pick the positions you prefer.",
           "progressionRule": {
@@ -72,7 +72,7 @@
         },
         {
           "exercise": "wide-grip-pull-up",
-          "alternatives": ["lat-pulldown", "dual-handle-lat-pulldown"],
+          "alternatives": ["wide-grip-lat-pulldown", "dual-handle-lat-pulldown"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Overhand grip about 1.5x shoulder width. Slow 2-3 second negative. Feel your lats pulling apart on the way down.",
           "progressionRule": {
@@ -116,7 +116,7 @@
         },
         {
           "exercise": "pendlay-deficit-row",
-          "alternatives": ["smith-bent-over-row", "one-arm-dumbbell-row"],
+          "alternatives": ["smith-bent-over-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Stand on a bumper plate, get a big stretch and touch your stomach or chest on each rep.",
           "progressionRule": {
@@ -137,7 +137,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -160,7 +160,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -190,7 +190,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -212,7 +212,7 @@
         },
         {
           "exercise": "smith-squat",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set your feet as for a normal squat, then move them forward about 3-6 inches and lean back into the bar slightly for a more upright squat with more quad tension. If your heels rise at the bottom, move your feet further forward. If your feet slip or your lower back rounds, bring them back a bit.",
           "progressionRule": {
@@ -233,8 +233,8 @@
           ]
         },
         {
-          "exercise": "romanian-deadlift",
-          "alternatives": ["dumbbell-romanian-deadlift", "snatch-grip-rdl"],
+          "exercise": "barbell-rdl",
+          "alternatives": ["db-rdl", "snatch-grip-rdl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. To keep tension on the hamstrings, stop about 75% of the way to lockout on each rep and stay in the bottom three quarters of the range.",
           "progressionRule": {
@@ -351,8 +351,8 @@
           ]
         },
         {
-          "exercise": "machine-row",
-          "alternatives": ["chest-supported-t-bar-row", "chest-supported-dumbbell-row"],
+          "exercise": "chest-supported-machine-row",
+          "alternatives": ["chest-supported-t-bar-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -374,7 +374,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -396,7 +396,7 @@
         },
         {
           "exercise": "machine-shrug",
-          "alternatives": ["cable-paused-shrug-in", "dumbbell-shrug"],
+          "alternatives": ["cable-paused-shrug-in", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Brief pause at the top and bottom of the range. Think about pulling your shoulders up to your ears.",
           "progressionRule": {
@@ -417,8 +417,8 @@
           ]
         },
         {
-          "exercise": "cable-curl",
-          "alternatives": ["ez-bar-curl", "dumbbell-curl"],
+          "exercise": "ez-bar-cable-curl",
+          "alternatives": ["ez-bar-curl", "db-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Set the cable at its lowest position, keep constant tension and use slow controlled reps.",
           "progressionRule": {
@@ -439,8 +439,8 @@
           ]
         },
         {
-          "exercise": "machine-curl",
-          "alternatives": ["preacher-curl", "dumbbell-preacher-curl"],
+          "exercise": "machine-preacher-curl",
+          "alternatives": ["ez-bar-preacher-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
           "progressionRule": {
@@ -470,7 +470,7 @@
       "exercises": [
         {
           "exercise": "barbell-bench-press",
-          "alternatives": ["machine-chest-press", "dumbbell-bench-press"],
+          "alternatives": ["machine-chest-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up a comfortable arch, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -492,7 +492,7 @@
         },
         {
           "exercise": "machine-shoulder-press",
-          "alternatives": ["cable-shoulder-press", "seated-dumbbell-press"],
+          "alternatives": ["cable-shoulder-press", "seated-db-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
           "progressionRule": {
@@ -513,8 +513,8 @@
           ]
         },
         {
-          "exercise": "dumbbell-fly",
-          "alternatives": ["cable-fly", "low-cable-fly"],
+          "exercise": "bottom-half-db-flye",
+          "alternatives": ["bottom-half-seated-cable-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -557,7 +557,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -580,7 +580,7 @@
         },
         {
           "exercise": "cable-triceps-kickback",
-          "alternatives": ["dumbbell-kickback", "bench-dip"],
+          "alternatives": ["db-triceps-kickback", "bench-dip"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Upright or bent over, whichever feels more comfortable. In the full squeeze your shoulder should sit behind your torso.",
           "progressionRule": {
@@ -632,7 +632,7 @@
       "exercises": [
         {
           "exercise": "leg-press",
-          "alternatives": ["smith-static-lunge", "walking-lunge"],
+          "alternatives": ["smith-static-lunge", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Feet lower on the platform for more quad focus. Go as deep as you can without excessive back rounding, control the negative and pause slightly at the bottom.",
           "progressionRule": {
@@ -654,7 +654,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -675,8 +675,8 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
-          "alternatives": ["dumbbell-step-up", "goblet-squat"],
+          "exercise": "walking-lunge-program",
+          "alternatives": ["db-step-up", "goblet-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -697,8 +697,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -749,8 +749,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-barbell-press",
-          "alternatives": ["incline-dumbbell-press", "incline-machine-press"],
+          "exercise": "45-incline-barbell-press",
+          "alternatives": ["45-incline-db-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -772,7 +772,7 @@
         },
         {
           "exercise": "cable-crossover-ladder",
-          "alternatives": ["pec-deck", "dumbbell-fly"],
+          "alternatives": ["pec-deck-program", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Do one set with the cable low, one at medium height and one high. With one or two sets, pick the positions you prefer.",
           "progressionRule": {
@@ -794,7 +794,7 @@
         },
         {
           "exercise": "wide-grip-pull-up",
-          "alternatives": ["lat-pulldown", "dual-handle-lat-pulldown"],
+          "alternatives": ["wide-grip-lat-pulldown", "dual-handle-lat-pulldown"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Overhand grip about 1.5x shoulder width. Slow 2-3 second negative. Feel your lats pulling apart on the way down.",
           "progressionRule": {
@@ -838,7 +838,7 @@
         },
         {
           "exercise": "pendlay-deficit-row",
-          "alternatives": ["smith-bent-over-row", "one-arm-dumbbell-row"],
+          "alternatives": ["smith-bent-over-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Stand on a bumper plate, get a big stretch and touch your stomach or chest on each rep.",
           "progressionRule": {
@@ -859,7 +859,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -882,7 +882,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -912,7 +912,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -934,7 +934,7 @@
         },
         {
           "exercise": "smith-squat",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set your feet as for a normal squat, then move them forward about 3-6 inches and lean back into the bar slightly for a more upright squat with more quad tension. If your heels rise at the bottom, move your feet further forward. If your feet slip or your lower back rounds, bring them back a bit.",
           "progressionRule": {
@@ -955,8 +955,8 @@
           ]
         },
         {
-          "exercise": "romanian-deadlift",
-          "alternatives": ["dumbbell-romanian-deadlift", "snatch-grip-rdl"],
+          "exercise": "barbell-rdl",
+          "alternatives": ["db-rdl", "snatch-grip-rdl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. To keep tension on the hamstrings, stop about 75% of the way to lockout on each rep and stay in the bottom three quarters of the range.",
           "progressionRule": {
@@ -1073,8 +1073,8 @@
           ]
         },
         {
-          "exercise": "machine-row",
-          "alternatives": ["chest-supported-t-bar-row", "chest-supported-dumbbell-row"],
+          "exercise": "chest-supported-machine-row",
+          "alternatives": ["chest-supported-t-bar-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -1096,7 +1096,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -1118,7 +1118,7 @@
         },
         {
           "exercise": "machine-shrug",
-          "alternatives": ["cable-paused-shrug-in", "dumbbell-shrug"],
+          "alternatives": ["cable-paused-shrug-in", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Brief pause at the top and bottom of the range. Think about pulling your shoulders up to your ears.",
           "progressionRule": {
@@ -1139,8 +1139,8 @@
           ]
         },
         {
-          "exercise": "cable-curl",
-          "alternatives": ["ez-bar-curl", "dumbbell-curl"],
+          "exercise": "ez-bar-cable-curl",
+          "alternatives": ["ez-bar-curl", "db-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Set the cable at its lowest position, keep constant tension and use slow controlled reps.",
           "progressionRule": {
@@ -1161,8 +1161,8 @@
           ]
         },
         {
-          "exercise": "machine-curl",
-          "alternatives": ["preacher-curl", "dumbbell-preacher-curl"],
+          "exercise": "machine-preacher-curl",
+          "alternatives": ["ez-bar-preacher-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
           "progressionRule": {
@@ -1192,7 +1192,7 @@
       "exercises": [
         {
           "exercise": "barbell-bench-press",
-          "alternatives": ["machine-chest-press", "dumbbell-bench-press"],
+          "alternatives": ["machine-chest-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up a comfortable arch, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -1214,7 +1214,7 @@
         },
         {
           "exercise": "machine-shoulder-press",
-          "alternatives": ["cable-shoulder-press", "seated-dumbbell-press"],
+          "alternatives": ["cable-shoulder-press", "seated-db-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
           "progressionRule": {
@@ -1235,8 +1235,8 @@
           ]
         },
         {
-          "exercise": "dumbbell-fly",
-          "alternatives": ["cable-fly", "low-cable-fly"],
+          "exercise": "bottom-half-db-flye",
+          "alternatives": ["bottom-half-seated-cable-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -1279,7 +1279,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -1302,7 +1302,7 @@
         },
         {
           "exercise": "cable-triceps-kickback",
-          "alternatives": ["dumbbell-kickback", "bench-dip"],
+          "alternatives": ["db-triceps-kickback", "bench-dip"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Upright or bent over, whichever feels more comfortable. In the full squeeze your shoulder should sit behind your torso.",
           "progressionRule": {
@@ -1354,7 +1354,7 @@
       "exercises": [
         {
           "exercise": "leg-press",
-          "alternatives": ["smith-static-lunge", "walking-lunge"],
+          "alternatives": ["smith-static-lunge", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Feet lower on the platform for more quad focus. Go as deep as you can without excessive back rounding, control the negative and pause slightly at the bottom.",
           "progressionRule": {
@@ -1376,7 +1376,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -1397,8 +1397,8 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
-          "alternatives": ["dumbbell-step-up", "goblet-squat"],
+          "exercise": "walking-lunge-program",
+          "alternatives": ["db-step-up", "goblet-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -1419,8 +1419,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -1471,8 +1471,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-barbell-press",
-          "alternatives": ["incline-dumbbell-press", "incline-machine-press"],
+          "exercise": "45-incline-barbell-press",
+          "alternatives": ["45-incline-db-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -1503,7 +1503,7 @@
         },
         {
           "exercise": "cable-crossover-ladder",
-          "alternatives": ["pec-deck", "dumbbell-fly"],
+          "alternatives": ["pec-deck-program", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Do one set with the cable low, one at medium height and one high. With one or two sets, pick the positions you prefer.",
           "progressionRule": {
@@ -1534,7 +1534,7 @@
         },
         {
           "exercise": "wide-grip-pull-up",
-          "alternatives": ["lat-pulldown", "dual-handle-lat-pulldown"],
+          "alternatives": ["wide-grip-lat-pulldown", "dual-handle-lat-pulldown"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Overhand grip about 1.5x shoulder width. Slow 2-3 second negative. Feel your lats pulling apart on the way down.",
           "progressionRule": {
@@ -1596,7 +1596,7 @@
         },
         {
           "exercise": "pendlay-deficit-row",
-          "alternatives": ["smith-bent-over-row", "one-arm-dumbbell-row"],
+          "alternatives": ["smith-bent-over-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Stand on a bumper plate, get a big stretch and touch your stomach or chest on each rep.",
           "progressionRule": {
@@ -1626,7 +1626,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -1658,7 +1658,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -1697,7 +1697,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -1728,7 +1728,7 @@
         },
         {
           "exercise": "smith-squat",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set your feet as for a normal squat, then move them forward about 3-6 inches and lean back into the bar slightly for a more upright squat with more quad tension. If your heels rise at the bottom, move your feet further forward. If your feet slip or your lower back rounds, bring them back a bit.",
           "progressionRule": {
@@ -1758,1009 +1758,8 @@
           ]
         },
         {
-          "exercise": "romanian-deadlift",
-          "alternatives": ["dumbbell-romanian-deadlift", "snatch-grip-rdl"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-4 progressively heavier sets. To keep tension on the hamstrings, stop about 75% of the way to lockout on each rep and stay in the bottom three quarters of the range.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 6,
-            "repMax": 8
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "leg-extension",
-          "alternatives": ["reverse-nordic", "dumbbell-leg-extension-hold"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Set the seat back as far as is comfortable and grab the handles hard to pull your butt into the seat. Use a 2-3 second negative and feel the quads pulling apart.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "standing-calf-raise",
-          "alternatives": ["seated-calf-raise", "leg-press-calf-press"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds at the bottom of each rep. Instead of just going up onto your toes, think about rolling your ankle back and forth on the balls of your feet.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 6,
-            "repMax": 8
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "cable-crunch",
-          "alternatives": ["decline-weighted-crunch", "machine-crunch"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Round your lower back as you crunch and keep a mind-muscle connection with your abs.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "weekIndex": 2,
-      "dayIndex": 2,
-      "name": "Pull (Hypertrophy)",
-      "notes": "Usually Thursday.",
-      "exercises": [
-        {
-          "exercise": "neutral-grip-lat-pulldown",
-          "alternatives": ["neutral-grip-pull-up", "dual-handle-lat-pulldown"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-3 progressively heavier sets. Keep the handle more out in front of you, a cross between a pullover and a pulldown. Focus on feeling your lats work more than on the weight.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "machine-row",
-          "alternatives": ["chest-supported-t-bar-row", "chest-supported-dumbbell-row"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "machine-shrug",
-          "alternatives": ["cable-paused-shrug-in", "dumbbell-shrug"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-3 progressively heavier sets. Brief pause at the top and bottom of the range. Think about pulling your shoulders up to your ears.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "cable-curl",
-          "alternatives": ["ez-bar-curl", "dumbbell-curl"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Set the cable at its lowest position, keep constant tension and use slow controlled reps.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "machine-curl",
-          "alternatives": ["preacher-curl", "dumbbell-preacher-curl"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 12,
-            "repMax": 15
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 12,
-              "repsMax": 15,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 12,
-              "repsMax": 15,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "weekIndex": 2,
-      "dayIndex": 3,
-      "name": "Push (Hypertrophy)",
-      "notes": "Usually Friday.",
-      "exercises": [
-        {
-          "exercise": "barbell-bench-press",
-          "alternatives": ["machine-chest-press", "dumbbell-bench-press"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-4 progressively heavier sets. Set up a comfortable arch, pause briefly on the chest and explode up on each rep.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 240,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 240,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "machine-shoulder-press",
-          "alternatives": ["cable-shoulder-press", "seated-dumbbell-press"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "dumbbell-fly",
-          "alternatives": ["cable-fly", "low-cable-fly"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "high-cable-lateral-raise",
-          "alternatives": ["high-cable-cuffed-lateral-raise", "lean-in-dumbbell-lateral-raise"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your lateral delt to move the weight.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "cable-overhead-extension",
-          "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "cable-triceps-kickback",
-          "alternatives": ["dumbbell-kickback", "bench-dip"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Upright or bent over, whichever feels more comfortable. In the full squeeze your shoulder should sit behind your torso.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 12,
-            "repMax": 15
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 12,
-              "repsMax": 15,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 12,
-              "repsMax": 15,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "lying-leg-raise",
-          "alternatives": ["hanging-leg-raise", "modified-candlestick"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Go slowly and keep your lower back against the floor throughout the set.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 20
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 20,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 20,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "weekIndex": 2,
-      "dayIndex": 4,
-      "name": "Legs (Hypertrophy)",
-      "notes": "Usually Saturday.",
-      "exercises": [
-        {
-          "exercise": "leg-press",
-          "alternatives": ["smith-static-lunge", "walking-lunge"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-4 progressively heavier sets. Feet lower on the platform for more quad focus. Go as deep as you can without excessive back rounding, control the negative and pause slightly at the bottom.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "walking-lunge",
-          "alternatives": ["dumbbell-step-up", "goblet-squat"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "standing-calf-raise",
-          "alternatives": ["seated-calf-raise", "leg-press-calf-press"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds at the bottom of each rep. Instead of just going up onto your toes, think about rolling your ankle back and forth on the balls of your feet.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 10,
-            "repMax": 12
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 10,
-              "repsMax": 12,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "weekIndex": 3,
-      "dayIndex": 0,
-      "name": "Upper (Strength)",
-      "notes": "Usually Monday.",
-      "exercises": [
-        {
-          "exercise": "incline-barbell-press",
-          "alternatives": ["incline-dumbbell-press", "incline-machine-press"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 6,
-            "repMax": 8
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 240,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 240,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "cable-crossover-ladder",
-          "alternatives": ["pec-deck", "dumbbell-fly"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Do one set with the cable low, one at medium height and one high. With one or two sets, pick the positions you prefer.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "wide-grip-pull-up",
-          "alternatives": ["lat-pulldown", "dual-handle-lat-pulldown"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Overhand grip about 1.5x shoulder width. Slow 2-3 second negative. Feel your lats pulling apart on the way down.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "high-cable-lateral-raise",
-          "alternatives": ["high-cable-cuffed-lateral-raise", "lean-in-dumbbell-lateral-raise"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Focus on squeezing your lateral delt to move the weight.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "pendlay-deficit-row",
-          "alternatives": ["smith-bent-over-row", "one-arm-dumbbell-row"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1-2 progressively heavier sets. Stand on a bumper plate, get a big stretch and touch your stomach or chest on each rep.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 6,
-            "repMax": 8
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 150,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "cable-overhead-extension",
-          "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "weekIndex": 3,
-      "dayIndex": 1,
-      "name": "Lower (Strength)",
-      "notes": "Usually Tuesday.",
-      "exercises": [
-        {
-          "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 8,
-            "repMax": 10
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 8,
-              "repsMax": 10,
-              "restSec": 90,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 8
-            }
-          ]
-        },
-        {
-          "exercise": "smith-squat",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
-          "supersetGroup": null,
-          "notes": "Warm-up: 2-4 progressively heavier sets. Set your feet as for a normal squat, then move them forward about 3-6 inches and lean back into the bar slightly for a more upright squat with more quad tension. If your heels rise at the bottom, move your feet further forward. If your feet slip or your lower back rounds, bring them back a bit.",
-          "progressionRule": {
-            "type": "double",
-            "repMin": 6,
-            "repMax": 8
-          },
-          "sets": [
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 240,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            },
-            {
-              "setType": "working",
-              "repsMin": 6,
-              "repsMax": 8,
-              "restSec": 240,
-              "loadType": "rpe",
-              "loadValue": null,
-              "rpeTarget": 7
-            }
-          ]
-        },
-        {
-          "exercise": "romanian-deadlift",
-          "alternatives": ["dumbbell-romanian-deadlift", "snatch-grip-rdl"],
+          "exercise": "barbell-rdl",
+          "alternatives": ["db-rdl", "snatch-grip-rdl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. To keep tension on the hamstrings, stop about 75% of the way to lockout on each rep and stay in the bottom three quarters of the range.",
           "progressionRule": {
@@ -2885,7 +1884,7 @@
       ]
     },
     {
-      "weekIndex": 3,
+      "weekIndex": 2,
       "dayIndex": 2,
       "name": "Pull (Hypertrophy)",
       "notes": "Usually Thursday.",
@@ -2922,8 +1921,8 @@
           ]
         },
         {
-          "exercise": "machine-row",
-          "alternatives": ["chest-supported-t-bar-row", "chest-supported-dumbbell-row"],
+          "exercise": "chest-supported-machine-row",
+          "alternatives": ["chest-supported-t-bar-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -2954,7 +1953,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -2985,7 +1984,7 @@
         },
         {
           "exercise": "machine-shrug",
-          "alternatives": ["cable-paused-shrug-in", "dumbbell-shrug"],
+          "alternatives": ["cable-paused-shrug-in", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Brief pause at the top and bottom of the range. Think about pulling your shoulders up to your ears.",
           "progressionRule": {
@@ -3015,8 +2014,8 @@
           ]
         },
         {
-          "exercise": "cable-curl",
-          "alternatives": ["ez-bar-curl", "dumbbell-curl"],
+          "exercise": "ez-bar-cable-curl",
+          "alternatives": ["ez-bar-curl", "db-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Set the cable at its lowest position, keep constant tension and use slow controlled reps.",
           "progressionRule": {
@@ -3046,8 +2045,8 @@
           ]
         },
         {
-          "exercise": "machine-curl",
-          "alternatives": ["preacher-curl", "dumbbell-preacher-curl"],
+          "exercise": "machine-preacher-curl",
+          "alternatives": ["ez-bar-preacher-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
           "progressionRule": {
@@ -3079,14 +2078,14 @@
       ]
     },
     {
-      "weekIndex": 3,
+      "weekIndex": 2,
       "dayIndex": 3,
       "name": "Push (Hypertrophy)",
       "notes": "Usually Friday.",
       "exercises": [
         {
           "exercise": "barbell-bench-press",
-          "alternatives": ["machine-chest-press", "dumbbell-bench-press"],
+          "alternatives": ["machine-chest-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up a comfortable arch, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -3117,7 +2116,7 @@
         },
         {
           "exercise": "machine-shoulder-press",
-          "alternatives": ["cable-shoulder-press", "seated-dumbbell-press"],
+          "alternatives": ["cable-shoulder-press", "seated-db-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
           "progressionRule": {
@@ -3147,8 +2146,8 @@
           ]
         },
         {
-          "exercise": "dumbbell-fly",
-          "alternatives": ["cable-fly", "low-cable-fly"],
+          "exercise": "bottom-half-db-flye",
+          "alternatives": ["bottom-half-seated-cable-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -3209,7 +2208,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -3241,7 +2240,1008 @@
         },
         {
           "exercise": "cable-triceps-kickback",
-          "alternatives": ["dumbbell-kickback", "bench-dip"],
+          "alternatives": ["db-triceps-kickback", "bench-dip"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Upright or bent over, whichever feels more comfortable. In the full squeeze your shoulder should sit behind your torso.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 12,
+            "repMax": 15
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "lying-leg-raise",
+          "alternatives": ["hanging-leg-raise", "modified-candlestick"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Go slowly and keep your lower back against the floor throughout the set.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 20
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 20,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 20,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 4,
+      "name": "Legs (Hypertrophy)",
+      "notes": "Usually Saturday.",
+      "exercises": [
+        {
+          "exercise": "leg-press",
+          "alternatives": ["smith-static-lunge", "db-walking-lunge"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-4 progressively heavier sets. Feet lower on the platform for more quad focus. Go as deep as you can without excessive back rounding, control the negative and pause slightly at the bottom.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "seated-leg-curl",
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "walking-lunge-program",
+          "alternatives": ["db-step-up", "goblet-squat"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "standing-calf-raise",
+          "alternatives": ["seated-calf-raise", "leg-press-calf-press"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds at the bottom of each rep. Instead of just going up onto your toes, think about rolling your ankle back and forth on the balls of your feet.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 0,
+      "name": "Upper (Strength)",
+      "notes": "Usually Monday.",
+      "exercises": [
+        {
+          "exercise": "45-incline-barbell-press",
+          "alternatives": ["45-incline-db-press", "incline-machine-press"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 6,
+            "repMax": 8
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 240,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 240,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "cable-crossover-ladder",
+          "alternatives": ["pec-deck-program", "bottom-half-db-flye"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Do one set with the cable low, one at medium height and one high. With one or two sets, pick the positions you prefer.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "wide-grip-pull-up",
+          "alternatives": ["wide-grip-lat-pulldown", "dual-handle-lat-pulldown"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Overhand grip about 1.5x shoulder width. Slow 2-3 second negative. Feel your lats pulling apart on the way down.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "high-cable-lateral-raise",
+          "alternatives": ["high-cable-cuffed-lateral-raise", "lean-in-dumbbell-lateral-raise"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Focus on squeezing your lateral delt to move the weight.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "pendlay-deficit-row",
+          "alternatives": ["smith-bent-over-row", "single-arm-db-row"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Stand on a bumper plate, get a big stretch and touch your stomach or chest on each rep.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 6,
+            "repMax": 8
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-cable-triceps-extension-bar",
+          "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "bayesian-cable-curl",
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 1,
+      "name": "Lower (Strength)",
+      "notes": "Usually Tuesday.",
+      "exercises": [
+        {
+          "exercise": "lying-leg-curl",
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "smith-squat",
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-4 progressively heavier sets. Set your feet as for a normal squat, then move them forward about 3-6 inches and lean back into the bar slightly for a more upright squat with more quad tension. If your heels rise at the bottom, move your feet further forward. If your feet slip or your lower back rounds, bring them back a bit.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 6,
+            "repMax": 8
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 240,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 240,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-rdl",
+          "alternatives": ["db-rdl", "snatch-grip-rdl"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-4 progressively heavier sets. To keep tension on the hamstrings, stop about 75% of the way to lockout on each rep and stay in the bottom three quarters of the range.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 6,
+            "repMax": 8
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "leg-extension",
+          "alternatives": ["reverse-nordic", "dumbbell-leg-extension-hold"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Set the seat back as far as is comfortable and grab the handles hard to pull your butt into the seat. Use a 2-3 second negative and feel the quads pulling apart.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "standing-calf-raise",
+          "alternatives": ["seated-calf-raise", "leg-press-calf-press"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds at the bottom of each rep. Instead of just going up onto your toes, think about rolling your ankle back and forth on the balls of your feet.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 6,
+            "repMax": 8
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 6,
+              "repsMax": 8,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "cable-crunch",
+          "alternatives": ["decline-weighted-crunch", "machine-crunch"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Round your lower back as you crunch and keep a mind-muscle connection with your abs.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 2,
+      "name": "Pull (Hypertrophy)",
+      "notes": "Usually Thursday.",
+      "exercises": [
+        {
+          "exercise": "neutral-grip-lat-pulldown",
+          "alternatives": ["neutral-grip-pull-up", "dual-handle-lat-pulldown"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-3 progressively heavier sets. Keep the handle more out in front of you, a cross between a pullover and a pulldown. Focus on feeling your lats work more than on the weight.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-machine-row",
+          "alternatives": ["chest-supported-t-bar-row", "incline-chest-supported-db-row"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "cable-rear-delt-flye-45",
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "machine-shrug",
+          "alternatives": ["cable-paused-shrug-in", "db-shrug"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-3 progressively heavier sets. Brief pause at the top and bottom of the range. Think about pulling your shoulders up to your ears.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "ez-bar-cable-curl",
+          "alternatives": ["ez-bar-curl", "db-curl"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Set the cable at its lowest position, keep constant tension and use slow controlled reps.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "machine-preacher-curl",
+          "alternatives": ["ez-bar-preacher-curl", "dumbbell-preacher-curl"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 12,
+            "repMax": 15
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 3,
+      "name": "Push (Hypertrophy)",
+      "notes": "Usually Friday.",
+      "exercises": [
+        {
+          "exercise": "barbell-bench-press",
+          "alternatives": ["machine-chest-press", "db-bench-press"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-4 progressively heavier sets. Set up a comfortable arch, pause briefly on the chest and explode up on each rep.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 240,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 240,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "machine-shoulder-press",
+          "alternatives": ["cable-shoulder-press", "seated-db-shoulder-press"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 8,
+            "repMax": 10
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 150,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            }
+          ]
+        },
+        {
+          "exercise": "bottom-half-db-flye",
+          "alternatives": ["bottom-half-seated-cable-flye", "low-to-high-cable-crossover"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "high-cable-lateral-raise",
+          "alternatives": ["high-cable-cuffed-lateral-raise", "lean-in-dumbbell-lateral-raise"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your lateral delt to move the weight.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-cable-triceps-extension-bar",
+          "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
+          "supersetGroup": null,
+          "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
+          "progressionRule": {
+            "type": "double",
+            "repMin": 10,
+            "repMax": 12
+          },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "cable-triceps-kickback",
+          "alternatives": ["db-triceps-kickback", "bench-dip"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Upright or bent over, whichever feels more comfortable. In the full squeeze your shoulder should sit behind your torso.",
           "progressionRule": {
@@ -3311,7 +3311,7 @@
       "exercises": [
         {
           "exercise": "leg-press",
-          "alternatives": ["smith-static-lunge", "walking-lunge"],
+          "alternatives": ["smith-static-lunge", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Feet lower on the platform for more quad focus. Go as deep as you can without excessive back rounding, control the negative and pause slightly at the bottom.",
           "progressionRule": {
@@ -3342,7 +3342,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -3372,8 +3372,8 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
-          "alternatives": ["dumbbell-step-up", "goblet-squat"],
+          "exercise": "walking-lunge-program",
+          "alternatives": ["db-step-up", "goblet-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -3403,8 +3403,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -3473,8 +3473,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-barbell-press",
-          "alternatives": ["incline-dumbbell-press", "incline-machine-press"],
+          "exercise": "45-incline-barbell-press",
+          "alternatives": ["45-incline-db-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -3505,7 +3505,7 @@
         },
         {
           "exercise": "cable-crossover-ladder",
-          "alternatives": ["pec-deck", "dumbbell-fly"],
+          "alternatives": ["pec-deck-program", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Do one set with the cable low, one at medium height and one high. With one or two sets, pick the positions you prefer.",
           "progressionRule": {
@@ -3536,7 +3536,7 @@
         },
         {
           "exercise": "wide-grip-pull-up",
-          "alternatives": ["lat-pulldown", "dual-handle-lat-pulldown"],
+          "alternatives": ["wide-grip-lat-pulldown", "dual-handle-lat-pulldown"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Overhand grip about 1.5x shoulder width. Slow 2-3 second negative. Feel your lats pulling apart on the way down.",
           "progressionRule": {
@@ -3598,7 +3598,7 @@
         },
         {
           "exercise": "pendlay-deficit-row",
-          "alternatives": ["smith-bent-over-row", "one-arm-dumbbell-row"],
+          "alternatives": ["smith-bent-over-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Stand on a bumper plate, get a big stretch and touch your stomach or chest on each rep.",
           "progressionRule": {
@@ -3628,7 +3628,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -3660,7 +3660,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -3699,7 +3699,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -3730,7 +3730,7 @@
         },
         {
           "exercise": "smith-squat",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set your feet as for a normal squat, then move them forward about 3-6 inches and lean back into the bar slightly for a more upright squat with more quad tension. If your heels rise at the bottom, move your feet further forward. If your feet slip or your lower back rounds, bring them back a bit.",
           "progressionRule": {
@@ -3760,8 +3760,8 @@
           ]
         },
         {
-          "exercise": "romanian-deadlift",
-          "alternatives": ["dumbbell-romanian-deadlift", "snatch-grip-rdl"],
+          "exercise": "barbell-rdl",
+          "alternatives": ["db-rdl", "snatch-grip-rdl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. To keep tension on the hamstrings, stop about 75% of the way to lockout on each rep and stay in the bottom three quarters of the range.",
           "progressionRule": {
@@ -3923,8 +3923,8 @@
           ]
         },
         {
-          "exercise": "machine-row",
-          "alternatives": ["chest-supported-t-bar-row", "chest-supported-dumbbell-row"],
+          "exercise": "chest-supported-machine-row",
+          "alternatives": ["chest-supported-t-bar-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -3955,7 +3955,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -3986,7 +3986,7 @@
         },
         {
           "exercise": "machine-shrug",
-          "alternatives": ["cable-paused-shrug-in", "dumbbell-shrug"],
+          "alternatives": ["cable-paused-shrug-in", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Brief pause at the top and bottom of the range. Think about pulling your shoulders up to your ears.",
           "progressionRule": {
@@ -4016,8 +4016,8 @@
           ]
         },
         {
-          "exercise": "cable-curl",
-          "alternatives": ["ez-bar-curl", "dumbbell-curl"],
+          "exercise": "ez-bar-cable-curl",
+          "alternatives": ["ez-bar-curl", "db-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Set the cable at its lowest position, keep constant tension and use slow controlled reps.",
           "progressionRule": {
@@ -4047,8 +4047,8 @@
           ]
         },
         {
-          "exercise": "machine-curl",
-          "alternatives": ["preacher-curl", "dumbbell-preacher-curl"],
+          "exercise": "machine-preacher-curl",
+          "alternatives": ["ez-bar-preacher-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
           "progressionRule": {
@@ -4087,7 +4087,7 @@
       "exercises": [
         {
           "exercise": "barbell-bench-press",
-          "alternatives": ["machine-chest-press", "dumbbell-bench-press"],
+          "alternatives": ["machine-chest-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up a comfortable arch, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -4118,7 +4118,7 @@
         },
         {
           "exercise": "machine-shoulder-press",
-          "alternatives": ["cable-shoulder-press", "seated-dumbbell-press"],
+          "alternatives": ["cable-shoulder-press", "seated-db-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
           "progressionRule": {
@@ -4148,8 +4148,8 @@
           ]
         },
         {
-          "exercise": "dumbbell-fly",
-          "alternatives": ["cable-fly", "low-cable-fly"],
+          "exercise": "bottom-half-db-flye",
+          "alternatives": ["bottom-half-seated-cable-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -4210,7 +4210,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -4242,7 +4242,7 @@
         },
         {
           "exercise": "cable-triceps-kickback",
-          "alternatives": ["dumbbell-kickback", "bench-dip"],
+          "alternatives": ["db-triceps-kickback", "bench-dip"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Upright or bent over, whichever feels more comfortable. In the full squeeze your shoulder should sit behind your torso.",
           "progressionRule": {
@@ -4312,7 +4312,7 @@
       "exercises": [
         {
           "exercise": "leg-press",
-          "alternatives": ["smith-static-lunge", "walking-lunge"],
+          "alternatives": ["smith-static-lunge", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Feet lower on the platform for more quad focus. Go as deep as you can without excessive back rounding, control the negative and pause slightly at the bottom.",
           "progressionRule": {
@@ -4343,7 +4343,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -4373,8 +4373,8 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
-          "alternatives": ["dumbbell-step-up", "goblet-squat"],
+          "exercise": "walking-lunge-program",
+          "alternatives": ["db-step-up", "goblet-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -4404,8 +4404,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -4474,8 +4474,8 @@
       "notes": "Usually Monday. Intro week: one set per exercise at a lower effort.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -4496,8 +4496,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -4519,7 +4519,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -4563,7 +4563,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -4584,7 +4584,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -4607,7 +4607,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -4637,7 +4637,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -4659,7 +4659,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -4680,7 +4680,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -4799,7 +4799,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -4821,7 +4821,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -4843,7 +4843,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -4865,7 +4865,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -4886,7 +4886,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -4917,7 +4917,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -4938,7 +4938,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -4960,8 +4960,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -5004,7 +5004,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -5026,8 +5026,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -5078,8 +5078,8 @@
       "notes": "Usually Saturday. Intro week: one set per exercise at a lower effort.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -5101,7 +5101,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -5122,7 +5122,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -5144,8 +5144,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -5196,8 +5196,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -5236,8 +5236,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -5268,7 +5268,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -5339,7 +5339,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -5369,7 +5369,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -5401,7 +5401,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -5440,7 +5440,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -5471,7 +5471,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -5510,7 +5510,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -5683,7 +5683,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -5723,7 +5723,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -5754,7 +5754,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -5785,7 +5785,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -5824,7 +5824,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -5864,7 +5864,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -5903,7 +5903,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -5934,8 +5934,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -5996,7 +5996,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -6036,8 +6036,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -6106,8 +6106,8 @@
       "notes": "Usually Saturday.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -6147,7 +6147,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -6177,7 +6177,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -6208,8 +6208,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -6287,8 +6287,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -6327,8 +6327,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -6359,7 +6359,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -6430,7 +6430,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -6460,7 +6460,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -6492,7 +6492,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -6531,7 +6531,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -6562,7 +6562,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -6601,7 +6601,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -6774,7 +6774,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -6814,7 +6814,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -6845,7 +6845,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -6876,7 +6876,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -6915,7 +6915,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -6955,7 +6955,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -6994,7 +6994,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -7025,8 +7025,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -7087,7 +7087,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -7127,8 +7127,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -7197,8 +7197,8 @@
       "notes": "Usually Saturday.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -7238,7 +7238,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -7268,7 +7268,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -7299,8 +7299,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -7378,8 +7378,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -7418,8 +7418,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -7450,7 +7450,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -7521,7 +7521,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -7551,7 +7551,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -7583,7 +7583,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -7622,7 +7622,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -7653,7 +7653,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -7692,7 +7692,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -7865,7 +7865,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -7905,7 +7905,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -7936,7 +7936,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -7967,7 +7967,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -8006,7 +8006,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -8046,7 +8046,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -8085,7 +8085,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -8116,8 +8116,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -8178,7 +8178,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -8218,8 +8218,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -8288,8 +8288,8 @@
       "notes": "Usually Saturday.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -8329,7 +8329,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -8359,7 +8359,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -8390,8 +8390,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -8469,8 +8469,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -8509,8 +8509,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -8541,7 +8541,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -8612,7 +8612,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -8642,7 +8642,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -8674,7 +8674,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -8713,7 +8713,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -8744,7 +8744,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -8783,7 +8783,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -8956,7 +8956,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -8996,7 +8996,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -9027,7 +9027,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -9058,7 +9058,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -9097,7 +9097,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -9137,7 +9137,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -9176,7 +9176,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -9207,8 +9207,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -9269,7 +9269,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -9309,8 +9309,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -9379,8 +9379,8 @@
       "notes": "Usually Saturday.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -9420,7 +9420,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -9450,7 +9450,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -9481,8 +9481,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -9560,8 +9560,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -9600,8 +9600,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -9632,7 +9632,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -9703,7 +9703,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -9733,7 +9733,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -9765,7 +9765,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -9804,7 +9804,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -9835,7 +9835,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -9874,7 +9874,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -10047,7 +10047,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -10087,7 +10087,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -10118,7 +10118,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -10149,7 +10149,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -10188,7 +10188,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -10228,7 +10228,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -10267,7 +10267,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -10298,8 +10298,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -10360,7 +10360,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -10400,8 +10400,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -10470,8 +10470,8 @@
       "notes": "Usually Saturday.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -10511,7 +10511,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -10541,7 +10541,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -10572,8 +10572,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {
@@ -10651,8 +10651,8 @@
       "notes": "Usually Monday.",
       "exercises": [
         {
-          "exercise": "incline-dumbbell-press",
-          "alternatives": ["incline-barbell-press", "incline-machine-press"],
+          "exercise": "45-incline-db-press",
+          "alternatives": ["45-incline-barbell-press", "incline-machine-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Pause 1 second at the bottom of each rep while keeping tension on the pecs.",
           "progressionRule": {
@@ -10691,8 +10691,8 @@
           ]
         },
         {
-          "exercise": "pec-deck",
-          "alternatives": ["cable-crossover-ladder", "dumbbell-fly"],
+          "exercise": "pec-deck-program",
+          "alternatives": ["cable-crossover-ladder", "bottom-half-db-flye"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Focus on bringing your elbows together, not your hands.",
           "progressionRule": {
@@ -10723,7 +10723,7 @@
         },
         {
           "exercise": "dual-handle-lat-pulldown",
-          "alternatives": ["lat-pulldown", "wide-grip-pull-up"],
+          "alternatives": ["wide-grip-lat-pulldown", "wide-grip-pull-up"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean back about 15° and drive your elbows down while squeezing your shoulder blades together. It should feel like a mix of lats and mid-traps.",
           "progressionRule": {
@@ -10794,7 +10794,7 @@
         },
         {
           "exercise": "smith-bent-over-row",
-          "alternatives": ["pendlay-deficit-row", "one-arm-dumbbell-row"],
+          "alternatives": ["pendlay-deficit-row", "single-arm-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Squeeze your shoulder blades together and keep your elbows at about 45°.",
           "progressionRule": {
@@ -10824,7 +10824,7 @@
           ]
         },
         {
-          "exercise": "cable-overhead-extension",
+          "exercise": "overhead-cable-triceps-extension-bar",
           "alternatives": ["cable-overhead-rope-extension", "dumbbell-skull-crusher"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -10856,7 +10856,7 @@
         },
         {
           "exercise": "bayesian-cable-curl",
-          "alternatives": ["seated-super-bayesian-curl", "incline-dumbbell-curl"],
+          "alternatives": ["seated-super-bayesian-curl", "incline-db-stretch-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. If you have a left-right bicep size imbalance, do these one arm at a time, starting with the weaker arm. Take the weaker arm to the listed RPE, then match its reps with the other arm and stop once you match them, even if the RPE is lower. If you have no imbalance, do both arms together.",
           "progressionRule": {
@@ -10895,7 +10895,7 @@
       "exercises": [
         {
           "exercise": "lying-leg-curl",
-          "alternatives": ["seated-leg-curl", "nordic-curl"],
+          "alternatives": ["seated-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 2 progressively heavier sets. Set the machine for the biggest stretch at the bottom. Keep your butt from popping up as you curl.",
           "progressionRule": {
@@ -10926,7 +10926,7 @@
         },
         {
           "exercise": "smith-static-lunge-elevated",
-          "alternatives": ["bulgarian-split-squat", "back-squat"],
+          "alternatives": ["db-bulgarian-split-squat", "high-bar-back-squat"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Elevate your front foot on a small box and minimize the contribution from the back leg.",
           "progressionRule": {
@@ -10965,7 +10965,7 @@
           ]
         },
         {
-          "exercise": "back-extension",
+          "exercise": "45-hyperextension",
           "alternatives": ["glute-ham-raise", "cable-pull-through"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Squeeze your glutes hard at the top of each rep. Lower under control, then drive up explosively.",
@@ -11138,7 +11138,7 @@
         },
         {
           "exercise": "chest-supported-t-bar-row",
-          "alternatives": ["machine-row", "chest-supported-dumbbell-row"],
+          "alternatives": ["chest-supported-machine-row", "incline-chest-supported-db-row"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Flare your elbows out at roughly 45° and squeeze your shoulder blades together hard at the top of each rep.",
           "progressionRule": {
@@ -11178,7 +11178,7 @@
         },
         {
           "exercise": "cable-rear-delt-flye-45",
-          "alternatives": ["cable-face-pull", "reverse-pec-deck"],
+          "alternatives": ["rope-face-pull", "reverse-pec-deck"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Pause 1-2 seconds in the squeeze of each rep and contract your rear delts hard.",
           "progressionRule": {
@@ -11209,7 +11209,7 @@
         },
         {
           "exercise": "cable-paused-shrug-in",
-          "alternatives": ["machine-shrug", "dumbbell-shrug"],
+          "alternatives": ["machine-shrug", "db-shrug"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Shrug up and in, \"up to your ears\". Pause 1-2 seconds in the squeeze at the top, then another 1-2 seconds in the stretch at the bottom.",
           "progressionRule": {
@@ -11240,7 +11240,7 @@
         },
         {
           "exercise": "cable-rope-hammer-curl",
-          "alternatives": ["hammer-curl", "hammer-preacher-curl"],
+          "alternatives": ["db-hammer-curl", "hammer-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Squeeze the rope hard as you curl the weight up and keep reps smooth and controlled.",
           "progressionRule": {
@@ -11279,7 +11279,7 @@
           ]
         },
         {
-          "exercise": "concentration-curl",
+          "exercise": "db-concentration-curl",
           "alternatives": ["concentration-cable-curl", "dumbbell-preacher-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Smooth controlled reps with a mind-muscle connection to the biceps.",
@@ -11319,7 +11319,7 @@
       "exercises": [
         {
           "exercise": "machine-chest-press",
-          "alternatives": ["barbell-bench-press", "dumbbell-bench-press"],
+          "alternatives": ["barbell-bench-press", "db-bench-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Set up comfortably, pause briefly on the chest and explode up on each rep.",
           "progressionRule": {
@@ -11358,7 +11358,7 @@
           ]
         },
         {
-          "exercise": "seated-dumbbell-press",
+          "exercise": "seated-db-shoulder-press",
           "alternatives": ["cable-shoulder-press", "machine-shoulder-press"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Let your elbows break at least 90°. Mind-muscle connection with the delts and smooth controlled reps.",
@@ -11389,8 +11389,8 @@
           ]
         },
         {
-          "exercise": "cable-fly",
-          "alternatives": ["dumbbell-fly", "low-cable-fly"],
+          "exercise": "bottom-half-seated-cable-flye",
+          "alternatives": ["bottom-half-db-flye", "low-to-high-cable-crossover"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Keep every rep and set in the bottom half of the range and feel a deep pec stretch at the bottom.",
           "progressionRule": {
@@ -11451,7 +11451,7 @@
           ]
         },
         {
-          "exercise": "ez-bar-skullcrusher",
+          "exercise": "ez-bar-skull-crusher",
           "alternatives": ["dumbbell-skull-crusher", "katana-triceps-extension"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Optionally pause for 0.5-1 second in the stretched position of each rep.",
@@ -11491,8 +11491,8 @@
           ]
         },
         {
-          "exercise": "cable-pushdown",
-          "alternatives": ["rope-pushdown", "dumbbell-kickback"],
+          "exercise": "triceps-pressdown-bar",
+          "alternatives": ["triceps-pressdown-rope", "db-triceps-kickback"],
           "supersetGroup": null,
           "notes": "Warm-up: 1 progressively heavier sets. Focus on squeezing your triceps to move the weight.",
           "progressionRule": {
@@ -11561,8 +11561,8 @@
       "notes": "Usually Saturday.",
       "exercises": [
         {
-          "exercise": "hack-squat",
-          "alternatives": ["leg-press", "walking-lunge"],
+          "exercise": "hack-squat-program",
+          "alternatives": ["leg-press", "db-walking-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-4 progressively heavier sets. Control the negative instead of free falling, then explode on the way up.",
           "progressionRule": {
@@ -11602,7 +11602,7 @@
         },
         {
           "exercise": "seated-leg-curl",
-          "alternatives": ["lying-leg-curl", "nordic-curl"],
+          "alternatives": ["lying-leg-curl", "nordic-ham-curl"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. Lean forward over the machine for a maximum hamstring stretch.",
           "progressionRule": {
@@ -11632,7 +11632,7 @@
           ]
         },
         {
-          "exercise": "walking-lunge",
+          "exercise": "walking-lunge-program",
           "alternatives": ["smith-static-lunge", "dumbbell-static-lunge"],
           "supersetGroup": null,
           "notes": "Warm-up: 2-3 progressively heavier sets. Take medium strides and minimize the contribution from the back leg.",
@@ -11663,8 +11663,8 @@
           ]
         },
         {
-          "exercise": "hip-abduction-machine",
-          "alternatives": ["cable-hip-abduction", "banded-lateral-walk"],
+          "exercise": "machine-hip-abduction",
+          "alternatives": ["cable-hip-abduction", "lateral-band-walk"],
           "supersetGroup": null,
           "notes": "Warm-up: 1-2 progressively heavier sets. If you can, use pads to increase the range. Lean forward and grab the machine rails to stretch the glutes further.",
           "progressionRule": {

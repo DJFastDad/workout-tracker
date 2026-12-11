@@ -2008,5 +2008,385 @@
     "movementPattern": "horizontal_press",
     "strengthLift": null,
     "instructions": "Set the seat so the handles line up with your upper chest. Press up and forward, then lower under control."
+  },
+  {
+    "seedKey": "45-incline-db-press",
+    "name": "45° Incline DB Press",
+    "primaryMuscles": ["chest", "front_delts"],
+    "secondaryMuscles": ["triceps"],
+    "equipment": "dumbbell",
+    "movementPattern": "horizontal_press",
+    "strengthLift": null,
+    "instructions": "Set a bench to a moderate incline and hold the dumbbells at your upper chest. Press them up and slightly together, then lower to a deep stretch."
+  },
+  {
+    "seedKey": "45-incline-barbell-press",
+    "name": "45° Incline Barbell Press",
+    "primaryMuscles": ["chest", "front_delts"],
+    "secondaryMuscles": ["triceps"],
+    "equipment": "barbell",
+    "movementPattern": "horizontal_press",
+    "strengthLift": null,
+    "instructions": "Set an incline bench to about thirty degrees and grip just outside shoulder width. Lower the bar to your upper chest and press straight up."
+  },
+  {
+    "seedKey": "pec-deck-program",
+    "name": "Pec Deck",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts"],
+    "equipment": "machine",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Sit with your forearms against the pads. Bring the pads together in front of you and squeeze before returning."
+  },
+  {
+    "seedKey": "bottom-half-db-flye",
+    "name": "Bottom-Half DB Flye",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts"],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Lie on a bench with a dumbbell in each hand and lower them wide, stopping at the bottom half of the range. Feel a deep pec stretch and bring the dumbbells back up without going to the top."
+  },
+  {
+    "seedKey": "bottom-half-seated-cable-flye",
+    "name": "Bottom-Half Seated Cable Flye",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Sit between two cables and bring the handles together, staying in the bottom half of the range. Feel a deep pec stretch at the bottom of each rep."
+  },
+  {
+    "seedKey": "single-arm-db-row",
+    "name": "Single-Arm DB Row",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["upper_back", "biceps", "rear_delts"],
+    "equipment": "dumbbell",
+    "movementPattern": "horizontal_pull",
+    "strengthLift": null,
+    "instructions": "Brace one hand and knee on a bench with a flat back. Pull the dumbbell toward your hip and lower it until your arm is straight."
+  },
+  {
+    "seedKey": "nordic-ham-curl",
+    "name": "Nordic Ham Curl",
+    "primaryMuscles": ["hamstrings"],
+    "secondaryMuscles": ["glutes", "calves"],
+    "equipment": "bodyweight",
+    "movementPattern": "isolation_lower",
+    "strengthLift": null,
+    "instructions": "Kneel with your ankles secured and your body straight from knees to head. Lower yourself forward as slowly as you can and push back up with your hands."
+  },
+  {
+    "seedKey": "db-bulgarian-split-squat",
+    "name": "DB Bulgarian Split Squat",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["adductors", "hamstrings"],
+    "equipment": "dumbbell",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Rest your rear foot on a bench and hold dumbbells at your sides. Lower straight down until your front thigh is parallel and push up."
+  },
+  {
+    "seedKey": "high-bar-back-squat",
+    "name": "High-Bar Back Squat",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "adductors", "lower_back", "abs"],
+    "equipment": "barbell",
+    "movementPattern": "squat",
+    "strengthLift": null,
+    "instructions": "Set the bar across your upper back, brace your trunk, and unrack with feet about shoulder width. Sit down between your hips until your thighs are at least parallel, then drive up with your chest tall."
+  },
+  {
+    "seedKey": "barbell-rdl",
+    "name": "Barbell RDL",
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["lower_back", "forearms"],
+    "equipment": "barbell",
+    "movementPattern": "hinge",
+    "strengthLift": null,
+    "instructions": "Start standing with the bar at your hips and a soft bend in your knees. Push your hips back until you feel a deep hamstring stretch, then drive them forward to stand."
+  },
+  {
+    "seedKey": "db-rdl",
+    "name": "DB RDL",
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["lower_back", "forearms"],
+    "equipment": "dumbbell",
+    "movementPattern": "hinge",
+    "strengthLift": null,
+    "instructions": "Hold a dumbbell in each hand in front of your thighs. Hinge back with a flat spine until your hamstrings stretch, then stand by pushing your hips forward."
+  },
+  {
+    "seedKey": "db-step-up",
+    "name": "DB Step-Up",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "calves"],
+    "equipment": "dumbbell",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Hold dumbbells and place one foot fully on a box. Drive through that foot to stand tall, then lower slowly."
+  },
+  {
+    "seedKey": "hack-squat-program",
+    "name": "Hack Squat",
+    "primaryMuscles": ["quads"],
+    "secondaryMuscles": ["glutes", "adductors"],
+    "equipment": "machine",
+    "movementPattern": "squat",
+    "strengthLift": null,
+    "instructions": "Place your back flat against the pad and your feet about shoulder width on the platform. Lower until your knees are deeply bent, then push the platform away."
+  },
+  {
+    "seedKey": "db-walking-lunge",
+    "name": "DB Walking Lunge",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "adductors"],
+    "equipment": "dumbbell",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Hold a dumbbell in each hand and step forward into a deep lunge. Drive through your front foot and step into the next rep."
+  },
+  {
+    "seedKey": "walking-lunge-program",
+    "name": "Walking Lunge",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "adductors"],
+    "equipment": "dumbbell",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Take medium strides forward, lowering until your back knee nearly touches the floor. Minimize the contribution from the back leg."
+  },
+  {
+    "seedKey": "rope-face-pull",
+    "name": "Rope Face Pull",
+    "primaryMuscles": ["rear_delts"],
+    "secondaryMuscles": ["upper_back", "traps"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Set a rope at head height and pull it toward your face with elbows high. Rotate your hands back at the end and return slowly."
+  },
+  {
+    "seedKey": "db-curl",
+    "name": "DB Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["forearms"],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Stand with a dumbbell in each hand and elbows at your sides. Curl the weights up without swinging and lower slowly."
+  },
+  {
+    "seedKey": "db-hammer-curl",
+    "name": "DB Hammer Curl",
+    "primaryMuscles": ["biceps", "forearms"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Hold dumbbells with palms facing each other. Curl them up keeping your wrists straight and lower under control."
+  },
+  {
+    "seedKey": "db-concentration-curl",
+    "name": "DB Concentration Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Sit and brace your elbow against your inner thigh. Curl the dumbbell toward your shoulder and lower slowly."
+  },
+  {
+    "seedKey": "seated-db-shoulder-press",
+    "name": "Seated DB Shoulder Press",
+    "primaryMuscles": ["front_delts"],
+    "secondaryMuscles": ["side_delts", "triceps"],
+    "equipment": "dumbbell",
+    "movementPattern": "vertical_press",
+    "strengthLift": null,
+    "instructions": "Sit with a dumbbell at each shoulder and your back supported. Press them overhead until your arms are straight and lower under control."
+  },
+  {
+    "seedKey": "low-to-high-cable-crossover",
+    "name": "Low-to-High Cable Crossover",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Set the pulleys low and step forward with a slight lean. Sweep your hands up and together to chest height."
+  },
+  {
+    "seedKey": "incline-db-stretch-curl",
+    "name": "Incline DB Stretch Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Sit back on an incline bench and let your arms hang behind your torso. Curl without moving your upper arms and feel the stretch at the bottom."
+  },
+  {
+    "seedKey": "45-hyperextension",
+    "name": "45° Hyperextension",
+    "primaryMuscles": ["lower_back", "glutes"],
+    "secondaryMuscles": ["hamstrings"],
+    "equipment": "bodyweight",
+    "movementPattern": "hinge",
+    "strengthLift": null,
+    "instructions": "Set the pad at hip height and cross your arms over your chest. Hinge down with a flat back and raise until your body is in a straight line."
+  },
+  {
+    "seedKey": "overhead-cable-triceps-extension-bar",
+    "name": "Overhead Cable Triceps Extension (Bar)",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Face away from a low cable and hold the rope behind your head. Extend your arms forward and overhead, then return with control."
+  },
+  {
+    "seedKey": "ez-bar-preacher-curl",
+    "name": "EZ-Bar Preacher Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["forearms"],
+    "equipment": "ez_bar",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Rest your upper arms on the preacher pad and grip the bar. Curl up and lower until your arms are nearly straight."
+  },
+  {
+    "seedKey": "db-triceps-kickback",
+    "name": "DB Triceps Kickback",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Hinge forward with your upper arm parallel to the floor. Extend your elbow to straighten your arm and lower slowly."
+  },
+  {
+    "seedKey": "db-shrug",
+    "name": "DB Shrug",
+    "primaryMuscles": ["traps"],
+    "secondaryMuscles": ["forearms"],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Stand holding dumbbells at your sides. Lift your shoulders straight up toward your ears, pause, and lower."
+  },
+  {
+    "seedKey": "triceps-pressdown-bar",
+    "name": "Triceps Pressdown (Bar)",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Stand at a high cable with a bar and elbows at your sides. Push down until your arms are straight and let the bar rise slowly."
+  },
+  {
+    "seedKey": "triceps-pressdown-rope",
+    "name": "Triceps Pressdown (Rope)",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Grip a rope at a high cable and keep your elbows tucked. Push down and spread the rope apart at the bottom."
+  },
+  {
+    "seedKey": "machine-hip-abduction",
+    "name": "Machine Hip Abduction",
+    "primaryMuscles": ["glutes"],
+    "secondaryMuscles": [],
+    "equipment": "machine",
+    "movementPattern": "isolation_lower",
+    "strengthLift": null,
+    "instructions": "Sit with pads outside your knees. Press your legs apart and return slowly."
+  },
+  {
+    "seedKey": "lateral-band-walk",
+    "name": "Lateral Band Walk",
+    "primaryMuscles": ["glutes"],
+    "secondaryMuscles": [],
+    "equipment": "band",
+    "movementPattern": "isolation_lower",
+    "strengthLift": null,
+    "instructions": "Place a band around your thighs and bend your knees slightly. Step sideways while keeping tension in the band."
+  },
+  {
+    "seedKey": "ez-bar-skull-crusher",
+    "name": "EZ-Bar Skull Crusher",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "ez_bar",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Lie on a bench with the bar over your chest. Bend your elbows to lower it toward your forehead and extend back up."
+  },
+  {
+    "seedKey": "chest-supported-machine-row",
+    "name": "Chest-Supported Machine Row",
+    "primaryMuscles": ["lats", "upper_back"],
+    "secondaryMuscles": ["biceps", "rear_delts"],
+    "equipment": "machine",
+    "movementPattern": "horizontal_pull",
+    "strengthLift": null,
+    "instructions": "Set the pad against your chest and grip the handles with arms straight. Pull your elbows back and squeeze before returning slowly."
+  },
+  {
+    "seedKey": "incline-chest-supported-db-row",
+    "name": "Incline Chest-Supported DB Row",
+    "primaryMuscles": ["upper_back", "lats"],
+    "secondaryMuscles": ["biceps", "rear_delts"],
+    "equipment": "dumbbell",
+    "movementPattern": "horizontal_pull",
+    "strengthLift": null,
+    "instructions": "Lie face down on an incline bench with a dumbbell in each hand. Row both toward your hips and squeeze your shoulder blades together."
+  },
+  {
+    "seedKey": "ez-bar-cable-curl",
+    "name": "EZ-Bar Cable Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["forearms"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Face a low cable with a straight bar and elbows at your sides. Curl up and lower with steady tension."
+  },
+  {
+    "seedKey": "machine-preacher-curl",
+    "name": "Machine Preacher Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "machine",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Adjust the seat so your upper arms rest flat on the pad. Curl the handles up and return under control."
+  },
+  {
+    "seedKey": "wide-grip-lat-pulldown",
+    "name": "Wide-Grip Lat Pulldown",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["biceps", "upper_back", "rear_delts"],
+    "equipment": "cable",
+    "movementPattern": "vertical_pull",
+    "strengthLift": null,
+    "instructions": "Sit with your thighs under the pad and grip the bar just wider than your shoulders. Pull it to your upper chest and let it rise slowly."
+  },
+  {
+    "seedKey": "db-bench-press",
+    "name": "DB Bench Press",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts", "triceps"],
+    "equipment": "dumbbell",
+    "movementPattern": "horizontal_press",
+    "strengthLift": null,
+    "instructions": "Lie on a flat bench with a dumbbell in each hand at chest level. Press them up until your arms are straight, then lower with control."
   }
 ]

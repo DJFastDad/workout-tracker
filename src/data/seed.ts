@@ -1,7 +1,8 @@
 import { db } from './db';
 import { settingsRepo, insertProgramTree } from './repo';
 import { stamp } from './ids';
-import { seedVersion } from '../config';
+import { seedVersion, retiredSeedPrograms } from '../config';
+import { nowIso } from './ids';
 import type { Exercise } from './types';
 import type { SeedBundle } from './seedTypes';
 
@@ -24,8 +25,30 @@ export async function loadSeed(bundle: SeedBundle): Promise<boolean> {
   // One transaction so a crash never leaves a half-loaded library.
   await db.transaction(
     'rw',
-    [db.settings, db.exercises, db.programs, db.programDays, db.programExercises, db.programSets],
+    [
+      db.settings,
+      db.exercises,
+      db.programs,
+      db.programDays,
+      db.programExercises,
+      db.programSets,
+      db.userPrograms,
+    ],
     async () => {
+      const retired = await db.programs
+        .filter((p) => !!p.seedKey && retiredSeedPrograms.includes(p.seedKey) && !p.deletedAt)
+        .toArray();
+      for (const p of retired) {
+        await db.programs.update(p.id, { deletedAt: nowIso() });
+        const runIds = [
+          p.id,
+          ...(await db.programs.filter((c) => c.runCopyOf === p.id).toArray()).map((c) => c.id),
+        ];
+        const runs = await db.userPrograms.where('programId').anyOf(runIds).toArray();
+        for (const r of runs)
+          if (r.status === 'active')
+            await db.userPrograms.update(r.id, { status: 'paused', updatedAt: nowIso() });
+      }
       if (newEx.length) await db.exercises.bulkAdd(newEx);
       for (const [i, tree] of bundle.programs.entries()) {
         if (tree.seedKey && existingPr.has(tree.seedKey)) continue;

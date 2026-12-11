@@ -48,18 +48,32 @@ describe('Bodybuilding Transformation System seed', () => {
     const tree = (await exportProgramTree(p.id))!;
     expect(validateProgramTree(tree)).toEqual([]);
     expect(tree.days[0].exercises[0].alternatives).toEqual([
-      'incline-dumbbell-press',
+      '45-incline-db-press',
       'incline-machine-press',
     ]);
     const newId = await importProgram(tree);
     const imported = (await getProgramDetail(newId))!;
     expect(imported.days[0].exercises[0].alternatives.map((a) => a.name)).toEqual([
-      'Incline Dumbbell Press',
+      '45° Incline DB Press',
       '45° Incline Machine Press',
     ]);
     await startProgram(p.id, {});
     const copy = (await db.programs.filter((x) => x.runCopyOf === p.id).first())!;
     const copyDetail = (await getProgramDetail(copy.id))!;
     expect(copyDetail.days[0].exercises[0].alternatives).toHaveLength(2);
+  });
+});
+
+describe('retired seed programs', () => {
+  it('hides the old version and pauses its run, keeping history', async () => {
+    const { retiredSeedPrograms } = await import('../config');
+    const old = (await bbts())!;
+    await db.programs.update(old.id, { seedKey: retiredSeedPrograms[0] });
+    const runId = await startProgram(old.id, {});
+    await db.settings.toCollection().modify({ seedVersion: 0 });
+    await loadSeed(seedBundle);
+    expect((await db.programs.get(old.id))?.deletedAt).toBeTruthy();
+    expect((await db.userPrograms.get(runId))?.status).toBe('paused');
+    expect(await bbts()).toBeTruthy();
   });
 });

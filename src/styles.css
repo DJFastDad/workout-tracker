@@ -976,3 +976,7 @@ ol.plain {
   padding-left: 20px;
   margin: 8px 0;
 }
+.set-target {
+  font-size: 0.75rem;
+  padding: 0 0 4px 48px;
+}
