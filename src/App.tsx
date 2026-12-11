@@ -8,9 +8,8 @@ import { SettingsScreen } from './features/Settings';
 import { useApp } from './features/store';
 import { applyTheme } from './features/theme';
 import { settingsRepo } from './data/repo';
-import { loadSeed } from './data/seed';
+import { ensureSeed } from './data/seed';
 import { requestPersistence } from './data/storage';
-import { seedBundle } from './seed';
 
 export function App() {
   const [error, setError] = useState<string | null>(null);
@@ -19,7 +18,7 @@ export function App() {
   useEffect(() => {
     (async () => {
       try {
-        await loadSeed(seedBundle);
+        await ensureSeed();
         const settings = await settingsRepo.get();
         applyTheme(settings);
         useApp.getState().setSettings(settings);

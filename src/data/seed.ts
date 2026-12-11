@@ -1,6 +1,7 @@
 import { db } from './db';
 import { settingsRepo, insertProgramTree } from './repo';
 import { stamp } from './ids';
+import { seedVersion } from '../config';
 import type { Exercise } from './types';
 import type { SeedBundle } from './seedTypes';
 
@@ -34,4 +35,12 @@ export async function loadSeed(bundle: SeedBundle): Promise<boolean> {
     },
   );
   return true;
+}
+
+/** Loads the bundled seed content on first run or after a seed update. The big seed chunk is only fetched when needed. */
+export async function ensureSeed(): Promise<boolean> {
+  const settings = await settingsRepo.get();
+  if (settings.seedVersion >= seedVersion) return false;
+  const { seedBundle } = await import('../seed');
+  return loadSeed(seedBundle);
 }

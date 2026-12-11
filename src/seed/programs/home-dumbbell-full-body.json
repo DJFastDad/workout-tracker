@@ -1,0 +1,3535 @@
+{
+  "schemaVersion": 1,
+  "seedKey": "program-home-dumbbell-full-body",
+  "title": "Home Dumbbell Full Body",
+  "description": "Three full-body days that need only a pair of dumbbells and a bench or sturdy chair. Rep ranges are generous so you can progress by reps first and weight second. The last week is a lighter deload.",
+  "goal": "general",
+  "level": "beginner",
+  "equipmentTags": ["dumbbell_only", "at_home"],
+  "minutesPerWorkout": 35,
+  "days": [
+    {
+      "weekIndex": 0,
+      "dayIndex": 0,
+      "name": "Full Body A",
+      "exercises": [
+        {
+          "exercise": "goblet-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "one-arm-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-lateral-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 0,
+      "dayIndex": 1,
+      "name": "Full Body B",
+      "exercises": [
+        {
+          "exercise": "dumbbell-reverse-lunge",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "standing-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-hip-thrust",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-curl",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-dumbbell-extension",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 0,
+      "dayIndex": 2,
+      "name": "Full Body C",
+      "exercises": [
+        {
+          "exercise": "bulgarian-split-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "incline-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "bent-over-reverse-fly",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 10 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-calf-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "russian-twist",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 1,
+      "dayIndex": 0,
+      "name": "Full Body A",
+      "exercises": [
+        {
+          "exercise": "goblet-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "one-arm-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-lateral-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 1,
+      "dayIndex": 1,
+      "name": "Full Body B",
+      "exercises": [
+        {
+          "exercise": "dumbbell-reverse-lunge",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "standing-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-hip-thrust",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-curl",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-dumbbell-extension",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 1,
+      "dayIndex": 2,
+      "name": "Full Body C",
+      "exercises": [
+        {
+          "exercise": "bulgarian-split-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "incline-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "bent-over-reverse-fly",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 10 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-calf-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 7.5
+            }
+          ]
+        },
+        {
+          "exercise": "russian-twist",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 0,
+      "name": "Full Body A",
+      "exercises": [
+        {
+          "exercise": "goblet-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "one-arm-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-lateral-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 1,
+      "name": "Full Body B",
+      "exercises": [
+        {
+          "exercise": "dumbbell-reverse-lunge",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "standing-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-hip-thrust",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-curl",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-dumbbell-extension",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 2,
+      "name": "Full Body C",
+      "exercises": [
+        {
+          "exercise": "bulgarian-split-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "incline-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "bent-over-reverse-fly",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 10 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-calf-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "russian-twist",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 0,
+      "name": "Full Body A",
+      "exercises": [
+        {
+          "exercise": "goblet-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "one-arm-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-lateral-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 1,
+      "name": "Full Body B",
+      "exercises": [
+        {
+          "exercise": "dumbbell-reverse-lunge",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "standing-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-hip-thrust",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-curl",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-dumbbell-extension",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 2,
+      "name": "Full Body C",
+      "exercises": [
+        {
+          "exercise": "bulgarian-split-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "incline-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "bent-over-reverse-fly",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 10 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-calf-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "russian-twist",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 4,
+      "dayIndex": 0,
+      "name": "Full Body A",
+      "exercises": [
+        {
+          "exercise": "goblet-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "one-arm-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-lateral-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 4,
+      "dayIndex": 1,
+      "name": "Full Body B",
+      "exercises": [
+        {
+          "exercise": "dumbbell-reverse-lunge",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "standing-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-hip-thrust",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-curl",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-dumbbell-extension",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 4,
+      "dayIndex": 2,
+      "name": "Full Body C",
+      "exercises": [
+        {
+          "exercise": "bulgarian-split-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "incline-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "bent-over-reverse-fly",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 10 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-calf-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 8
+            }
+          ]
+        },
+        {
+          "exercise": "russian-twist",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 5,
+      "dayIndex": 0,
+      "name": "Full Body A",
+      "exercises": [
+        {
+          "exercise": "goblet-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "one-arm-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-lateral-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 60,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 5,
+      "dayIndex": 1,
+      "name": "Full Body B",
+      "exercises": [
+        {
+          "exercise": "dumbbell-reverse-lunge",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "standing-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "chest-supported-dumbbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-hip-thrust",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-curl",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "overhead-dumbbell-extension",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 10, "repMax": 15 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 10,
+              "repsMax": 15,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 5,
+      "dayIndex": 2,
+      "name": "Full Body C",
+      "exercises": [
+        {
+          "exercise": "bulgarian-split-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "incline-dumbbell-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "bent-over-reverse-fly",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 10 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 10,
+              "restSec": 75,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "dumbbell-calf-raise",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 12, "repMax": 20 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 60,
+              "loadType": "rpe",
+              "loadValue": null,
+              "rpeTarget": 6
+            }
+          ]
+        },
+        {
+          "exercise": "russian-twist",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 12,
+              "repsMax": 20,
+              "restSec": 45,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phases": [
+    { "name": "Build", "startWeek": 0, "endWeek": 4 },
+    { "name": "Deload", "startWeek": 5, "endWeek": 5 }
+  ]
+}

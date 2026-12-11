@@ -26,3 +26,13 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - Generator: small muscles (rear and side delts, forearms, calves, abs, obliques, adductors, traps) aim for half the weekly set target. When time or slots stop a muscle reaching target, a note says so; exercises and equipment are never relaxed.
 - Standards table is approximate community norms, in `src/seed/standards.json`. **(approximate)**
 - Every tunable number is in `src/config/index.ts`.
+
+## Milestone 3
+- 162 exercises and 10 programs, all written for this project. Program set and rep schemes are generic wave, linear and double-progression designs, not copies of any published program.
+- Seed validation lives in `src/data/validate.ts` (also used for program import) and the test `src/test/seed-content.test.ts`. `npm run build` runs that test first through `prebuild`, so a bad seed fails the build.
+- Seed JSON is loaded through a dynamic import, so it is only fetched on first run or after a seed update. The main bundle stays small; the seed chunk is about 800 kB (27 kB gzipped). The chunk warning limit is raised for this reason.
+- The beginner linear program leaves the first-week weight empty (`absolute` load with no value). The user picks a weight in week one and auto progression takes over, so the seed does not invent starting weights.
+- Percent-based seed programs use a percent of the training max asked for at Start. Their percentages sit between 62.5 and 92.5.
+- Equipment tags used for filtering: full_gym, garage_gym, dumbbell_only, at_home.
+- Exercises tagged for Strength Score: back and front squat (squat), conventional and sumo deadlift (deadlift), barbell bench press (bench), standing overhead press (ohp), pull-up, chin-up, weighted pull-up and barbell row (pull).
+- Bodyweight exercises (pull-ups, dips): the logger stores the added weight in `weightKg`, and records and e1RM use bodyweight plus added weight. This is wired up in Milestone 5.

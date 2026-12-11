@@ -5,6 +5,10 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
   base: './',
+  build: {
+    // The seed chunk (exercises and ten full programs) is large by design and only loaded on first run.
+    chunkSizeWarningLimit: 1200,
+  },
   plugins: [
     react(),
     VitePWA({

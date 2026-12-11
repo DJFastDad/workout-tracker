@@ -18,7 +18,7 @@ test('shell loads, seeds once, and reloads offline', async ({ page, context }) =
     .getByRole('navigation', { name: 'Main' })
     .getByRole('link', { name: 'Programs' })
     .click();
-  await expect(page.getByTestId('programs-count')).toHaveText(/\d+ programs/);
+  await expect(page.getByTestId('programs-count')).toHaveText('10 programs in your library');
 
   await context.setOffline(true);
   await page.reload();

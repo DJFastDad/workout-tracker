@@ -1,0 +1,3185 @@
+{
+  "schemaVersion": 1,
+  "seedKey": "program-full-body-linear-beginner",
+  "title": "Full Body Linear (Beginner)",
+  "description": "A simple three-day plan built on five barbell lifts. You pick the starting weights in week one, then add a small amount each time you complete every set. The last week is lighter to let you recover.",
+  "goal": "strength",
+  "level": "beginner",
+  "equipmentTags": ["full_gym", "garage_gym"],
+  "minutesPerWorkout": 35,
+  "days": [
+    {
+      "weekIndex": 0,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ],
+      "notes": "Pick a weight that leaves a rep or two in reserve on week 1. After that the app adds weight when every set is completed."
+    },
+    {
+      "weekIndex": 0,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 0,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 1,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 1,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 1,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 2,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 3,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 4,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 4,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 4,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 5,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 5,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 5,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 6,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 6,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 6,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 7,
+      "dayIndex": 0,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 7,
+      "dayIndex": 1,
+      "name": "Day B",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "standing-overhead-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "conventional-deadlift",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 240,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "lat-pulldown",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "double", "repMin": 8, "repMax": 12 },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 8,
+              "repsMax": 12,
+              "restSec": 90,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekIndex": 7,
+      "dayIndex": 2,
+      "name": "Day A",
+      "exercises": [
+        {
+          "exercise": "back-squat",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-bench-press",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 180,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "barbell-row",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "linear" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 5,
+              "repsMax": 5,
+              "restSec": 150,
+              "loadType": "absolute",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        },
+        {
+          "exercise": "plank",
+          "supersetGroup": null,
+          "notes": "",
+          "progressionRule": { "type": "none" },
+          "sets": [
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            },
+            {
+              "setType": "working",
+              "repsMin": 30,
+              "repsMax": 45,
+              "restSec": 60,
+              "loadType": "bodyweight",
+              "loadValue": null,
+              "rpeTarget": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phases": [
+    { "name": "Build", "startWeek": 0, "endWeek": 6 },
+    { "name": "Deload", "startWeek": 7, "endWeek": 7 }
+  ]
+}

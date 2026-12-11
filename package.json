@@ -11,7 +11,8 @@
     "test:cov": "vitest run --coverage",
     "e2e": "playwright test --trace off",
     "lint": "eslint . --max-warnings 0",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "prebuild": "vitest run src/test/seed-content.test.ts"
   },
   "dependencies": {
     "date-fns": "^4.4.0",

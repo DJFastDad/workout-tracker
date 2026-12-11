@@ -130,3 +130,24 @@ describe('database and seed loader', () => {
     expect(s.plateInventory.length).toBeGreaterThan(0);
   });
 });
+
+describe('real seed bundle', () => {
+  it('loads every program into the database with matching row counts', async () => {
+    const { seedBundle } = await import('../seed');
+    await db.delete();
+    useTestDb(`real-${Math.random()}`);
+    await loadSeed(seedBundle);
+    expect(await db.exercises.count()).toBe(seedBundle.exercises.length);
+    expect(await db.programs.count()).toBe(seedBundle.programs.length);
+    const expectedSets = seedBundle.programs.reduce(
+      (n, p) =>
+        n + p.days.reduce((m, d) => m + d.exercises.reduce((k, e) => k + e.sets.length, 0), 0),
+      0,
+    );
+    expect(await db.programSets.count()).toBe(expectedSets);
+    // Every program exercise points at a real exercise row; no custom exercises were invented.
+    const ids = new Set((await db.exercises.toArray()).map((e) => e.id));
+    for (const pe of await db.programExercises.toArray()) expect(ids.has(pe.exerciseId)).toBe(true);
+    expect((await db.exercises.toArray()).filter((e) => e.isCustom)).toEqual([]);
+  }, 30000);
+});
