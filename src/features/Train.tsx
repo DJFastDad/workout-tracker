@@ -1,4 +1,6 @@
+import { useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
+import { PlateSheet } from '../components/PlateSheet';
 import { Link, useNavigate } from 'react-router-dom';
 import { db } from '../data/db';
 import { getProgramDetail } from '../data/programs';
@@ -7,6 +9,7 @@ import { useApp } from './store';
 
 export function Train() {
   const nav = useNavigate();
+  const [plates, setPlates] = useState(false);
   const toast = useApp((s) => s.showToast);
   const open = useLiveQuery(async () => (await getOpenWorkout()) ?? null, []);
   const runs = useLiveQuery(async () => {
@@ -129,6 +132,7 @@ export function Train() {
         >
           Quick workout
         </button>
+        <button onClick={() => setPlates(true)}>Plate calculator</button>
       </div>
 
       {recent && recent.length > 0 && (
@@ -151,6 +155,7 @@ export function Train() {
           </ul>
         </>
       )}
+      {plates && <PlateSheet initialKg={0} onClose={() => setPlates(false)} />}
     </section>
   );
 }

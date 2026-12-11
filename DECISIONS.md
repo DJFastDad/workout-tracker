@@ -57,3 +57,11 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - **Schema v1 was edited** (added `workoutExerciseId` index on `loggedSets`) because nothing has shipped yet. From the first release, schema changes must be a new Dexie version.
 - **Rest timer** is not wired yet; it comes with M6 (`startsRest` is already in `domain/logger`).
 - Start another cycle raises each training max by `programFinish` (5 kg lower body, 2.5 kg upper body).
+
+## M6: Tools
+
+- **Rest timer** stores an end timestamp (not a countdown) in localStorage, so it stays correct when the page is backgrounded or reloaded. Default rest comes from the set's program rest, then Settings. In a superset it starts after the last exercise of the round (`startsRest`).
+- **Alert at the end of rest:** beep (Web Audio) and vibrate, each switchable in Settings. Platform limit: iOS Safari does not support `navigator.vibrate`, and a Home Screen web app cannot play sound or notify while the screen is locked. The timer is correct when you return, but you only hear or see it with the app open.
+- **Wake lock** is requested while a workout is open and re-requested when the app returns to the foreground. It needs iOS 18.4+ for Home Screen web apps; older versions silently skip it.
+- **Plate calculator** uses your plate inventory (per-side counts) and shows the nearest loadable totals when the target is not exact. It is available from a barbell exercise's menu and from the Train screen.
+- **Warm-ups** come from `config.warmup.steps` (40/60/80% of the first working set), rounded to loadable weights, skipping any that round to the bar or to the working weight. They are added once per exercise and never count toward volume or records.

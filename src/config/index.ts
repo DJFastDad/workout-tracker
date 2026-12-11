@@ -48,12 +48,16 @@ export const progression = {
 };
 
 export const warmup = {
+  restSec: 60,
   steps: [
     { pct: 40, reps: 5 },
     { pct: 60, reps: 3 },
     { pct: 80, reps: 2 },
   ],
 };
+
+/** Rest timer: button step, upper limit, and the beep. */
+export const restTimer = { adjustSec: 15, maxSec: 900, beepHz: 880, beepMs: 220, beeps: 3 };
 
 export const dropSet = { pctOfPrevious: 80 };
 

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import {
+  addWarmups,
   addExercise,
   addExerciseToFuture,
   addSet,
@@ -29,11 +30,16 @@ import { db } from '../data/db';
 import { originalProgramId, setRating, startNextCycle } from '../data/programs';
 import { useApp, useUnit } from './store';
 import { Sheet } from '../components/Sheet';
+import { PlateSheet } from '../components/PlateSheet';
+import { RestBar } from '../components/RestBar';
+import { useRest, unlockAudio } from './rest';
+import { useWakeLock } from './useWakeLock';
 import { WeightInput } from '../components/WeightInput';
 import { ExercisePicker } from '../components/ExercisePicker';
 import {
   nextActiveSet,
   nextSetType,
+  startsRest,
   previousFor,
   rankAlternatives,
   setLabels,
@@ -113,6 +119,10 @@ export function WorkoutScreen() {
   const [finished, setFinished] = useState<FinishResult | null>(null);
 
   const ended = view?.workout.endedAt != null;
+  const startRest = useRest((r) => r.start);
+  const stopRest = useRest((r) => r.stop);
+  const [plateFor, setPlateFor] = useState<number | null>(null);
+  useWakeLock(view !== undefined && view !== null && !ended);
   useEffect(() => {
     if (!view || ended) return;
     const t = setInterval(() => setNow(Date.now()), 1000);
@@ -151,8 +161,15 @@ export function WorkoutScreen() {
         await uncompleteSet(s.id);
         return;
       }
+      unlockAudio();
       const r = await completeSet(s.id);
       setActiveId(nextActiveSet(cardSets, s.id));
+      const members = cards.map((c) => ({
+        id: c.we.id,
+        order: c.we.order,
+        supersetGroup: c.we.supersetGroup,
+      }));
+      if (startsRest(members, s.workoutExerciseId) && r.restSec > 0) startRest(r.restSec);
       const card = cards.find((c) => c.we.id === s.workoutExerciseId);
       if (r.prs.length > 0 && card)
         setPrLine(
@@ -180,6 +197,7 @@ export function WorkoutScreen() {
 
   const doFinish = async () => {
     setConfirmFinish(false);
+    stopRest();
     const r = await finishWorkout(workout.id);
     if (r.discarded) {
       toast('Nothing was logged, so the workout was discarded');
@@ -318,6 +336,34 @@ export function WorkoutScreen() {
               Exercise notes
             </button>
             <button
+              onClick={async () => {
+                setMenuFor(null);
+                try {
+                  const n = await addWarmups(menuCard.we.id);
+                  toast(
+                    n > 0
+                      ? `Added ${n} warm-up set${n === 1 ? '' : 's'}`
+                      : 'No warm-up needed at this weight',
+                  );
+                } catch (e) {
+                  fail(e);
+                }
+              }}
+            >
+              Add warm-up sets
+            </button>
+            {menuCard.exercise.equipment === 'barbell' && (
+              <button
+                onClick={() => {
+                  const open = menuCard.sets.find((x) => !x.completedAt && x.setType !== 'warmup');
+                  setPlateFor((open ?? menuCard.sets[0])?.weightKg ?? 0);
+                  setMenuFor(null);
+                }}
+              >
+                Plate calculator
+              </button>
+            )}
+            <button
               className="danger"
               onClick={() => (askScope({ kind: 'delete', weId: menuCard.we.id }), setMenuFor(null))}
             >
@@ -376,6 +422,9 @@ export function WorkoutScreen() {
           </div>
         </Sheet>
       )}
+
+      {plateFor !== null && <PlateSheet initialKg={plateFor} onClose={() => setPlateFor(null)} />}
+      {!ended && <RestBar />}
 
       {confirmFinish && (
         <Sheet title="Finish workout?" onClose={() => setConfirmFinish(false)}>

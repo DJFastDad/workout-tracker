@@ -7,6 +7,7 @@ import { startNextCycle, startProgram } from '../data/programs';
 import { rebuildDerivedData, rebuildExercise } from '../data/derived';
 import {
   addExercise,
+  addWarmups,
   addSet,
   completeSet,
   deleteSet,
@@ -24,7 +25,12 @@ import {
 } from '../data/workouts';
 
 const ex = async (key: string) => (await db.exercises.where('seedKey').equals(key).first())!;
-const title = async (t: string) => (await db.programs.where('title').equals(t).first())!;
+const title = async (t: string) =>
+  (await db.programs
+    .where('title')
+    .equals(t)
+    .filter((p) => !p.runCopyOf)
+    .first())!;
 
 beforeEach(async () => {
   useTestDb(`wk-${Math.random()}`);
@@ -290,5 +296,28 @@ describe('next cycle', () => {
     expect(up.trainingMaxes[squat.id]).toBe(105);
     expect(up.trainingMaxes[bench.id]).toBe(102.5);
     expect([up.currentWeek, up.currentDay, up.status]).toEqual([0, 0, 'active']);
+  });
+});
+
+describe('warm-ups', () => {
+  it('adds loadable warm-up sets above the first working set, once', async () => {
+    const wid = await startQuickWorkout();
+    await addExercise(wid, (await ex('barbell-bench-press')).id);
+    let v = (await loadWorkout(wid))!;
+    await expect(addWarmups(v.cards[0].we.id)).rejects.toBeInstanceOf(WorkoutError); // no weight yet
+    await updateSet(v.cards[0].sets[0].id, { weightKg: 100, reps: 5 });
+    const n = await addWarmups(v.cards[0].we.id);
+    expect(n).toBe(3);
+    v = (await loadWorkout(wid))!;
+    const sets = v.cards[0].sets;
+    expect(sets.map((s) => s.setType).slice(0, 4)).toEqual([
+      'warmup',
+      'warmup',
+      'warmup',
+      'working',
+    ]);
+    expect(sets.map((s) => s.setIndex)).toEqual(sets.map((_, i) => i));
+    expect(sets.slice(0, 3).map((s) => s.weightKg)).toEqual([40, 60, 80]);
+    await expect(addWarmups(v.cards[0].we.id)).rejects.toBeInstanceOf(WorkoutError);
   });
 });

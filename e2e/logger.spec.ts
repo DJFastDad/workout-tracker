@@ -76,3 +76,32 @@ test('quick workout: zero weight is blocked, swap and discard work', async ({ pa
   await page.getByRole('button', { name: 'Discard workout' }).click();
   await expect(page.getByTestId('resume-banner')).toHaveCount(0);
 });
+
+test('rest timer starts after a set, plate calculator and warm-ups work', async ({ page }) => {
+  await page.goto('/');
+  await page.getByTestId('quick-workout').click();
+  await page.getByRole('button', { name: 'Add exercise' }).click();
+  await page.getByRole('searchbox', { name: 'Search exercises' }).fill('barbell bench');
+  await page
+    .getByRole('button', { name: /^Barbell Bench Press/ })
+    .first()
+    .click();
+  const card = page.getByRole('article').first();
+  await card.getByRole('textbox', { name: /Set 1 weight/ }).fill('100');
+  await card.getByRole('textbox', { name: /Set 1 reps/ }).fill('5');
+
+  await card.getByRole('button', { name: /Options for/ }).click();
+  await page.getByRole('button', { name: 'Add warm-up sets' }).click();
+  await expect(card.getByTestId('set-row')).toHaveCount(6);
+
+  await card.getByRole('button', { name: /Options for/ }).click();
+  await page.getByRole('button', { name: 'Plate calculator' }).click();
+  await expect(page.getByTestId('plate-result')).toContainText('Each side');
+  await page.getByRole('button', { name: 'Close' }).click();
+
+  await card.getByRole('button', { name: 'Complete set 1' }).click();
+  await expect(page.getByTestId('rest-bar')).toBeVisible();
+  await page.getByRole('button', { name: 'Add 15 seconds' }).click();
+  await page.getByRole('button', { name: 'Skip' }).click();
+  await expect(page.getByTestId('rest-bar')).toHaveCount(0);
+});

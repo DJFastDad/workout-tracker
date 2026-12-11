@@ -13,7 +13,7 @@ Resume here in a fresh session. Re-read the matching spec section at the start o
   - Edit, New and Generate buttons arrive with milestone 9
 - [x] 5. Workout logger: log, swap with scope, supersets, finish, resume, program advance, next cycle
   - 180 unit tests, 4 e2e pass (log + reload + finish, quick workout + swap + discard)
-- [ ] 6. Tools: rest timer, wake lock, plates, warm-ups
+- [x] 6. Tools: rest timer, wake lock, plate calculator, warm-ups (5 e2e, 183 unit)
 - [ ] 7. Progress: PRs, weekly report, calendar, bodyweight, photos, records
 - [ ] 8. Scores and analytics, auto progression
 - [ ] 9. Builder and generator

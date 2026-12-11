@@ -11,6 +11,8 @@ import {
   type PrevSet,
 } from '../domain/logger';
 import { roundForEquipment, targetWeightKg, type LoadContext } from '../domain/loads';
+import { warmup as warmupCfg } from '../config';
+import { warmupSets } from '../domain/warmup';
 import { suggest, type PastSession } from '../domain/progression';
 import { e1rmOfSet } from '../domain/records';
 import { countsAsWorking } from '../domain/volume';
@@ -750,3 +752,43 @@ export async function workoutSummary(workoutId: string) {
 }
 
 void newId;
+
+/** Adds warm-up sets above the first working set. Returns how many were added (0 if none were needed). */
+export async function addWarmups(workoutExerciseId: string): Promise<number> {
+  const we = await db.workoutExercises.get(workoutExerciseId);
+  if (!we) throw new WorkoutError('Exercise not found');
+  const exercise = await exerciseOf(we.exerciseId);
+  const settings = await settingsRepo.get();
+  const sets = (
+    await db.loggedSets.where('workoutExerciseId').equals(workoutExerciseId).toArray()
+  ).sort((a, b) => a.setIndex - b.setIndex);
+  if (sets.some((s) => s.setType === 'warmup'))
+    throw new WorkoutError('Warm-up sets are already there');
+  const first = sets.find((s) => countsAsWorking(s.setType));
+  if (!first || first.weightKg <= 0) throw new WorkoutError('Set a working weight first');
+  const ctx = await loadCtx(settings, exercise);
+  const bar = exercise.equipment === 'barbell' ? settings.defaultBarKg : 0;
+  const ws = warmupSets(first.weightKg, (kg) => roundForEquipment(kg, ctx), bar);
+  if (ws.length === 0) return 0;
+  const rows: LoggedSet[] = ws.map((w, i) => ({
+    ...stamp({}),
+    workoutExerciseId,
+    exerciseId: we.exerciseId,
+    workoutId: we.workoutId,
+    setIndex: i,
+    setType: 'warmup' as SetType,
+    weightKg: w.weight,
+    reps: w.reps,
+    rpe: null,
+    rir: null,
+    completedAt: null,
+    isPr: false,
+    e1rmKg: null,
+    restSec: warmupCfg.restSec,
+  }));
+  await db.transaction('rw', [db.loggedSets], async () => {
+    for (const s of sets) await db.loggedSets.update(s.id, { setIndex: s.setIndex + rows.length });
+    await db.loggedSets.bulkAdd(rows);
+  });
+  return rows.length;
+}

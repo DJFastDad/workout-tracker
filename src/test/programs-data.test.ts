@@ -18,7 +18,11 @@ import { insertProgramTree } from '../data/repo';
 import { stamp } from '../data/ids';
 
 const titleId = async (title: string) =>
-  (await db.programs.where('title').equals(title).first())!.id;
+  (await db.programs
+    .where('title')
+    .equals(title)
+    .filter((p) => !p.runCopyOf)
+    .first())!.id;
 
 beforeEach(async () => {
   useTestDb(`prog-${Math.random()}`);
