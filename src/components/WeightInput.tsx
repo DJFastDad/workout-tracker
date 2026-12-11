@@ -7,10 +7,11 @@ interface Props {
   onChangeKg: (kg: number | null) => void;
   label: string;
   id?: string;
+  extra?: React.InputHTMLAttributes<HTMLInputElement>;
 }
 
 /** Number field in the user's unit that stores kilograms. */
-export function WeightInput({ valueKg, unit, onChangeKg, label, id }: Props) {
+export function WeightInput({ valueKg, unit, onChangeKg, label, id, extra }: Props) {
   const shown = valueKg === null ? '' : String(displayWeight(valueKg, unit));
   const [text, setText] = useState(shown);
   // Re-sync when the stored value changes from outside (for example a unit switch), but not while typing.
@@ -25,6 +26,7 @@ export function WeightInput({ valueKg, unit, onChangeKg, label, id }: Props) {
       className="num"
       aria-label={`${label} (${unit})`}
       inputMode="decimal"
+      {...extra}
       value={text}
       onChange={(e) => {
         const raw = e.target.value.replace(',', '.');

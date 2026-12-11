@@ -17,7 +17,7 @@ async function quickLog(page: Page) {
   await card.getByRole('textbox', { name: /Set 1 weight/ }).fill('60');
   await card.getByRole('button', { name: 'Complete set 1' }).click();
   await page.getByRole('button', { name: 'Finish', exact: true }).click();
-  await page.getByRole('button', { name: 'Finish workout' }).click();
+  await page.getByRole('button', { name: 'Confirm' }).click();
   await expect(page.getByTestId('summary')).toBeVisible();
   const [img] = await Promise.all([
     page.waitForEvent('download'),

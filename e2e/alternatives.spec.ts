@@ -22,25 +22,23 @@ test('program alternatives show on the program and swap in one tap', async ({ pa
 
   const first = page.getByRole('article').first();
   await expect(first).toContainText('45° Incline Barbell Press');
-  await expect(first.getByTestId('set-target').first()).toHaveText('Target: 6-8 reps, RPE 6');
-  await first.getByRole('button', { name: /Options for/ }).click();
-  await page.getByRole('button', { name: 'Swap exercise' }).click();
+  await expect(first.getByTestId('set-target').first()).toHaveText('6-8 reps RPE 6');
+  await first.getByRole('button', { name: 'Swap exercise' }).click();
 
   const prescribed = page.getByTestId('picker-prescribed');
   await expect(prescribed.getByRole('button')).toHaveCount(2);
   await prescribed.getByRole('button', { name: /^45° Incline DB Press/ }).click();
-  await page.getByRole('button', { name: 'Today only' }).click();
+  await page
+    .getByRole('dialog', { name: 'Swap exercise' })
+    .getByRole('button', { name: 'Swap Exercise', exact: true })
+    .click();
+  await page.getByRole('button', { name: 'Just This Workout' }).click();
 
   await expect(page.getByRole('article').first()).toContainText('45° Incline DB Press');
   await expect(page.getByRole('article').first()).toContainText('Swapped');
 
   // The original is now offered as a way back.
-  await page
-    .getByRole('article')
-    .first()
-    .getByRole('button', { name: /Options for/ })
-    .click();
-  await page.getByRole('button', { name: 'Swap exercise' }).click();
+  await page.getByRole('article').first().getByRole('button', { name: 'Swap exercise' }).click();
   await expect(
     page
       .getByTestId('picker-prescribed')

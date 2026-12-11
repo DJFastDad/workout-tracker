@@ -980,3 +980,447 @@ ol.plain {
   font-size: 0.75rem;
   padding: 0 0 4px 48px;
 }
+
+/* Boostcamp-style workout screen: amber on black, scoped to the logger. */
+:root:has(.screen.workout) {
+  --bg: #0d0d0d;
+  --surface: #171717;
+  --surface-2: #242424;
+  --text: #f4f4f4;
+  --muted: #9b9b9b;
+  --border: #303030;
+  --accent: #fdb714;
+  --accent-text: #111111;
+  --danger: #f87171;
+  --warn: #fbbf24;
+  --ring: #ff8a1f;
+  color-scheme: dark;
+}
+.workout.kp-open {
+  padding-bottom: 340px;
+}
+.workout.kp-open .restbar {
+  bottom: 330px;
+}
+.wk-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+.wk-bar .back {
+  font-size: 1.6rem;
+  min-width: 32px;
+  justify-content: center;
+  color: var(--text);
+}
+.wk-tools {
+  display: flex;
+  gap: 2px;
+  flex: 1;
+}
+.wk-tools button {
+  background: transparent;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 2px 8px;
+  min-width: 48px;
+  color: var(--text);
+}
+.wk-tools span {
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+.wk-clock {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  padding: 0 6px;
+}
+.wk-bar .finish {
+  background: var(--accent);
+  color: var(--accent-text);
+  border: 0;
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 0 18px;
+  min-height: 38px;
+}
+.wk-title {
+  margin: 12px 0 10px;
+}
+.wk-title h1 {
+  font-size: 1.25rem;
+  margin: 0;
+  white-space: normal;
+}
+.wk-title p {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+}
+.card.exercise {
+  padding: 0 12px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.card.exercise.current {
+  border: 2px solid var(--ring);
+  padding: 0 11px 9px;
+}
+.card.exercise.folded {
+  padding-bottom: 0;
+}
+.ex-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  padding: 0;
+  color: var(--accent);
+}
+.ex-num {
+  font-weight: 600;
+  min-width: 18px;
+}
+.ex-name {
+  flex: 1;
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+.chev {
+  color: var(--text);
+  font-size: 1.1rem;
+}
+.cue {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: #cfcfcf;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.workout .set-head {
+  grid-template-columns: 36px minmax(0, 1fr) minmax(0, 1fr) 52px 52px 38px;
+  margin-top: 10px;
+}
+.workout .set-row {
+  grid-template-columns: 36px minmax(0, 1fr) minmax(0, 1fr) 108px 38px;
+  scroll-margin-bottom: 330px;
+  padding: 4px 0;
+}
+.workout .set-row.active {
+  background: transparent;
+}
+.setcell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pr-badge {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 0.55rem;
+  font-weight: 800;
+  border-radius: 4px;
+  padding: 0 4px;
+  margin-top: -2px;
+}
+.workout .set-row .prev {
+  font-size: 0.78rem;
+}
+.tgt {
+  text-align: center;
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
+.tgt span {
+  display: block;
+}
+.tgt span + span {
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+.pair {
+  display: flex;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.pair:focus-within {
+  outline: 2px solid var(--ring);
+  border-color: var(--ring);
+}
+.workout .set-row .pair input.num {
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  width: 50%;
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.workout .set-row .pair input.num + input.num {
+  border-left: 1px solid var(--border);
+}
+.workout .set-row:not(.done):not(.typed) .pair input.num:not(:focus) {
+  color: var(--muted);
+  font-weight: 400;
+}
+.workout .set-row.done input {
+  opacity: 1;
+}
+.workout .check {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--ring);
+  background: transparent;
+  color: transparent;
+  font-size: 1rem;
+  font-weight: 800;
+}
+.workout .check.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+.rpe-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 0 4px;
+  scroll-margin-bottom: 330px;
+}
+.rpe-row input.num {
+  width: 84px;
+  text-align: center;
+}
+.ex-foot {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+.ex-foot button {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  padding: 0 12px;
+}
+.ex-foot button:last-child {
+  margin-left: auto;
+  font-size: 1.3rem;
+}
+.keypad {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  background: #111;
+  border-top: 1px solid var(--border);
+  padding: 8px 8px calc(env(safe-area-inset-bottom) + 8px);
+  max-width: 720px;
+  margin: 0 auto;
+}
+.kp-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 8px;
+}
+.kp-tabs {
+  display: flex;
+  gap: 4px;
+}
+.kp-tabs button {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  padding: 6px 10px;
+  min-height: 36px;
+}
+.kp-tabs button.on {
+  color: var(--text);
+  font-weight: 700;
+}
+.kp-unit {
+  font-weight: 400;
+  font-size: 0.75rem;
+}
+.kp-next {
+  background: #fff;
+  color: #111;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 700;
+  padding: 0 18px;
+  min-height: 38px;
+}
+.kp-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+.kp-key {
+  min-height: 52px;
+  font-size: 1.35rem;
+  background: #2b2b2b;
+  border: 0;
+  border-radius: 8px;
+}
+.kp-key:active {
+  background: #3a3a3a;
+}
+.record-toast {
+  position: fixed;
+  top: calc(env(safe-area-inset-top) + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(calc(100% - 24px), 420px);
+  z-index: 60;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  background: #000;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 12px 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6);
+}
+.record-toast span {
+  display: block;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+.record-toast button {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+}
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+}
+.filters select {
+  width: auto;
+  min-height: 40px;
+  border-radius: 999px;
+}
+.pick.selected {
+  outline: 2px solid var(--accent);
+}
+.pick .count {
+  position: absolute;
+  right: 12px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.pick {
+  position: relative;
+}
+button.primary:disabled {
+  opacity: 0.4;
+}
+.sheet-backdrop.center {
+  align-items: center;
+}
+.sheet-backdrop.center .sheet {
+  border-radius: 18px;
+  width: min(92%, 420px);
+  padding-bottom: 8px;
+}
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+/* Train tab "next up" card */
+.eyebrow {
+  margin: 0 0 2px;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+.nextup h2 {
+  margin: 0;
+}
+.progressbar {
+  height: 6px;
+  background: var(--surface-2);
+  border-radius: 99px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+.progressbar > div {
+  height: 100%;
+  background: var(--accent);
+}
+.nextup .exlist {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.nextup .exlist li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: 0.9rem;
+}
+.nextup .exlist .muted {
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+.nextup .start {
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.05rem;
+  margin-top: 8px;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.tiles .btn {
+  justify-content: center;
+}
+.nextup {
+  --accent: #fdb714;
+  --accent-text: #111111;
+}
+.workout .set-type {
+  background: transparent;
+  border: 0;
+  min-width: 32px;
+  min-height: 44px;
+}

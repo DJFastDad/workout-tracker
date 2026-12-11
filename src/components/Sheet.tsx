@@ -5,10 +5,12 @@ interface Props {
   onClose: () => void;
   children: ReactNode;
   footer?: ReactNode;
+  /** Centered dialog instead of a bottom sheet. */
+  center?: boolean;
 }
 
 /** Bottom sheet dialog. Escape or a tap on the backdrop closes it; focus returns to where it was. */
-export function Sheet({ title, onClose, children, footer }: Props) {
+export function Sheet({ title, onClose, children, footer, center }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
@@ -21,7 +23,7 @@ export function Sheet({ title, onClose, children, footer }: Props) {
     };
   }, [onClose]);
   return (
-    <div className="sheet-backdrop" onClick={onClose}>
+    <div className={`sheet-backdrop${center ? ' center' : ''}`} onClick={onClose}>
       <div
         className="sheet"
         role="dialog"

@@ -8,6 +8,7 @@ interface Props {
   min?: number;
   max?: number;
   className?: string;
+  extra?: React.InputHTMLAttributes<HTMLInputElement>;
 }
 
 /** Number input that lets you clear and retype. Empty means null. Out-of-range values are clamped when you leave the field. */
@@ -19,6 +20,7 @@ export function NumField({
   min = 0,
   max = 9999,
   className = 'num',
+  extra,
 }: Props) {
   const parse = (t: string): number | null => {
     const n = decimal ? parseFloat(t.replace(',', '.')) : parseInt(t, 10);
@@ -36,6 +38,7 @@ export function NumField({
       className={className}
       aria-label={label}
       inputMode={decimal ? 'decimal' : 'numeric'}
+      {...extra}
       value={text}
       onChange={(e) => {
         setText(e.target.value);

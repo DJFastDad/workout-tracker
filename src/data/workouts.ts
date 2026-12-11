@@ -301,10 +301,18 @@ export async function uncompleteSet(setId: string): Promise<void> {
 }
 
 /** Edits a set. When weight changes on a planned set, later planned sets that still hold the old weight follow. */
-export async function updateSet(
-  setId: string,
-  patch: Partial<Pick<LoggedSet, 'weightKg' | 'reps' | 'rpe' | 'rir' | 'setType'>>,
-): Promise<void> {
+type SetPatch = Partial<Pick<LoggedSet, 'weightKg' | 'reps' | 'rpe' | 'rir' | 'setType'>>;
+
+// Edits run one after another. The on-screen keypad can fire several in quick succession, and the
+// "carry the weight to later sets" rule below reads the stored value, so overlapping edits would miss it.
+let setEdits: Promise<unknown> = Promise.resolve();
+export function updateSet(setId: string, patch: SetPatch): Promise<void> {
+  const run = setEdits.then(() => applySetEdit(setId, patch));
+  setEdits = run.catch(() => undefined);
+  return run;
+}
+
+async function applySetEdit(setId: string, patch: SetPatch): Promise<void> {
   const s = await db.loggedSets.get(setId);
   if (!s) return;
   await db.transaction('rw', [db.loggedSets], async () => {

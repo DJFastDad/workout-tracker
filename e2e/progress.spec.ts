@@ -26,7 +26,7 @@ async function logBench(page: import('@playwright/test').Page, weights: string[]
     await page.getByRole('button', { name: 'Skip' }).click();
   }
   await page.getByRole('button', { name: 'Finish', exact: true }).click();
-  await page.getByRole('button', { name: 'Finish workout' }).click();
+  await page.getByRole('button', { name: 'Confirm' }).click();
   await expect(page.getByTestId('summary')).toBeVisible();
 }
 

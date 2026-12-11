@@ -27,6 +27,7 @@ const BACKUP_SNOOZE_DAYS = 3;
 export function Train() {
   const nav = useNavigate();
   const [plates, setPlates] = useState(false);
+  const [showAll, setShowAll] = useState<Record<string, boolean>>({});
   const settings = useApp((st) => st.settings);
   const [dismissed, setDismissed] = useState<Record<string, string | null>>({});
   const dismiss = (k: string, value: string) => {
@@ -190,12 +191,31 @@ export function Train() {
       )}
 
       {runs.map(({ up, detail, today, weekDays, done }) => (
-        <div className="card" key={up.id} data-testid="active-program">
-          <h2>{detail.program.title}</h2>
-          <p className="muted">
-            Week {up.currentWeek + 1} of {detail.program.weeks}, day {up.currentDay + 1} of{' '}
-            {detail.program.daysPerWeek}
+        <div className="card nextup" key={up.id} data-testid="active-program">
+          <p className="eyebrow">
+            Next up · Week {up.currentWeek + 1} · Day {up.currentDay + 1}
           </p>
+          <h2>{today?.day.name ?? detail.program.title}</h2>
+          <p className="muted">
+            {detail.program.title}: week {up.currentWeek + 1} of {detail.program.weeks}, day{' '}
+            {up.currentDay + 1} of {detail.program.daysPerWeek}
+          </p>
+          <div
+            className="progressbar"
+            role="progressbar"
+            aria-label="Program progress"
+            aria-valuenow={Math.round(
+              (done.length / Math.max(1, detail.program.weeks * detail.program.daysPerWeek)) * 100,
+            )}
+            aria-valuemin={0}
+            aria-valuemax={100}
+          >
+            <div
+              style={{
+                width: `${Math.min(100, (done.length / Math.max(1, detail.program.weeks * detail.program.daysPerWeek)) * 100)}%`,
+              }}
+            />
+          </div>
           <button
             className="link"
             aria-pressed={up.autoProgression}
@@ -222,16 +242,30 @@ export function Train() {
           </ol>
           {today ? (
             <>
-              <p>
-                <strong>{today.day.name}</strong>
-              </p>
               <ul className="exlist">
-                {today.exercises.slice(0, 6).map((e) => (
-                  <li key={e.pe.id}>{e.exercise.name}</li>
-                ))}
-                {today.exercises.length > 6 && <li>and {today.exercises.length - 6} more</li>}
+                {(showAll[up.id] ? today.exercises : today.exercises.slice(0, 3)).map((e) => {
+                  const lo = Math.min(...e.sets.map((x) => x.repsMin));
+                  const hi = Math.max(...e.sets.map((x) => x.repsMax));
+                  return (
+                    <li key={e.pe.id}>
+                      <span>{e.exercise.name}</span>
+                      <span className="muted">
+                        {e.sets.length} sets
+                        {e.sets.length > 0 && ` · ${lo === hi ? lo : `${lo}-${hi}`} reps`}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
-              <button className="primary" onClick={() => start(up.id)}>
+              {today.exercises.length > 3 && (
+                <button
+                  className="link"
+                  onClick={() => setShowAll((m) => ({ ...m, [up.id]: !m[up.id] }))}
+                >
+                  {showAll[up.id] ? 'Show less' : `Show ${today.exercises.length - 3} more`}
+                </button>
+              )}
+              <button className="primary start" onClick={() => start(up.id)}>
                 {open && open.userProgramId === up.id ? 'Resume workout' : 'Start workout'}
               </button>
             </>
@@ -246,9 +280,24 @@ export function Train() {
           onClick={async () => nav(`/workout/${await startQuickWorkout()}`)}
           data-testid="quick-workout"
         >
-          Quick workout
+          ▸ Empty workout
         </button>
         <button onClick={() => setPlates(true)}>Plate calculator</button>
+      </div>
+      <h2 className="eyebrow">Quick actions</h2>
+      <div className="tiles">
+        <Link className="btn" to="/programs">
+          Your library
+        </Link>
+        <Link className="btn" to="/builder/new">
+          Create program
+        </Link>
+        <Link className="btn" to="/progress/photos">
+          Progress pics
+        </Link>
+        <Link className="btn" to="/progress/muscles">
+          Muscle tracker
+        </Link>
       </div>
 
       {recent && recent.length > 0 && (

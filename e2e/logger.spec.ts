@@ -21,6 +21,7 @@ test('log a program workout, survive a reload, finish and advance', async ({ pag
   await expect(page.getByRole('navigation', { name: 'Main' })).toHaveCount(0);
 
   const first = page.getByRole('article').first();
+  await expect(first).toBeVisible();
   const rows = first.getByTestId('set-row');
   const count = await rows.count();
   expect(count).toBeGreaterThan(1);
@@ -40,7 +41,7 @@ test('log a program workout, survive a reload, finish and advance', async ({ pag
 
   // Finish: the incomplete sets are removed and the program advances.
   await page.getByRole('button', { name: 'Finish', exact: true }).click();
-  await page.getByRole('button', { name: 'Finish workout' }).click();
+  await page.getByRole('button', { name: 'Confirm' }).click();
   await expect(page.getByTestId('summary')).toBeVisible();
   await page.getByRole('link', { name: /Back to Train/ }).click();
   await expect(page.getByTestId('resume-banner')).toHaveCount(0);
@@ -64,12 +65,15 @@ test('quick workout: zero weight is blocked, swap and discard work', async ({ pa
   await card.getByRole('button', { name: 'Complete set 1' }).click();
   await expect(card.getByRole('button', { name: 'Undo set 1' })).toBeVisible();
 
-  await card.getByRole('button', { name: /Options for/ }).click();
-  await page.getByRole('button', { name: 'Swap exercise' }).click();
+  await card.getByRole('button', { name: 'Swap exercise' }).click();
   await page.getByRole('searchbox', { name: 'Search exercises' }).fill('dumbbell bench');
   await page
     .getByRole('button', { name: /^Dumbbell Bench Press/ })
     .first()
+    .click();
+  await page
+    .getByRole('dialog', { name: 'Swap exercise' })
+    .getByRole('button', { name: 'Swap Exercise', exact: true })
     .click();
   await expect(page.getByRole('article')).toHaveCount(2);
 
