@@ -109,3 +109,10 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - **Number fields** clamp to their range when you leave the field, not while typing, so typing 1985 into a year works.
 - **Share images** are drawn on a canvas on the device and saved or shared as PNG. Nothing is uploaded. Layout is simple on purpose; the look is a decision you may want to change.
 - **Year in review** counts finished workouts and working sets only. "Streak" means consecutive calendar weeks with at least one workout (a daily streak would be near zero for most lifters). Biggest records rank by best estimated 1RM per exercise across the year.
+
+## M11: polish
+
+- **Touch targets and overflow** were checked by script at 390px on 14 routes: every button, link and field is at least 44px, and no page scrolls sideways. One inline link was too small and was fixed.
+- **Error boundary and not-found page** so a rendering bug or bad link never shows a blank screen. Data is not touched.
+- **Not done, on purpose:** drag to reorder, push notifications, Apple Health, iCloud sync. See the README for platform limits.
+- **Open question for you:** the pull-up score uses bodyweight plus added weight (see M8). Say if you want added weight only.

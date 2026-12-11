@@ -18,4 +18,4 @@ Resume here in a fresh session. Re-read the matching spec section at the start o
 - [x] 8. Scores and analytics: Strength Score (4 views), Muscle Tracker (heatmap, radar, table), Training Trends, auto progression wired in
 - [x] 9. Builder (plan view, week-by-week table, phases, duplicate week and day, reorder, progression rules) and generator screen
 - [x] 10. Backup, CSV, settings, reminders, share images, year in review (16 e2e, 235 unit)
-- [ ] 11. Polish, README, final end-to-end online and offline
+- [x] 11. Polish, README, final end-to-end online and offline (16 e2e incl. offline reload, 239 unit, domain branch coverage 91.4%)

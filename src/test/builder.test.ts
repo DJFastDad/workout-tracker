@@ -21,6 +21,8 @@ import {
   toggleSuperset,
   weekCount,
   renameDay,
+  replaceExerciseSets,
+  defaultSet,
   newExercise,
 } from '../domain/builder';
 import { validateProgramTree } from '../data/validate';
@@ -203,5 +205,33 @@ describe('phases and validation', () => {
     toggleSuperset(t, 0, 0, 0);
     removeExercise(t, 0, 0, 0);
     expect(JSON.stringify(t)).toBe(snapshot);
+  });
+});
+
+describe('builder edge cases', () => {
+  it('adds and removes an exercise in every week, and ignores out-of-range moves', () => {
+    let t = addWeek(base());
+    t = addExercise(t, 0, 0, 'bench-press', true);
+    expect(findDay(t, 0, 0)?.exercises.length).toBe(3);
+    expect(findDay(t, 1, 0)?.exercises.length).toBe(3);
+    t = removeExercise(t, 0, 0, 2, true);
+    expect(findDay(t, 1, 0)?.exercises.length).toBe(2);
+    expect(moveExercise(t, 0, 0, 0, -1)).toEqual(t);
+    expect(moveExercise(t, 0, 0, 1, 1)).toEqual(t);
+  });
+
+  it('supersets: toggling the last or a missing exercise changes nothing, toggling twice undoes it', () => {
+    const t = base();
+    expect(toggleSuperset(t, 0, 0, 1)).toEqual(t);
+    expect(toggleSuperset(t, 0, 0, 9)).toEqual(t);
+    const linked = toggleSuperset(t, 0, 0, 0);
+    expect(findDay(linked, 0, 0)?.exercises.map((e) => e.supersetGroup)).toEqual([1, 1]);
+    const undone = toggleSuperset(linked, 0, 0, 0);
+    expect(findDay(undone, 0, 0)?.exercises.map((e) => e.supersetGroup)).toEqual([null, null]);
+  });
+
+  it('replaces the sets of one exercise', () => {
+    const t = replaceExerciseSets(base(), 0, 0, 0, [defaultSet({ repsMin: 3, repsMax: 3 })]);
+    expect(findDay(t, 0, 0)?.exercises[0].sets.length).toBe(1);
   });
 });

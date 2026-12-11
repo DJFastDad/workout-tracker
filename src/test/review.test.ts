@@ -65,3 +65,16 @@ describe('year in review', () => {
     expect(r).toMatchObject({ workouts: 0, sets: 0, longestWeekStreak: 0, topLifts: [] });
   });
 });
+
+describe('year in review edge cases', () => {
+  it('ignores sets without an e1RM when ranking records and keeps the larger one', () => {
+    const workouts = [w('1', '2025-05-05')];
+    const sets = [
+      s('1', '2025-05-05', { e1rmKg: null }),
+      s('1', '2025-05-05', { e1rmKg: 100 }),
+      s('1', '2025-05-05', { e1rmKg: 90 }),
+      s('1', '2025-05-05', { e1rmKg: 110 }),
+    ];
+    expect(yearReview(workouts, sets, 2025, 1).biggestPrs[0].e1rmKg).toBe(110);
+  });
+});

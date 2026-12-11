@@ -33,7 +33,9 @@ export function Strength() {
       {!bodyweightKg && (
         <div className="banner">
           <p>The score compares your lifts with your bodyweight. Add your bodyweight to see it.</p>
-          <Link to="/progress/bodyweight">Add bodyweight</Link>
+          <Link className="link" to="/progress/bodyweight">
+            Add bodyweight
+          </Link>
         </div>
       )}
       {bodyweightKg && !score && (

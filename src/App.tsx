@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { HashRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { TabBar } from './components/TabBar';
 import { Train } from './features/Train';
 import { Programs } from './features/Programs';
@@ -98,6 +98,17 @@ function Shell() {
             <Route path="/progress/muscles" element={<Muscles />} />
             <Route path="/progress/trends" element={<Trends />} />
             <Route path="/progress/review" element={<YearReview />} />
+            <Route
+              path="*"
+              element={
+                <section className="screen">
+                  <h1>Page not found</h1>
+                  <Link className="link" to="/">
+                    Go to Train
+                  </Link>
+                </section>
+              }
+            />
             <Route path="/settings" element={<SettingsScreen />} />
           </Routes>
         </main>
