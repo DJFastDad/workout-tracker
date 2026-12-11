@@ -8,6 +8,8 @@ import { rebuildDerivedData, rebuildExercise } from '../data/derived';
 import {
   addExercise,
   addWarmups,
+  setAutoProgression,
+  resetToLastSession,
   addSet,
   completeSet,
   deleteSet,
@@ -319,5 +321,61 @@ describe('warm-ups', () => {
     expect(sets.map((s) => s.setIndex)).toEqual(sets.map((_, i) => i));
     expect(sets.slice(0, 3).map((s) => s.weightKg)).toEqual([40, 60, 80]);
     await expect(addWarmups(v.cards[0].we.id)).rejects.toBeInstanceOf(WorkoutError);
+  });
+});
+
+describe('auto progression', () => {
+  async function squatDayRun() {
+    const p = await title('Full Body Linear (Beginner)');
+    const squat = await ex('back-squat');
+    const upId = await startProgram(p.id, {});
+    const wid = await startWorkoutFromProgram(upId);
+    return { upId, wid, squat };
+  }
+
+  it('suggests more weight after a hit session, explains why, and the override is one tap', async () => {
+    const { upId, wid, squat } = await squatDayRun();
+    let v = (await loadWorkout(wid))!;
+    const card = v.cards.find((c) => c.exercise.id === squat.id)!;
+    expect(card.we.progressionNote).toBeNull(); // first session: no history
+    for (const s of card.sets) {
+      await updateSet(s.id, { weightKg: 100, reps: 5 });
+      await completeSet(s.id);
+    }
+    await finishWorkout(wid);
+    // Jump to the next planned day that also has a squat.
+    const up = (await db.userPrograms.get(upId))!;
+    const days = (await db.programDays.where('programId').equals(up.programId).toArray()).filter(
+      (d) => d.weekIndex === 0 && d.dayIndex > 0,
+    );
+    let found: string | null = null;
+    for (const d of days) {
+      await db.userPrograms.update(upId, { currentWeek: 0, currentDay: d.dayIndex });
+      const id = await startWorkoutFromProgram(upId);
+      const view = (await loadWorkout(id))!;
+      if (view.cards.some((c) => c.exercise.id === squat.id)) {
+        found = id;
+        break;
+      }
+      await db.loggedSets.where('workoutId').equals(id).delete();
+      await db.workoutExercises.where('workoutId').equals(id).delete();
+      await db.workouts.delete(id);
+    }
+    expect(found).not.toBeNull();
+    v = (await loadWorkout(found!))!;
+    const next = v.cards.find((c) => c.exercise.id === squat.id)!;
+    expect(next.sets[0].weightKg).toBe(105);
+    expect(next.we.progressionNote).toMatch(/^\+5 kg: hit 3 x 5/);
+    await resetToLastSession(next.we.id);
+    v = (await loadWorkout(found!))!;
+    const after = v.cards.find((c) => c.exercise.id === squat.id)!;
+    expect(after.sets.map((s) => s.weightKg)).toEqual([100, 100, 100]);
+    expect(after.we.progressionNote).toBeNull();
+  });
+
+  it('can be switched off for a run', async () => {
+    const { upId } = await squatDayRun();
+    await setAutoProgression(upId, false);
+    expect((await db.userPrograms.get(upId))!.autoProgression).toBe(false);
   });
 });

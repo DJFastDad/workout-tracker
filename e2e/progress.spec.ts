@@ -88,3 +88,37 @@ test('bodyweight and photos', async ({ page }) => {
   await page.getByRole('button', { name: /Compare \(2\)/ }).click();
   await expect(page.getByRole('dialog').getByRole('img')).toHaveCount(2);
 });
+
+test('strength score, muscle tracker and trends', async ({ page }) => {
+  await page.goto('/');
+  await logBench(page, ['100']);
+  await page.getByRole('link', { name: /Back to Train/ }).click();
+
+  // Without bodyweight there is a prompt, not a score.
+  await page.goto('/#/progress/strength');
+  await expect(page.getByText(/Add your bodyweight/)).toBeVisible();
+  await page.goto('/#/progress/bodyweight');
+  await page.getByRole('textbox', { name: /Bodyweight \(kg\)/ }).fill('80');
+  await page.getByRole('button', { name: 'Save' }).click();
+
+  await page.goto('/#/progress/strength');
+  await expect(page.getByTestId('score-card')).toContainText('68');
+  await expect(page.getByTestId('score-card')).toContainText('Advanced');
+  for (const v of ['Level', 'Max', 'Balance']) {
+    await page.getByRole('button', { name: v, exact: true }).click();
+  }
+  await expect(page.getByText(/lowest scoring lift|at least two lifts/)).toBeVisible();
+
+  await page.goto('/#/progress/muscles');
+  await expect(page.getByTestId('heatmap')).toBeVisible();
+  await page.getByRole('button', { name: 'Radar' }).click();
+  await expect(page.getByTestId('radar')).toBeVisible();
+  await page.getByRole('button', { name: 'Table' }).click();
+  await expect(page.getByTestId('muscle-table')).toContainText('Chest');
+  await expect(page.getByTestId('muscle-table')).toContainText('Below target');
+  await page.getByRole('button', { name: 'Last week' }).click();
+  await expect(page.getByText('No sets in this period.')).toBeVisible();
+
+  await page.goto('/#/progress/trends');
+  await expect(page.getByRole('img', { name: /Weekly volume/ })).toBeVisible();
+});

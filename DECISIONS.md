@@ -79,3 +79,13 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - **Photos** are shrunk to 1600 px on the long edge and re-encoded as JPEG (quality 0.85) before saving, to keep storage small. If the browser cannot decode a file, the original is stored. Compare supports 2 to 4 photos.
 - **History calendar** lists finished workouts per day; tapping a day lists them and each links to the editable workout.
 - Not yet in Progress (they belong to M8): Strength Score, Muscle Tracker, Training Trends.
+
+## M8: Scores, analytics, auto progression
+
+- **Strength Score formula is the spec's:** ratio = best e1RM / bodyweight, thresholds from `src/seed/standards.json` (approximate community numbers, marked as such in the file), sex and age factors from `config.scoring`. Overall = mean of the lift scores that have data. Needs a bodyweight; without one the screen asks for it instead of guessing.
+- **Epley on a single rep gives more than the weight lifted** (100 kg x 1 = 103.3 kg), because the spec says to use Epley everywhere. The "Actual 1RM" row on an exercise page shows the real heaviest single.
+- **Pull lift uses bodyweight plus added weight** for pull-ups and chin-ups, so an unweighted pull-up already scores. This is probably generous against the spec's 0.5 to 1.9 thresholds, which read more naturally as a row or a weighted pull-up. **Open question for you:** keep this, or score pull-ups on added weight only? (Confidence the current choice is too generous: about 65%.)
+- **Muscle Tracker** periods: this week, last week, and 4 weeks. The 4 week view shows the weekly average so the 10 to 20 band still applies; change is against the equally long period right before. The body map is a schematic with rectangles per muscle group, not an anatomical drawing. Every region also prints its number, and the table view lists status in words.
+- **Training Trends** covers 12 weeks: weekly volume, sessions per week, average RPE (only sets with an RPE) and sets per muscle for a chosen muscle.
+- **Auto progression** runs when a workout starts, can be switched off per running program on the Train card, and each suggestion is explained under the exercise name. "Use last session instead" resets the planned sets in one tap and leaves no trace: later suggestions are computed only from what you actually log.
+- Rules and increments are unchanged from M2 (`config.progression`); RPE-based rules use the last working set's RPE.

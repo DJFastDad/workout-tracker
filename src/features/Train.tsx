@@ -4,7 +4,12 @@ import { PlateSheet } from '../components/PlateSheet';
 import { Link, useNavigate } from 'react-router-dom';
 import { db } from '../data/db';
 import { getProgramDetail } from '../data/programs';
-import { getOpenWorkout, startQuickWorkout, startWorkoutFromProgram } from '../data/workouts';
+import {
+  getOpenWorkout,
+  setAutoProgression,
+  startQuickWorkout,
+  startWorkoutFromProgram,
+} from '../data/workouts';
 import { useApp } from './store';
 
 export function Train() {
@@ -87,6 +92,13 @@ export function Train() {
             Week {up.currentWeek + 1} of {detail.program.weeks}, day {up.currentDay + 1} of{' '}
             {detail.program.daysPerWeek}
           </p>
+          <button
+            className="link"
+            aria-pressed={up.autoProgression}
+            onClick={() => setAutoProgression(up.id, !up.autoProgression)}
+          >
+            Auto progression: {up.autoProgression ? 'on' : 'off'}
+          </button>
           <ol className="weekstrip" aria-label="This week">
             {weekDays.map((d) => {
               const isDone = done.some(

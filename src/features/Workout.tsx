@@ -18,6 +18,7 @@ import {
   setExerciseNotes,
   setWorkoutNotes,
   swapExercise,
+  resetToLastSession,
   uncompleteSet,
   updateSet,
   workoutSummary,
@@ -485,7 +486,14 @@ function ExerciseCard({
           </h2>
           {paired && <span className="tag">Superset {we.supersetGroup}</span>}
           {we.swappedFromExerciseId && <span className="tag">Swapped</span>}
-          {we.progressionNote && <p className="muted note">{we.progressionNote}</p>}
+          {we.progressionNote && (
+            <p className="muted note" data-testid="progression-note">
+              {we.progressionNote}{' '}
+              <button className="link" onClick={() => resetToLastSession(we.id)}>
+                Use last session instead
+              </button>
+            </p>
+          )}
           {we.notes && <p className="muted note">{we.notes}</p>}
         </div>
         <button onClick={onMenu} aria-label={`Options for ${exercise.name}`}>

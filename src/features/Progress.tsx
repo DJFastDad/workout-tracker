@@ -4,6 +4,7 @@ import { addWeeks } from 'date-fns';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../data/db';
 import { cacheWeeklyReport, readWeeklyReport, recentPrs } from '../data/progress';
+import { getStrengthData } from '../data/scores';
 import { useUnit } from './store';
 import { formatWeight } from '../domain/units';
 import { MUSCLE_LABELS } from '../config/vocab';
@@ -11,6 +12,7 @@ import { MUSCLE_LABELS } from '../config/vocab';
 export function Progress() {
   const unit = useUnit();
   const sets = useLiveQuery(() => db.loggedSets.filter((s) => s.completedAt !== null).count(), []);
+  const strength = useLiveQuery(() => getStrengthData(), []);
   const prs = useLiveQuery(() => recentPrs(), []);
   const [weekDate, setWeekDate] = useState(() => new Date());
   const result = useLiveQuery(() => readWeeklyReport(weekDate), [weekDate]);
@@ -38,6 +40,24 @@ export function Progress() {
 
       {sets > 0 && (
         <>
+          <Link className="card scorecard" to="/progress/strength" data-testid="score-summary">
+            <span className="muted">Strength Score</span>
+            {strength?.score ? (
+              <>
+                <span className="big">{Math.round(strength.score.overall)}</span>
+                <span>
+                  {strength.score.level}, {strength.score.included} of 5 lifts
+                </span>
+              </>
+            ) : (
+              <span>
+                {strength && !strength.bodyweightKg
+                  ? 'Add your bodyweight to see your score'
+                  : 'Log a main lift to see your score'}
+              </span>
+            )}
+          </Link>
+
           <div className="card" data-testid="pr-board">
             <h2>Recent records</h2>
             {prs && prs.length === 0 && (
@@ -124,6 +144,18 @@ export function Progress() {
       )}
 
       <div className="card">
+        <Link className="navrow" to="/progress/strength">
+          <span>Strength Score</span>
+          <span>›</span>
+        </Link>
+        <Link className="navrow" to="/progress/muscles">
+          <span>Muscle Tracker</span>
+          <span>›</span>
+        </Link>
+        <Link className="navrow" to="/progress/trends">
+          <span>Training trends</span>
+          <span>›</span>
+        </Link>
         <Link className="navrow" to="/progress/exercises">
           <span>Exercises, records and charts</span>
           <span>›</span>

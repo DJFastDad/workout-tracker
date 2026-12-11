@@ -7,6 +7,7 @@ import {
   advancePosition,
   dropWeight,
   prefill,
+  previousFor,
   summarizeWorkout,
   type PrevSet,
 } from '../domain/logger';
@@ -792,4 +793,39 @@ export async function addWarmups(workoutExerciseId: string): Promise<number> {
     await db.loggedSets.bulkAdd(rows);
   });
   return rows.length;
+}
+
+export async function setAutoProgression(userProgramId: string, on: boolean): Promise<void> {
+  await db.userPrograms.update(userProgramId, { autoProgression: on, updatedAt: nowIso() });
+}
+
+/**
+ * One-tap override of an auto progression suggestion: planned working sets go back to what you
+ * did last session. Nothing is remembered about the override, so the next suggestion is based
+ * only on what you actually log.
+ */
+export async function resetToLastSession(workoutExerciseId: string): Promise<void> {
+  const we = await db.workoutExercises.get(workoutExerciseId);
+  if (!we) return;
+  const prev = await previousSets(we.exerciseId, we.workoutId);
+  const sets = (
+    await db.loggedSets.where('workoutExerciseId').equals(workoutExerciseId).toArray()
+  ).sort((a, b) => a.setIndex - b.setIndex);
+  const types = sets.map((s) => s.setType);
+  await db.transaction('rw', [db.loggedSets, db.workoutExercises], async () => {
+    for (const [i, s] of sets.entries()) {
+      if (s.completedAt !== null) continue;
+      const p = previousFor(prev, types, i);
+      if (p)
+        await db.loggedSets.update(s.id, {
+          weightKg: p.weightKg,
+          reps: p.reps,
+          updatedAt: nowIso(),
+        });
+    }
+    await db.workoutExercises.update(workoutExerciseId, {
+      progressionNote: null,
+      updatedAt: nowIso(),
+    });
+  });
 }

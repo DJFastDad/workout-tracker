@@ -12,6 +12,9 @@ import { ExerciseRecords } from './features/progress/ExerciseRecords';
 import { Bodyweight } from './features/progress/Bodyweight';
 import { Photos } from './features/progress/Photos';
 import { History } from './features/progress/History';
+import { Strength } from './features/progress/Strength';
+import { Muscles } from './features/progress/Muscles';
+import { Trends } from './features/progress/Trends';
 import { SettingsScreen } from './features/Settings';
 import { useApp } from './features/store';
 import { applyTheme } from './features/theme';
@@ -74,6 +77,9 @@ function Shell() {
             <Route path="/progress/bodyweight" element={<Bodyweight />} />
             <Route path="/progress/photos" element={<Photos />} />
             <Route path="/progress/history" element={<History />} />
+            <Route path="/progress/strength" element={<Strength />} />
+            <Route path="/progress/muscles" element={<Muscles />} />
+            <Route path="/progress/trends" element={<Trends />} />
             <Route path="/settings" element={<SettingsScreen />} />
           </Routes>
         </main>

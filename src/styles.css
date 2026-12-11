@@ -791,3 +791,98 @@ a.plain {
   margin: 0 0 8px;
   font-size: 1.1rem;
 }
+
+/* body map and radar */
+.bodymap,
+.radar {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.body-head {
+  fill: var(--surface-2);
+  stroke: var(--border);
+}
+.body-label {
+  font-size: 11px;
+  fill: var(--muted);
+}
+.region rect {
+  stroke: var(--border);
+}
+.region text {
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--text);
+}
+.r-none rect {
+  fill: var(--surface-2);
+}
+.r-below rect {
+  fill: color-mix(in srgb, var(--accent) 30%, var(--surface-2));
+}
+.r-within rect {
+  fill: var(--accent);
+}
+.r-within text {
+  fill: var(--accent-text);
+}
+.r-above rect {
+  fill: var(--warn);
+}
+.r-above text {
+  fill: #fff;
+}
+.radar .ring {
+  fill: none;
+  stroke: var(--border);
+}
+.radar .shape {
+  fill: color-mix(in srgb, var(--accent) 35%, transparent);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+.radar .tick {
+  font-size: 8.5px;
+  fill: var(--muted);
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 8px 0;
+}
+.legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 4px;
+  vertical-align: -1px;
+  border: 1px solid var(--border);
+}
+.bar {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.big {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+a.scorecard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: inherit;
+}
