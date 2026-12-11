@@ -141,3 +141,15 @@ export const generator = {
   rpeMain: { start: 7.5, gain: 1 },
   rpeOther: { start: 8, gain: 1, gainIsolation: 1.5 },
 };
+
+/** Progress screen tunables. */
+export const progressView = {
+  recentPrs: 10,
+  movingAverageDays: 7,
+  repTableMax: 12,
+  photoMaxEdgePx: 1600,
+  photoQuality: 0.85,
+  compareMin: 2,
+  compareMax: 4,
+  trendWeeks: 12,
+};

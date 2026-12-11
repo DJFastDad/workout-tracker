@@ -478,7 +478,11 @@ function ExerciseCard({
     <article className={`card exercise${paired ? ' paired' : ''}`} aria-label={exercise.name}>
       <div className="ex-head">
         <div>
-          <h2>{exercise.name}</h2>
+          <h2>
+            <Link to={`/progress/exercise/${exercise.id}`} className="plain">
+              {exercise.name}
+            </Link>
+          </h2>
           {paired && <span className="tag">Superset {we.supersetGroup}</span>}
           {we.swappedFromExerciseId && <span className="tag">Swapped</span>}
           {we.progressionNote && <p className="muted note">{we.progressionNote}</p>}

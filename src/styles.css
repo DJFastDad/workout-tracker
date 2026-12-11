@@ -648,3 +648,146 @@ textarea {
 .warn {
   color: var(--warn);
 }
+
+/* progress */
+.chart {
+  margin: 8px 0;
+}
+.chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.chart .axis {
+  stroke: var(--border);
+}
+.chart .tick {
+  font-size: 9px;
+  fill: var(--muted);
+}
+.chart .main {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+.chart .raw {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+.chart .dot {
+  fill: var(--accent);
+}
+.navrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 4px;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+}
+.navrow:last-child {
+  border-bottom: none;
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+}
+.stat-grid div span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.stat-grid div strong {
+  font-size: 1.2rem;
+}
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+table.data th,
+table.data td {
+  text-align: left;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--border);
+}
+table.data td.n,
+table.data th.n {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.cal {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+.cal .dow {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.cal button,
+.cal .empty {
+  min-height: 44px;
+  min-width: 0;
+  padding: 0;
+}
+.cal button.has {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 700;
+  border-color: transparent;
+}
+.cal button.today {
+  outline: 2px solid var(--accent);
+}
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.photos button {
+  padding: 0;
+  height: 110px;
+  overflow: hidden;
+  position: relative;
+}
+.photos img,
+.compare img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.photos button[aria-pressed='true'] {
+  outline: 3px solid var(--accent);
+}
+.compare {
+  display: grid;
+  gap: 6px;
+}
+.compare.n2 {
+  grid-template-columns: 1fr 1fr;
+}
+.compare.n3,
+.compare.n4 {
+  grid-template-columns: 1fr 1fr;
+}
+.compare figure {
+  margin: 0;
+}
+.compare img {
+  aspect-ratio: 3 / 4;
+  height: auto;
+  border-radius: 10px;
+}
+a.plain {
+  color: inherit;
+  text-decoration: none;
+}
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}

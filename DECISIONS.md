@@ -3,6 +3,7 @@
 Choices where the specification was open. Approximate datasets are marked **(approximate)**.
 
 ## Milestone 1
+
 - Platform: PWA, because the user has an iPhone and wants no store account. Native was not requested.
 - Styling: plain CSS with variables (the spec allows Tailwind or CSS modules; plain CSS has no build step to maintain).
 - Routing: `react-router-dom` with `HashRouter`, so the app works on any static host and from the Home Screen without server rewrites.
@@ -15,6 +16,7 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - The installed Playwright version is pinned to the version that matches the pre-installed Chromium in this environment.
 
 ## Milestone 2
+
 - e1RM applies the spec formula as written, so a single rep gives about 3% above the weight (Epley with r = 1). Sets above 12 reps are ignored; RIR is added to reps.
 - Plate inventory `count` means plates owned per side (a pair counts as 1). `null` means unlimited, capped at 12 per side in searches.
 - `roundToLoadable` ties round up. A weight below the bar returns the bar. Non-barbell lifts use `roundToIncrement`.
@@ -28,6 +30,7 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - Every tunable number is in `src/config/index.ts`.
 
 ## Milestone 3
+
 - 162 exercises and 10 programs, all written for this project. Program set and rep schemes are generic wave, linear and double-progression designs, not copies of any published program.
 - Seed validation lives in `src/data/validate.ts` (also used for program import) and the test `src/test/seed-content.test.ts`. `npm run build` runs that test first through `prebuild`, so a bad seed fails the build.
 - Seed JSON is loaded through a dynamic import, so it is only fetched on first run or after a seed update. The main bundle stays small; the seed chunk is about 800 kB (27 kB gzipped). The chunk warning limit is raised for this reason.
@@ -38,6 +41,7 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - Bodyweight exercises (pull-ups, dips): the logger stores the added weight in `weightKg`, and records and e1RM use bodyweight plus added weight. This is wired up in Milestone 5.
 
 ## Milestone 4
+
 - `personalRecords.repCount` is stored as 0 (not null) when a record type has no rep count, because IndexedDB cannot index null in the compound index.
 - Deleting a seed program is always a soft delete, so a later seed update cannot bring it back. Deleting a user program with history is soft; an unused one is hard-deleted with its days, exercises and sets.
 - Segments: Library = seed and imported programs, Mine = created or generated, Saved = favorites.
@@ -65,3 +69,13 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - **Wake lock** is requested while a workout is open and re-requested when the app returns to the foreground. It needs iOS 18.4+ for Home Screen web apps; older versions silently skip it.
 - **Plate calculator** uses your plate inventory (per-side counts) and shows the nearest loadable totals when the target is not exact. It is available from a barbell exercise's menu and from the Train screen.
 - **Warm-ups** come from `config.warmup.steps` (40/60/80% of the first working set), rounded to loadable weights, skipping any that round to the bar or to the working weight. They are added once per exercise and never count toward volume or records.
+
+## M7: Progress
+
+- **Charts are hand-drawn SVG** (`components/LineChart`), no chart library, so nothing extra to ship or audit. Each chart has an `aria-label` that states the range and latest value.
+- **Exercise records** are reached from the Progress tab, from exercise names in a workout, and from exercise names in a program. The "best at N reps" table counts sets of N reps or more, so a heavy 8 also fills the 5-rep row.
+- **Weekly Report** is cached in `weeklyReports` and the cache is cleared whenever a set changes or a workout finishes. The read is side-effect free (safe inside live queries); the cache write happens in an effect.
+- **Bodyweight** keeps one entry per date. The newest entry also becomes the profile bodyweight used by pull-up style lifts and Strength Score.
+- **Photos** are shrunk to 1600 px on the long edge and re-encoded as JPEG (quality 0.85) before saving, to keep storage small. If the browser cannot decode a file, the original is stored. Compare supports 2 to 4 photos.
+- **History calendar** lists finished workouts per day; tapping a day lists them and each links to the editable workout.
+- Not yet in Progress (they belong to M8): Strength Score, Muscle Tracker, Training Trends.

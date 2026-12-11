@@ -690,6 +690,7 @@ export async function finishWorkout(workoutId: string): Promise<FinishResult> {
   }
   await saveOrder(workoutId, (l) => l.filter((x) => keep.has(x.id)));
   await db.workouts.update(workoutId, { endedAt: nowIso(), updatedAt: nowIso() });
+  await db.weeklyReports.clear();
 
   let programDone = false;
   let userProgram: UserProgram | null = null;

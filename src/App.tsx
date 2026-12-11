@@ -7,6 +7,11 @@ import { ProgramDetail } from './features/ProgramDetail';
 import { Toast } from './components/Toast';
 import { WorkoutScreen } from './features/Workout';
 import { Progress } from './features/Progress';
+import { ExerciseList } from './features/progress/ExerciseList';
+import { ExerciseRecords } from './features/progress/ExerciseRecords';
+import { Bodyweight } from './features/progress/Bodyweight';
+import { Photos } from './features/progress/Photos';
+import { History } from './features/progress/History';
 import { SettingsScreen } from './features/Settings';
 import { useApp } from './features/store';
 import { applyTheme } from './features/theme';
@@ -64,6 +69,11 @@ function Shell() {
             <Route path="/programs" element={<Programs />} />
             <Route path="/programs/:id" element={<ProgramDetail />} />
             <Route path="/progress" element={<Progress />} />
+            <Route path="/progress/exercises" element={<ExerciseList />} />
+            <Route path="/progress/exercise/:id" element={<ExerciseRecords />} />
+            <Route path="/progress/bodyweight" element={<Bodyweight />} />
+            <Route path="/progress/photos" element={<Photos />} />
+            <Route path="/progress/history" element={<History />} />
             <Route path="/settings" element={<SettingsScreen />} />
           </Routes>
         </main>

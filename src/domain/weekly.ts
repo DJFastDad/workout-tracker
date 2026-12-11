@@ -1,4 +1,5 @@
 import { addWeeks, format, startOfWeek } from 'date-fns';
+import type { SetType } from '../data/types';
 
 export const weekStartOf = (date: Date, weekStartDay: number): Date =>
   startOfWeek(date, { weekStartsOn: weekStartDay as 0 | 1 | 2 | 3 | 4 | 5 | 6 });
@@ -46,7 +47,7 @@ export interface ReportWorkout extends WorkoutSummary {
 
 export interface ReportSet {
   workoutId: string;
-  setType: string;
+  setType: SetType;
   weightKg: number;
   reps: number;
   isPr: boolean;

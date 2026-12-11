@@ -191,7 +191,8 @@ export function ProgramDetail() {
                   <ul className="exlist">
                     {exercises.map(({ pe, exercise, sets }) => (
                       <li key={pe.id}>
-                        {exercise.name} <span className="muted">{summarizeSets(sets)}</span>
+                        <Link to={`/progress/exercise/${exercise.id}`}>{exercise.name}</Link>{' '}
+                        <span className="muted">{summarizeSets(sets)}</span>
                       </li>
                     ))}
                   </ul>
