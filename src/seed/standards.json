@@ -1,0 +1,11 @@
+{
+  "notes": "Approximate bodyweight-ratio thresholds based on common community norms, not an authoritative standard. Edit freely; the score and level names are computed from these numbers.",
+  "levels": ["Novice", "Intermediate", "Advanced", "Elite", "Super Elite"],
+  "lifts": {
+    "squat": [0.75, 1.25, 1.75, 2.25, 3.0],
+    "deadlift": [1.0, 1.5, 2.0, 2.75, 3.5],
+    "bench": [0.5, 0.75, 1.25, 1.75, 2.25],
+    "ohp": [0.35, 0.55, 0.8, 1.1, 1.4],
+    "pull": [0.5, 0.75, 1.0, 1.5, 1.9]
+  }
+}

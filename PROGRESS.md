@@ -5,7 +5,8 @@ Resume here in a fresh session. Re-read the matching spec section at the start o
 - [x] 1. Skeleton, config, Dexie schema, repositories, seed loader, theme, tab shell, service worker
   - [x] Unit tests (4) pass; lint clean; build clean
   - [x] Offline reload verified by Playwright (`e2e/shell.spec.ts`)
-- [ ] 2. Pure domain logic with tests (coverage of `src/domain` at least 90%)
+- [x] 2. Pure domain logic with tests: 102 unit tests pass, `src/domain` coverage 97.5% statements, 89.8% branches
+  - e1RM, volume, units, plates, roundToLoadable, percent loads, warm-ups, progression (4 rules), PR records, muscle sets, weekly report and streak, Strength Score, generator (720-combination table test)
 - [ ] 3. Seed content and schema validation
 - [ ] 4. Programs: library, filters, detail, start with training maxes, import/export
 - [ ] 5. Workout logger
