@@ -1,0 +1,102 @@
+[
+  {
+    "seedKey": "back-squat",
+    "name": "Back Squat",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "adductors", "lower_back", "abs"],
+    "equipment": "barbell",
+    "movementPattern": "squat",
+    "strengthLift": "squat",
+    "instructions": "Set the bar on your upper back, brace, and sit down between your hips. Drive up while keeping your chest tall and knees tracking over your toes."
+  },
+  {
+    "seedKey": "conventional-deadlift",
+    "name": "Conventional Deadlift",
+    "primaryMuscles": ["glutes", "hamstrings", "lower_back"],
+    "secondaryMuscles": ["lats", "traps", "forearms", "quads"],
+    "equipment": "barbell",
+    "movementPattern": "hinge",
+    "strengthLift": "deadlift",
+    "instructions": "Stand with the bar over mid-foot and grip just outside your legs. Pull the slack out, push the floor away, and stand tall without leaning back."
+  },
+  {
+    "seedKey": "flat-barbell-bench-press",
+    "name": "Barbell Bench Press",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts", "triceps"],
+    "equipment": "barbell",
+    "movementPattern": "horizontal_press",
+    "strengthLift": "bench",
+    "instructions": "Lie with eyes under the bar, shoulder blades pinched, and feet planted. Lower to the lower chest and press back up over your shoulders."
+  },
+  {
+    "seedKey": "standing-overhead-press",
+    "name": "Standing Overhead Press",
+    "primaryMuscles": ["front_delts"],
+    "secondaryMuscles": ["side_delts", "triceps", "upper_back", "abs"],
+    "equipment": "barbell",
+    "movementPattern": "vertical_press",
+    "strengthLift": "ohp",
+    "instructions": "Hold the bar at your collarbone with squeezed glutes and ribs down. Press straight up, moving your head through once the bar passes your forehead."
+  },
+  {
+    "seedKey": "barbell-row",
+    "name": "Barbell Row",
+    "primaryMuscles": ["lats", "upper_back"],
+    "secondaryMuscles": ["biceps", "rear_delts", "lower_back", "forearms"],
+    "equipment": "barbell",
+    "movementPattern": "horizontal_pull",
+    "strengthLift": "pull",
+    "instructions": "Hinge until your torso is near parallel with a flat back. Pull the bar to your lower ribs and lower it under control."
+  },
+  {
+    "seedKey": "pull-up",
+    "name": "Pull-Up",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["biceps", "upper_back", "forearms", "abs"],
+    "equipment": "bodyweight",
+    "movementPattern": "vertical_pull",
+    "strengthLift": "pull",
+    "instructions": "Hang from the bar with hands just outside shoulder width. Pull your chest toward the bar, then lower to a full hang."
+  },
+  {
+    "seedKey": "dumbbell-curl",
+    "name": "Dumbbell Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["forearms"],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Stand tall with elbows at your sides. Curl the weights up without swinging and lower slowly."
+  },
+  {
+    "seedKey": "lateral-raise",
+    "name": "Dumbbell Lateral Raise",
+    "primaryMuscles": ["side_delts"],
+    "secondaryMuscles": ["traps"],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Hold light dumbbells at your sides with a slight elbow bend. Raise them out to shoulder height and lower with control."
+  },
+  {
+    "seedKey": "leg-press",
+    "name": "Leg Press",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings", "adductors"],
+    "equipment": "machine",
+    "movementPattern": "squat",
+    "strengthLift": null,
+    "instructions": "Place your feet shoulder width on the platform and lower until your knees are deeply bent. Press away without locking out hard."
+  },
+  {
+    "seedKey": "romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["lower_back", "forearms"],
+    "equipment": "barbell",
+    "movementPattern": "hinge",
+    "strengthLift": null,
+    "instructions": "Start standing with the bar at your hips. Push your hips back with soft knees until you feel a deep hamstring stretch, then stand up."
+  }
+]
