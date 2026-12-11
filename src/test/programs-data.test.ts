@@ -253,3 +253,60 @@ describe('program data', () => {
     expect(await db.programs.where('title').equals('Powerbuilding').count()).toBe(1);
   });
 });
+
+describe('builder saves', () => {
+  it('creates a user program, edits it in place keeping favorite and rating, and round-trips', async () => {
+    const { addExercise, addWeek, emptyTree, setWeekPrescription } =
+      await import('../domain/builder');
+    const { saveBuiltProgram, setFavorite, setRating } = await import('../data/programs');
+    let t = emptyTree();
+    t.title = 'My Plan';
+    t = addExercise(t, 0, 0, 'back-squat');
+    t = addWeek(t);
+    t = setWeekPrescription(t, 1, 0, 0, {
+      sets: 5,
+      repsMin: 3,
+      repsMax: 3,
+      loadType: 'pct1rm',
+      loadValue: 85,
+      rpeTarget: null,
+    });
+    const id = await saveBuiltProgram(null, t);
+    const row = (await db.programs.get(id))!;
+    expect([row.origin, row.weeks, row.daysPerWeek]).toEqual(['user', 2, 1]);
+    const d = (await getProgramDetail(id))!;
+    expect(d.days[1].exercises[0].sets.length).toBe(5);
+    expect(d.days[1].exercises[0].sets[0]).toMatchObject({ loadType: 'pct1rm', loadValue: 85 });
+
+    await setFavorite(id, true);
+    await setRating(id, 4);
+    t = addExercise(t, 0, 0, 'barbell-row', true);
+    t.title = 'My Plan v2';
+    await saveBuiltProgram(id, t);
+    const after = (await db.programs.get(id))!;
+    expect([after.title, after.favorite, after.userRating, after.id]).toEqual([
+      'My Plan v2',
+      true,
+      4,
+      id,
+    ]);
+    expect(await db.programDays.where('programId').equals(id).count()).toBe(2);
+    expect((await exportProgramTree(id))!.days.map((x) => x.exercises.length)).toEqual([2, 2]);
+    // no orphans from the first save
+    const dayIds = (await db.programDays.where('programId').equals(id).toArray()).map((x) => x.id);
+    const pes = await db.programExercises.toArray();
+    expect(pes.filter((p) => dayIds.includes(p.programDayId)).length).toBe(4);
+    expect(await db.programSets.count()).toBeGreaterThan(0);
+    const setOwners = new Set((await db.programSets.toArray()).map((s) => s.programExerciseId));
+    const peIds = new Set(pes.map((p) => p.id));
+    expect([...setOwners].every((o) => peIds.has(o))).toBe(true);
+  });
+
+  it('rejects an invalid program and saves nothing', async () => {
+    const { emptyTree } = await import('../domain/builder');
+    const { saveBuiltProgram } = await import('../data/programs');
+    const before = await db.programs.count();
+    await expect(saveBuiltProgram(null, emptyTree())).rejects.toThrow();
+    expect(await db.programs.count()).toBe(before);
+  });
+});

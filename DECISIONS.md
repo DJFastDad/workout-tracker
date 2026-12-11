@@ -89,3 +89,12 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - **Training Trends** covers 12 weeks: weekly volume, sessions per week, average RPE (only sets with an RPE) and sets per muscle for a chosen muscle.
 - **Auto progression** runs when a workout starts, can be switched off per running program on the Train card, and each suggestion is explained under the exercise name. "Use last session instead" resets the planned sets in one tap and leaves no trace: later suggestions are computed only from what you actually log.
 - Rules and increments are unchanged from M2 (`config.progression`); RPE-based rules use the last working set's RPE.
+
+## M9: Builder and generator
+
+- **The builder edits the same portable program shape** used for export and import, through pure functions (`domain/builder.ts`, 12 unit tests). Saving validates with the same schema check as import, so anything the builder saves can also be exported and re-imported.
+- **Day slots are shared by every week.** Adding, removing, moving or duplicating a day changes the slot in all weeks, because the schema and the Train screen need every week to have the same number of days. Exercises can be added or removed for one week or all weeks (default: all weeks, so a new exercise never leaves an empty day in a later week, which the schema rejects).
+- **Week-by-week view** edits sets, rep range, load (weight, percent of max, RPE or bodyweight) and RPE per exercise per week; each row sets all working sets of that exercise in that week. Different loads per set inside one week are edited in the Plan view's exercise editor.
+- **Editing a built-in program edits a copy** ("Copy of ...") so the bundled programs stay as shipped. Your own, imported and generated programs are edited in place and keep their favorite, rating and notes. Programs you already started keep running from their own copy, so editing does not change a run in progress.
+- **Drag to reorder** is not built. Reordering uses up and down buttons everywhere, which the spec lists as the accessible alternative. Dragging would be a nice addition on a touch screen. This is a deliberate gap, listed in the final report.
+- **The generator** is the M2 pure generator, now with a screen: goal, experience, days (2 to 6), session minutes, equipment, weeks, and exercises to avoid. It never contacts anything; it shows any constraint it had to relax as notes before you save.

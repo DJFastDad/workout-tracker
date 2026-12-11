@@ -1,5 +1,6 @@
 import { db } from './db';
-import { cloneProgram, insertProgramTree } from './repo';
+import { cloneProgram, insertProgramTree, replaceProgramTree } from './repo';
+import { phaseProblems } from '../domain/builder';
 import { nowIso } from './ids';
 import { validateProgramTree } from './validate';
 import { PROGRAM_SCHEMA_VERSION, type ProgramTree } from './programTree';
@@ -359,4 +360,23 @@ export async function startNextCycle(userProgramId: string): Promise<string> {
     bumped[exerciseId] = kg + bump;
   }
   return startProgram(await originalProgramId(up.programId), bumped);
+}
+
+/** Saves a program from the builder or generator. A null id creates a new program; otherwise it is rewritten in place. */
+export async function saveBuiltProgram(
+  programId: string | null,
+  tree: ProgramTree,
+): Promise<string> {
+  const errors = [...validateProgramTree(tree), ...phaseProblems(tree)];
+  if (errors.length > 0) throw new Error(errors.slice(0, 3).join('. '));
+  if (programId === null) return insertProgramTree(tree, 'user');
+  await replaceProgramTree(programId, tree);
+  return programId;
+}
+
+/** Saves a generated tree as a program in Mine. */
+export async function saveGeneratedProgram(tree: ProgramTree): Promise<string> {
+  const errors = validateProgramTree(tree);
+  if (errors.length > 0) throw new Error(errors.slice(0, 3).join('. '));
+  return insertProgramTree(tree, 'generated');
 }

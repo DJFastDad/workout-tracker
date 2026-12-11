@@ -79,6 +79,18 @@ export function ProgramDetail() {
       navigate(`/programs/${newId}`);
     }
   };
+  const edit = async () => {
+    if (program.origin === 'seed') {
+      // Built-in programs stay as shipped; edit a copy instead.
+      const newId = await duplicateProgram(program.id);
+      if (newId) {
+        toast('Editing a copy of the built-in program');
+        navigate(`/builder/${newId}`);
+      }
+      return;
+    }
+    navigate(`/builder/${program.id}`);
+  };
   const remove = async () => {
     await deleteProgram(program.id);
     toast('Program deleted');
@@ -140,6 +152,7 @@ export function ProgramDetail() {
         <button className="primary" onClick={() => setStarting(true)}>
           Start Program
         </button>
+        <button onClick={edit}>Edit</button>
         <button onClick={copy}>Duplicate</button>
         <button onClick={exportIt}>Export JSON</button>
         <button className="danger" onClick={() => setConfirmDelete(true)}>

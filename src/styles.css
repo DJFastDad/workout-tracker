@@ -886,3 +886,71 @@ a.scorecard {
   text-decoration: none;
   color: inherit;
 }
+
+/* builder */
+.brow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-top: 1px solid var(--border);
+  padding: 4px 0;
+}
+.brow .bname {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+}
+.brow .bname .muted {
+  font-size: 0.8rem;
+}
+.setedit {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+}
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.grid3 label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.75rem;
+  color: var(--muted);
+  gap: 2px;
+}
+input.num {
+  min-height: 44px;
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 10px;
+  text-align: center;
+  padding: 0 4px;
+}
+table.wt td {
+  vertical-align: top;
+  padding: 4px 2px;
+}
+table.wt td.reps {
+  min-width: 96px;
+}
+table.wt td.reps input {
+  width: 46px;
+  display: inline-block;
+}
+table.wt select,
+table.wt input.num {
+  min-width: 56px;
+}
+.weekrow {
+  border-top: 1px solid var(--border);
+  padding: 8px 0;
+}

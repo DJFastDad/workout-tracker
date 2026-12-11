@@ -6,6 +6,8 @@ import { Programs } from './features/Programs';
 import { ProgramDetail } from './features/ProgramDetail';
 import { Toast } from './components/Toast';
 import { WorkoutScreen } from './features/Workout';
+import { Builder } from './features/Builder';
+import { Generate } from './features/Generate';
 import { Progress } from './features/Progress';
 import { ExerciseList } from './features/progress/ExerciseList';
 import { ExerciseRecords } from './features/progress/ExerciseRecords';
@@ -71,6 +73,9 @@ function Shell() {
             <Route path="/" element={<Train />} />
             <Route path="/programs" element={<Programs />} />
             <Route path="/programs/:id" element={<ProgramDetail />} />
+            <Route path="/generate" element={<Generate />} />
+            <Route path="/builder/new" element={<Builder />} />
+            <Route path="/builder/:id" element={<Builder />} />
             <Route path="/progress" element={<Progress />} />
             <Route path="/progress/exercises" element={<ExerciseList />} />
             <Route path="/progress/exercise/:id" element={<ExerciseRecords />} />

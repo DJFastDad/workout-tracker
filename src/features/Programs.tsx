@@ -47,6 +47,14 @@ export function Programs() {
         <h1>Programs</h1>
         <button onClick={() => setImporting(true)}>Import</button>
       </div>
+      <div className="actions" style={{ marginTop: 0 }}>
+        <Link className="btn primary" to="/generate">
+          Generate program
+        </Link>
+        <Link className="btn" to="/builder/new">
+          New program
+        </Link>
+      </div>
       <div className="seg" role="group" aria-label="Segment" style={{ marginBottom: 8 }}>
         {SEGMENTS.map((s) => (
           <button

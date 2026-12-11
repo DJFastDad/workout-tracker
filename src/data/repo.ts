@@ -84,12 +84,20 @@ export const programRepo = {
   get: (id: string) => db.programs.get(id),
 };
 
-/** Insert a portable program tree. Resolves exercises by seedKey, then by name; creates custom ones if absent. */
-export async function insertProgramTree(
+interface Rows {
+  program: Program;
+  newExercises: Exercise[];
+  days: ProgramDay[];
+  progExercises: ProgramExercise[];
+  sets: ProgramSet[];
+}
+
+/** Turns a portable tree into database rows. Resolves exercises by seedKey, then by name; creates custom ones if absent. */
+async function buildRows(
   tree: ProgramTree,
   origin: Program['origin'],
   extra: Partial<Program> = {},
-): Promise<string> {
+): Promise<Rows> {
   const exercises = await db.exercises.toArray();
   const bySeed = new Map(
     exercises.filter((e) => e.seedKey).map((e) => [e.seedKey as string, e.id]),
@@ -167,18 +175,66 @@ export async function insertProgramTree(
     });
   }
 
-  await db.transaction(
-    'rw',
-    [db.programs, db.programDays, db.programExercises, db.programSets, db.exercises],
-    async () => {
-      if (newExercises.length) await db.exercises.bulkAdd(newExercises);
-      await db.programs.add(program);
-      await db.programDays.bulkAdd(days);
-      await db.programExercises.bulkAdd(progExercises);
-      await db.programSets.bulkAdd(sets);
-    },
-  );
+  return { program, newExercises, days, progExercises, sets };
+}
+
+const TABLES = () => [
+  db.programs,
+  db.programDays,
+  db.programExercises,
+  db.programSets,
+  db.exercises,
+];
+
+/** Insert a portable program tree as a new program. */
+export async function insertProgramTree(
+  tree: ProgramTree,
+  origin: Program['origin'],
+  extra: Partial<Program> = {},
+): Promise<string> {
+  const { program, newExercises, days, progExercises, sets } = await buildRows(tree, origin, extra);
+  await db.transaction('rw', TABLES(), async () => {
+    if (newExercises.length) await db.exercises.bulkAdd(newExercises);
+    await db.programs.add(program);
+    await db.programDays.bulkAdd(days);
+    await db.programExercises.bulkAdd(progExercises);
+    await db.programSets.bulkAdd(sets);
+  });
   return program.id;
+}
+
+/** Rewrites a program's days, exercises and sets from a tree, keeping its id, favorite, rating and notes. */
+export async function replaceProgramTree(programId: string, tree: ProgramTree): Promise<void> {
+  const old = await db.programs.get(programId);
+  if (!old) throw new Error('Program not found');
+  const { program, newExercises, days, progExercises, sets } = await buildRows(tree, old.origin, {
+    id: programId,
+    createdAt: old.createdAt,
+    favorite: old.favorite,
+    userRating: old.userRating,
+    notes: old.notes,
+    seedKey: old.seedKey,
+    seedOrder: old.seedOrder,
+    runCopyOf: old.runCopyOf,
+  });
+  await db.transaction('rw', TABLES(), async () => {
+    const oldDays = await db.programDays.where('programId').equals(programId).toArray();
+    const oldPes = await db.programExercises
+      .where('programDayId')
+      .anyOf(oldDays.map((d) => d.id))
+      .toArray();
+    await db.programSets
+      .where('programExerciseId')
+      .anyOf(oldPes.map((p) => p.id))
+      .delete();
+    await db.programExercises.bulkDelete(oldPes.map((p) => p.id));
+    await db.programDays.bulkDelete(oldDays.map((d) => d.id));
+    if (newExercises.length) await db.exercises.bulkAdd(newExercises);
+    await db.programs.put(program);
+    await db.programDays.bulkAdd(days);
+    await db.programExercises.bulkAdd(progExercises);
+    await db.programSets.bulkAdd(sets);
+  });
 }
 
 export { seedVersion };

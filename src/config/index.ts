@@ -87,6 +87,8 @@ export const scoring = {
 };
 
 export const generator = {
+  /** Choices offered by the Generate screen. */
+  ui: { sessionMinutes: [30, 45, 60, 75, 90], weeks: [4, 6, 8, 10, 12] },
   defaultWeeks: 8,
   weeklySetTargets: {
     beginner: { min: 10, max: 12 },
@@ -152,4 +154,13 @@ export const progressView = {
   compareMin: 2,
   compareMax: 4,
   trendWeeks: 12,
+};
+
+/** Program builder defaults for new programs, exercises and sets. */
+export const builder = {
+  defaultSets: 3,
+  defaultRepsMin: 8,
+  defaultRepsMax: 12,
+  defaultRestSec: 90,
+  defaultMinutes: 60,
 };
