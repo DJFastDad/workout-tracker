@@ -73,13 +73,11 @@ test('programs: filter, search, start with training maxes, export and import', a
 
   // A bad file is rejected and nothing changes.
   await page.getByRole('button', { name: 'Import' }).click();
-  await page
-    .getByLabel('Program file')
-    .setInputFiles({
-      name: 'bad.json',
-      mimeType: 'application/json',
-      buffer: Buffer.from('{"title": 5}'),
-    });
+  await page.getByLabel('Program file').setInputFiles({
+    name: 'bad.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from('{"title": 5}'),
+  });
   await expect(page.getByRole('alert')).toContainText('Nothing was changed');
   await page.getByRole('button', { name: 'Close' }).click();
   await expect(page.getByTestId('program-card')).toHaveCount(11);

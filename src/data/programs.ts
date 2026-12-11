@@ -1,5 +1,5 @@
 import { db } from './db';
-import { insertProgramTree } from './repo';
+import { cloneProgram, insertProgramTree } from './repo';
 import { nowIso } from './ids';
 import { validateProgramTree } from './validate';
 import { PROGRAM_SCHEMA_VERSION, type ProgramTree } from './programTree';
@@ -16,12 +16,14 @@ import type { ProgramListItem } from '../domain/programFilter';
 import { stamp } from './ids';
 
 export async function listProgramItems(): Promise<ProgramListItem[]> {
-  const [programs, userPrograms] = await Promise.all([
-    db.programs.filter((p) => !p.deletedAt).toArray(),
-    db.userPrograms.toArray(),
-  ]);
+  const [all, userPrograms] = await Promise.all([db.programs.toArray(), db.userPrograms.toArray()]);
+  const programs = all.filter((p) => !p.deletedAt && !p.runCopyOf);
+  // A started program runs from a private copy; count its runs against the original.
+  const originalOf = new Map(
+    all.filter((p) => p.runCopyOf).map((p) => [p.id, p.runCopyOf as string]),
+  );
   return programs.map((p) => {
-    const runs = userPrograms.filter((u) => u.programId === p.id);
+    const runs = userPrograms.filter((u) => (originalOf.get(u.programId) ?? u.programId) === p.id);
     return {
       id: p.id,
       title: p.title,
@@ -210,12 +212,14 @@ export async function importProgram(tree: ProgramTree): Promise<string> {
 }
 
 export async function duplicateProgram(programId: string): Promise<string | null> {
-  const tree = await exportProgramTree(programId);
-  if (!tree) return null;
-  const id = await insertProgramTree({ ...tree, title: `Copy of ${tree.title}` }, 'user');
   const orig = await db.programs.get(programId);
-  if (orig?.notes) await db.programs.update(id, { notes: orig.notes });
-  return id;
+  if (!orig || orig.deletedAt) return null;
+  return cloneProgram(programId, {
+    title: `Copy of ${orig.title}`,
+    origin: 'user',
+    favorite: false,
+    userRating: null,
+  });
 }
 
 export const setFavorite = (id: string, favorite: boolean) =>
@@ -229,11 +233,13 @@ export const setProgramNotes = (id: string, notes: string) =>
 export async function deleteProgram(id: string): Promise<'soft' | 'hard'> {
   const program = await db.programs.get(id);
   if (!program) return 'hard';
-  const used = (await db.userPrograms.where('programId').equals(id).count()) > 0;
+  const copies = await db.programs.filter((p) => p.runCopyOf === id).toArray();
+  const runIds = [id, ...copies.map((c) => c.id)];
+  const used = (await db.userPrograms.where('programId').anyOf(runIds).count()) > 0;
   if (used || program.origin === 'seed') {
     await db.transaction('rw', [db.programs, db.userPrograms], async () => {
       await db.programs.update(id, { deletedAt: nowIso() });
-      const runs = await db.userPrograms.where('programId').equals(id).toArray();
+      const runs = await db.userPrograms.where('programId').anyOf(runIds).toArray();
       for (const r of runs)
         if (r.status === 'active')
           await db.userPrograms.update(r.id, { status: 'paused', updatedAt: nowIso() });
@@ -293,6 +299,7 @@ export async function trainingMaxNeeds(programId: string): Promise<TrainingMaxNe
   return out;
 }
 
+/** Starts a program. It runs from a private copy so editing a run never changes the library program. */
 export async function startProgram(
   programId: string,
   trainingMaxes: Record<string, number>,
@@ -302,9 +309,23 @@ export async function startProgram(
   const hasRules = detail.days.some((d) =>
     d.exercises.some((e) => e.pe.progressionRule.type !== 'none'),
   );
+  // Starting a program that is already running replaces the old run.
+  const oldCopies = await db.programs.filter((p) => p.runCopyOf === programId).toArray();
+  const running = await db.userPrograms
+    .where('programId')
+    .anyOf(oldCopies.map((c) => c.id))
+    .filter((u) => u.status === 'active')
+    .toArray();
+  for (const r of running)
+    await db.userPrograms.update(r.id, { status: 'paused', updatedAt: nowIso() });
+  const copyId = await cloneProgram(programId, {
+    runCopyOf: programId,
+    favorite: false,
+    userRating: null,
+  });
   const up: UserProgram = {
     ...stamp({}),
-    programId,
+    programId: copyId,
     startedAt: nowIso(),
     currentWeek: 0,
     currentDay: 0,
@@ -314,4 +335,28 @@ export async function startProgram(
   };
   await db.userPrograms.add(up);
   return up.id;
+}
+
+const LOWER_PATTERNS = new Set(['squat', 'hinge', 'lunge']);
+
+/** The shared program a run came from (runs use a private copy). */
+export async function originalProgramId(programId: string): Promise<string> {
+  const p = await db.programs.get(programId);
+  return p?.runCopyOf ?? programId;
+}
+
+/** Starts the program again with training maxes raised by the configured amounts. */
+export async function startNextCycle(userProgramId: string): Promise<string> {
+  const up = await db.userPrograms.get(userProgramId);
+  if (!up) throw new Error('Program run not found');
+  const bumped: Record<string, number> = {};
+  for (const [exerciseId, kg] of Object.entries(up.trainingMaxes)) {
+    const ex = await db.exercises.get(exerciseId);
+    const bump =
+      ex && LOWER_PATTERNS.has(ex.movementPattern)
+        ? programFinish.lowerBumpKg
+        : programFinish.upperBumpKg;
+    bumped[exerciseId] = kg + bump;
+  }
+  return startProgram(await originalProgramId(up.programId), bumped);
 }

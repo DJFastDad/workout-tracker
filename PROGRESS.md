@@ -11,7 +11,8 @@ Resume here in a fresh session. Re-read the matching spec section at the start o
 - [x] 4. Programs: library, filters, detail, start with training maxes, import/export
   - 145 unit tests, 2 e2e flows pass (filter chips, search, start with training maxes, export, import, bad file, favorites)
   - Edit, New and Generate buttons arrive with milestone 9
-- [ ] 5. Workout logger
+- [x] 5. Workout logger: log, swap with scope, supersets, finish, resume, program advance, next cycle
+  - 180 unit tests, 4 e2e pass (log + reload + finish, quick workout + swap + discard)
 - [ ] 6. Tools: rest timer, wake lock, plates, warm-ups
 - [ ] 7. Progress: PRs, weekly report, calendar, bodyweight, photos, records
 - [ ] 8. Scores and analytics, auto progression

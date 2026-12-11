@@ -44,3 +44,16 @@ Choices where the specification was open. Approximate datasets are marked **(app
 - Search matches the start of any word in the title. Chips and the filters sheet share one filter state.
 - Exported programs carry definitions of custom exercises so they import on a fresh install.
 - Starting a program with percent-based sets asks for every referenced lift's training max. Suggestions come from the best recorded e1RM times 0.9.
+
+## M5: Workout logger
+
+- **Planned sets are real rows.** Starting a workout creates every set up front with `completedAt: null`. Finishing deletes the ones never done. This keeps "kill the app and resume" trivial: nothing lives only in React state.
+- **Started programs run from a private copy** (`runCopyOf`). "This and future weeks" edits change the copy, so a program shared by several runs or re-started later is never altered. Cost: a started program duplicates its rows.
+- **Weight prefill order:** auto progression suggestion, then the program target (absolute or percent of training max), then last session's matching set, then 0. A set cannot be completed at 0 weight unless the exercise is bodyweight.
+- **Bodyweight exercises** save added weight in `weightKg` and a bodyweight snapshot on the set. Records, e1RM and Strength Score use bodyweight plus added weight. If no bodyweight is set, added weight alone is used.
+- **Records are rebuilt per exercise** from all completed sets after any complete, undo, edit or delete. It is simple and always consistent with "rebuild derived data"; at personal-use volumes it is fast.
+- **Swapping after sets are done** splits the exercise: done sets stay with the old exercise, remaining planned sets move to a new card for the replacement.
+- **Weight edits propagate** only to later planned sets that still hold the old weight, so a deliberate different weight is kept.
+- **Schema v1 was edited** (added `workoutExerciseId` index on `loggedSets`) because nothing has shipped yet. From the first release, schema changes must be a new Dexie version.
+- **Rest timer** is not wired yet; it comes with M6 (`startsRest` is already in `domain/logger`).
+- Start another cycle raises each training max by `programFinish` (5 kg lower body, 2.5 kg upper body).

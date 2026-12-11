@@ -3,8 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import { Sheet } from '../components/Sheet';
 import { WeightInput } from '../components/WeightInput';
 import { startProgram, trainingMaxNeeds, type TrainingMaxNeed } from '../data/programs';
-import { db } from '../data/db';
-import { nowIso } from '../data/ids';
 import { displayWeight } from '../domain/units';
 import { useApp, useUnit } from './store';
 
@@ -39,14 +37,6 @@ export function StartSheet({
     const tm = Object.fromEntries(
       needs.map((n) => [n.exercise.id, maxes[n.exercise.id] as number]),
     );
-    // Starting a program that is already active replaces the old run.
-    const active = await db.userPrograms
-      .where('programId')
-      .equals(programId)
-      .filter((u) => u.status === 'active')
-      .toArray();
-    for (const a of active)
-      await db.userPrograms.update(a.id, { status: 'paused', updatedAt: nowIso() });
     await startProgram(programId, tm);
     toast(`${title} started`);
     onClose();

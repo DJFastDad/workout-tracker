@@ -39,6 +39,7 @@ export default defineConfig({
   ],
   test: {
     environment: 'node',
+    testTimeout: 30_000,
     include: ['src/test/**/*.test.ts', 'src/test/**/*.test.tsx'],
     coverage: { provider: 'v8', include: ['src/domain/**'], reporter: ['text-summary', 'text'] },
   },

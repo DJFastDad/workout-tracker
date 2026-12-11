@@ -75,15 +75,24 @@ describe('program data', () => {
     const upId = await startProgram(id, {});
     const up = await db.userPrograms.get(upId);
     expect(up).toMatchObject({
-      programId: id,
       status: 'active',
       currentWeek: 0,
       currentDay: 0,
       autoProgression: true,
     });
+    expect(up?.programId).not.toBe(id);
+    expect((await db.programs.get(up!.programId))?.runCopyOf).toBe(id);
+    // The copy is hidden from the library but holds the full plan.
+    expect((await listProgramItems()).some((i) => i.id === up!.programId)).toBe(false);
+    expect(await db.programDays.where('programId').equals(up!.programId).count()).toBe(24);
     const item = (await listProgramItems()).find((i) => i.id === id)!;
-    expect(item.timesRun).toBe(1);
     expect(item.lastUsedAt).not.toBeNull();
+    expect(item.timesRun).toBe(1);
+    // Starting again pauses the first run.
+    const second = await startProgram(id, {});
+    expect((await db.userPrograms.get(upId))?.status).toBe('paused');
+    expect((await db.userPrograms.get(second))?.status).toBe('active');
+    expect((await listProgramItems()).find((i) => i.id === id)?.timesRun).toBe(2);
   });
 
   it('exports and imports a program with the same content', async () => {
@@ -220,7 +229,17 @@ describe('program data', () => {
     const copy2 = (await duplicateProgram(await titleId('Bodyweight And Bands')))!;
     await startProgram(copy2, {});
     expect(await deleteProgram(copy2)).toBe('soft');
-    expect((await db.userPrograms.where('programId').equals(copy2).first())?.status).toBe('paused');
+    expect(
+      (
+        await db.userPrograms
+          .where('programId')
+          .anyOf([
+            copy2,
+            ...(await db.programs.filter((p) => p.runCopyOf === copy2).toArray()).map((p) => p.id),
+          ])
+          .first()
+      )?.status,
+    ).toBe('paused');
   });
 
   it('does not bring a deleted seed program back on a seed update', async () => {

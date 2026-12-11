@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { TabBar } from './components/TabBar';
 import { Train } from './features/Train';
 import { Programs } from './features/Programs';
 import { ProgramDetail } from './features/ProgramDetail';
 import { Toast } from './components/Toast';
+import { WorkoutScreen } from './features/Workout';
 import { Progress } from './features/Progress';
 import { SettingsScreen } from './features/Settings';
 import { useApp } from './features/store';
@@ -46,9 +47,19 @@ export function App() {
 
   return (
     <HashRouter>
-      <div className="app">
+      <Shell />
+    </HashRouter>
+  );
+}
+
+function Shell() {
+  const full = useLocation().pathname.startsWith('/workout/');
+  return (
+    <>
+      <div className={`app${full ? ' full' : ''}`}>
         <main>
           <Routes>
+            <Route path="/workout/:id" element={<WorkoutScreen />} />
             <Route path="/" element={<Train />} />
             <Route path="/programs" element={<Programs />} />
             <Route path="/programs/:id" element={<ProgramDetail />} />
@@ -56,9 +67,9 @@ export function App() {
             <Route path="/settings" element={<SettingsScreen />} />
           </Routes>
         </main>
-        <TabBar />
+        {!full && <TabBar />}
         <Toast />
       </div>
-    </HashRouter>
+    </>
   );
 }

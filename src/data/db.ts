@@ -46,7 +46,8 @@ export class LiftDB extends Dexie {
       userPrograms: 'id, programId, status',
       workouts: 'id, startedAt, userProgramId',
       workoutExercises: 'id, workoutId, exerciseId',
-      loggedSets: 'id, workoutId, exerciseId, completedAt, [exerciseId+completedAt]',
+      loggedSets:
+        'id, workoutId, workoutExerciseId, exerciseId, completedAt, [exerciseId+completedAt]',
       personalRecords: 'id, [exerciseId+recordType+repCount]',
       bodyMetrics: 'id, date',
       progressPhotos: 'id, takenAt',

@@ -70,6 +70,8 @@ export interface Program extends BaseRecord {
   seedKey?: string;
   /** Position in the bundled seed list, for the Recommended sort. */
   seedOrder?: number;
+  /** Set on the private copy a started program runs from, so edits never touch the shared original. */
+  runCopyOf?: string;
   phases?: { name: string; startWeek: number; endWeek: number }[];
 }
 
@@ -115,6 +117,9 @@ export interface UserProgram extends BaseRecord {
 export interface Workout extends BaseRecord {
   userProgramId: string | null;
   programDayId: string | null;
+  /** Program position this workout was started from, for display and for advancing. */
+  weekIndex?: number;
+  dayIndex?: number;
   name: string;
   startedAt: string;
   endedAt: string | null;
@@ -128,6 +133,11 @@ export interface WorkoutExercise extends BaseRecord {
   supersetGroup: number | null;
   swappedFromExerciseId: string | null;
   notes: string;
+  /** The program exercise this came from, used for "all future weeks" edits. */
+  programExerciseId?: string | null;
+  progressionRule?: ProgressionRule;
+  /** Why auto progression chose today's weight, shown under the exercise name. */
+  progressionNote?: string | null;
 }
 
 export interface LoggedSet extends BaseRecord {
@@ -140,9 +150,16 @@ export interface LoggedSet extends BaseRecord {
   reps: number;
   rpe: number | null;
   rir: number | null;
-  completedAt: string;
+  /** null while the set is planned but not done. */
+  completedAt: string | null;
   isPr: boolean;
   e1rmKg: number | null;
+  restSec?: number | null;
+  targetRepsMin?: number;
+  targetRepsMax?: number;
+  targetRpe?: number | null;
+  /** Bodyweight when the set was logged, used for bodyweight exercises such as pull-ups. */
+  bodyweightKg?: number | null;
 }
 
 export type RecordType = 'bestSet' | 'e1rm' | 'maxSetVolume' | 'repsAtN';

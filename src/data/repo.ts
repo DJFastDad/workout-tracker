@@ -44,7 +44,37 @@ export const settingsRepo = {
   },
 };
 
+export interface NewExercise {
+  name: string;
+  primaryMuscle: string;
+  equipment: string;
+  movementPattern?: string;
+}
+
 export const exerciseRepo = {
+  /** Creates a custom exercise. Throws on a blank or duplicate name. */
+  async createCustom(input: NewExercise): Promise<Exercise> {
+    const name = input.name.trim();
+    if (!name) throw new Error('Name the exercise first');
+    const dupe = await db.exercises
+      .filter((e) => !e.deletedAt && e.name.toLowerCase() === name.toLowerCase())
+      .first();
+    if (dupe) throw new Error('An exercise with that name already exists');
+    const row: Exercise = {
+      ...stamp({}),
+      name,
+      primaryMuscles: [input.primaryMuscle],
+      secondaryMuscles: [],
+      equipment: input.equipment,
+      movementPattern: input.movementPattern ?? 'isolation_upper',
+      strengthLift: null,
+      instructions: '',
+      isCustom: true,
+      archived: false,
+    };
+    await db.exercises.add(row);
+    return row;
+  },
   listActive: () => db.exercises.filter((e) => !e.archived && !e.deletedAt).toArray(),
   get: (id: string) => db.exercises.get(id),
 };
@@ -152,3 +182,63 @@ export async function insertProgramTree(
 }
 
 export { seedVersion };
+
+/**
+ * Copies a program with all its days, exercises and sets, keeping the same exercises.
+ * Used to give a started program its own private copy and for Duplicate.
+ */
+export async function cloneProgram(
+  programId: string,
+  extra: Partial<Program> = {},
+): Promise<string> {
+  const original = await db.programs.get(programId);
+  if (!original) throw new Error('Program not found');
+  const t = nowIso();
+  const copy: Program = {
+    ...original,
+    ...stamp({}),
+    seedKey: undefined,
+    seedOrder: undefined,
+    deletedAt: null,
+    createdAt: t,
+    updatedAt: t,
+    ...extra,
+  };
+  const days = await db.programDays.where('programId').equals(programId).toArray();
+  const dayMap = new Map<string, string>();
+  const newDays = days.map((d) => {
+    const nd = { ...d, ...stamp({}), programId: copy.id };
+    dayMap.set(d.id, nd.id);
+    return nd;
+  });
+  const pes = await db.programExercises
+    .where('programDayId')
+    .anyOf(days.map((d) => d.id))
+    .toArray();
+  const peMap = new Map<string, string>();
+  const newPes = pes.map((pe) => {
+    const n = { ...pe, ...stamp({}), programDayId: dayMap.get(pe.programDayId) as string };
+    peMap.set(pe.id, n.id);
+    return n;
+  });
+  const sets = await db.programSets
+    .where('programExerciseId')
+    .anyOf(pes.map((p) => p.id))
+    .toArray();
+  const newSets = sets.map((st) => ({
+    ...st,
+    ...stamp({}),
+    programExerciseId: peMap.get(st.programExerciseId) as string,
+  }));
+  await db.transaction(
+    'rw',
+    [db.programs, db.programDays, db.programExercises, db.programSets],
+    async () => {
+      await db.programs.add(copy);
+      await db.programDays.bulkAdd(newDays);
+      await db.programExercises.bulkAdd(newPes);
+      await db.programSets.bulkAdd(newSets);
+    },
+  );
+  return copy.id;
+}
