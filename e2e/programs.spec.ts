@@ -8,7 +8,7 @@ const nav = (page: import('@playwright/test').Page, name: string) =>
 test('programs: filter, search, start with training maxes, export and import', async ({ page }) => {
   await start(page, '/');
   await nav(page, 'Programs');
-  await expect(page.getByTestId('program-card')).toHaveCount(10);
+  await expect(page.getByTestId('program-card')).toHaveCount(11);
 
   // Chips AND across groups: Strength and 4 days.
   await page.getByRole('button', { name: 'Strength', exact: true }).click();
@@ -25,7 +25,7 @@ test('programs: filter, search, start with training maxes, export and import', a
     .click();
   await expect(page.getByRole('button', { name: 'Show 2 programs' })).toBeVisible();
   await page.getByRole('button', { name: 'Reset' }).click();
-  await expect(page.getByRole('button', { name: 'Show 10 programs' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Show 11 programs' })).toBeVisible();
   await page.getByRole('button', { name: 'Close' }).click();
 
   // Search debounces and matches word prefixes.
@@ -34,7 +34,7 @@ test('programs: filter, search, start with training maxes, export and import', a
   await page.getByRole('searchbox', { name: /search programs/i }).fill('zzz');
   await expect(page.getByTestId('programs-empty')).toBeVisible();
   await page.getByRole('searchbox', { name: /search programs/i }).fill('');
-  await expect(page.getByTestId('program-card')).toHaveCount(10);
+  await expect(page.getByTestId('program-card')).toHaveCount(11);
 
   // Open a percent-based program and start it.
   await page.getByRole('link', { name: /Upper Lower Strength/ }).click();
@@ -70,7 +70,7 @@ test('programs: filter, search, start with training maxes, export and import', a
   await page.getByRole('button', { name: 'Add to library' }).click();
   await expect(page.getByRole('heading', { name: 'Upper Lower Strength', level: 1 })).toBeVisible();
   await nav(page, 'Programs');
-  await expect(page.getByTestId('program-card')).toHaveCount(11);
+  await expect(page.getByTestId('program-card')).toHaveCount(12);
 
   // A bad file is rejected and nothing changes.
   await page.getByRole('button', { name: 'Import' }).click();
@@ -81,7 +81,7 @@ test('programs: filter, search, start with training maxes, export and import', a
   });
   await expect(page.getByRole('alert')).toContainText('Nothing was changed');
   await page.getByRole('button', { name: 'Close' }).click();
-  await expect(page.getByTestId('program-card')).toHaveCount(11);
+  await expect(page.getByTestId('program-card')).toHaveCount(12);
 
   // Favorite and rating persist; the program leaves Saved when unstarred.
   await page.getByRole('button', { name: 'Save Powerbuilding' }).click();

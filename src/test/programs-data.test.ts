@@ -32,7 +32,7 @@ beforeEach(async () => {
 describe('program data', () => {
   it('lists seed programs with stats', async () => {
     const items = await listProgramItems();
-    expect(items.length).toBe(10);
+    expect(items.length).toBe(11);
     expect(items.every((i) => i.timesRun === 0 && i.lastUsedAt === null)).toBe(true);
     const ul = items.find((i) => i.title === 'Upper Lower Strength');
     expect(ul).toMatchObject({ daysPerWeek: 4, weeks: 12, goal: 'strength' });

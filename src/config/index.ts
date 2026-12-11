@@ -14,7 +14,7 @@ export const defaults = {
   theme: 'system' as 'light' | 'dark' | 'system',
 };
 
-export const seedVersion = 1;
+export const seedVersion = 2;
 export const dbName = 'lifting-tracker';
 export const schemaVersion = 1;
 

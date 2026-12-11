@@ -1618,5 +1618,395 @@
     "movementPattern": "carry",
     "strengthLift": null,
     "instructions": "Hold the bar in the crook of your elbows against your torso. Walk with small steps and an upright posture."
+  },
+  {
+    "seedKey": "pendlay-deficit-row",
+    "name": "Pendlay Deficit Row",
+    "primaryMuscles": ["upper_back", "lats"],
+    "secondaryMuscles": ["biceps", "rear_delts", "lower_back"],
+    "equipment": "barbell",
+    "movementPattern": "horizontal_pull",
+    "strengthLift": null,
+    "instructions": "Stand on a bumper plate and set the bar on the floor. Row from a flat back, touching your stomach or chest, and return the bar to the floor between reps."
+  },
+  {
+    "seedKey": "snatch-grip-rdl",
+    "name": "Snatch-Grip RDL",
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["lower_back", "upper_back", "traps"],
+    "equipment": "barbell",
+    "movementPattern": "hinge",
+    "strengthLift": null,
+    "instructions": "Take a wide snatch grip, soften the knees and push your hips back. Lower the bar along your legs until you feel a deep hamstring stretch, then stand tall."
+  },
+  {
+    "seedKey": "cable-overhead-rope-extension",
+    "name": "Overhead Cable Triceps Extension (Rope)",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Face away from a high pulley with a rope. Keep your elbows pointed forward, lower the rope behind your head for a stretch, then extend fully."
+  },
+  {
+    "seedKey": "chest-supported-t-bar-row",
+    "name": "Chest-Supported T-Bar Row",
+    "primaryMuscles": ["upper_back", "lats"],
+    "secondaryMuscles": ["rear_delts", "biceps"],
+    "equipment": "machine",
+    "movementPattern": "horizontal_pull",
+    "strengthLift": null,
+    "instructions": "Lie chest-down on the pad and row the handles with your elbows at about 45°. Squeeze your shoulder blades together at the top."
+  },
+  {
+    "seedKey": "cable-rope-hammer-curl",
+    "name": "Cable Rope Hammer Curl",
+    "primaryMuscles": ["biceps", "forearms"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Hold a rope on a low pulley with palms facing in. Curl up and squeeze the rope, then lower under control."
+  },
+  {
+    "seedKey": "concentration-cable-curl",
+    "name": "Concentration Cable Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Sit and brace your elbow against your thigh. Curl a low cable handle up, squeeze, and lower slowly."
+  },
+  {
+    "seedKey": "hammer-preacher-curl",
+    "name": "Hammer Preacher Curl",
+    "primaryMuscles": ["biceps", "forearms"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Rest your upper arms on a preacher pad and curl with a neutral grip. Lower slowly to a full stretch."
+  },
+  {
+    "seedKey": "dumbbell-preacher-curl",
+    "name": "Dumbbell Preacher Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Rest your upper arm on a preacher pad and curl one dumbbell at a time. Lower slowly to a full stretch."
+  },
+  {
+    "seedKey": "neutral-grip-lat-pulldown",
+    "name": "Neutral-Grip Lat Pulldown",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["biceps", "upper_back"],
+    "equipment": "cable",
+    "movementPattern": "vertical_pull",
+    "strengthLift": null,
+    "instructions": "Use a neutral-grip handle held slightly out in front of you. Pull your elbows down and focus on feeling your lats work."
+  },
+  {
+    "seedKey": "dual-handle-lat-pulldown",
+    "name": "Dual-Handle Lat Pulldown",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["biceps", "upper_back"],
+    "equipment": "cable",
+    "movementPattern": "vertical_pull",
+    "strengthLift": null,
+    "instructions": "Use two separate handles. Lean back slightly, drive your elbows down and squeeze your shoulder blades together."
+  },
+  {
+    "seedKey": "wide-grip-pull-up",
+    "name": "Wide-Grip Pull-Up",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["biceps", "upper_back"],
+    "equipment": "bodyweight",
+    "movementPattern": "vertical_pull",
+    "strengthLift": null,
+    "instructions": "Take an overhand grip about 1.5x shoulder width. Pull your chest toward the bar and lower with a slow 2-3 second negative."
+  },
+  {
+    "seedKey": "lean-back-lat-pulldown",
+    "name": "Lean-Back Lat Pulldown",
+    "primaryMuscles": ["lats", "upper_back"],
+    "secondaryMuscles": ["biceps", "rear_delts"],
+    "equipment": "cable",
+    "movementPattern": "vertical_pull",
+    "strengthLift": null,
+    "instructions": "Start upright, then lean back about 15-30° as you pull the bar to your chest. Control the weight on the way up."
+  },
+  {
+    "seedKey": "lean-back-machine-pulldown",
+    "name": "Lean-Back Machine Pulldown",
+    "primaryMuscles": ["lats", "upper_back"],
+    "secondaryMuscles": ["biceps", "rear_delts"],
+    "equipment": "machine",
+    "movementPattern": "vertical_pull",
+    "strengthLift": null,
+    "instructions": "Lean back slightly and pull the handles down to your chest. Control the weight on the way up."
+  },
+  {
+    "seedKey": "cable-crossover-ladder",
+    "name": "Cable Crossover Ladder",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front_delts"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Do crossovers with the cables low on the first set, mid-height on the second and high on the third. Bring your hands together in front of you and squeeze your chest."
+  },
+  {
+    "seedKey": "high-cable-lateral-raise",
+    "name": "High-Cable Lateral Raise",
+    "primaryMuscles": ["side_delts"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Stand beside a high pulley and raise the handle out to the side. Squeeze your lateral delt to move the weight."
+  },
+  {
+    "seedKey": "high-cable-cuffed-lateral-raise",
+    "name": "High-Cable Cuffed Lateral Raise",
+    "primaryMuscles": ["side_delts"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Attach a cuff to your wrist and raise your arm out to the side from a high pulley. Squeeze your lateral delt to move the weight."
+  },
+  {
+    "seedKey": "lean-in-dumbbell-lateral-raise",
+    "name": "Lean-In Dumbbell Lateral Raise",
+    "primaryMuscles": ["side_delts"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Hold a support with one hand and lean away from it. Raise the dumbbell out to the side and lower slowly."
+  },
+  {
+    "seedKey": "dumbbell-skull-crusher",
+    "name": "Dumbbell Skull Crusher",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Lie on a bench and lower the dumbbells toward your head by bending your elbows. Extend back up without flaring your elbows."
+  },
+  {
+    "seedKey": "bayesian-cable-curl",
+    "name": "Bayesian Cable Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Face away from a low pulley with your arm behind your torso. Curl the handle up and keep the biceps stretched at the bottom."
+  },
+  {
+    "seedKey": "seated-super-bayesian-curl",
+    "name": "Seated Super-Bayesian High Cable Curl",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Sit facing away from a high pulley with your arm behind you. Curl the handle forward and squeeze, then lower under control."
+  },
+  {
+    "seedKey": "reverse-nordic",
+    "name": "Reverse Nordic",
+    "primaryMuscles": ["quads"],
+    "secondaryMuscles": [],
+    "equipment": "bodyweight",
+    "movementPattern": "isolation_lower",
+    "strengthLift": null,
+    "instructions": "Kneel with your hips forward and lean back slowly as far as you can control. Pull yourself back up using your quads."
+  },
+  {
+    "seedKey": "leg-press-calf-press",
+    "name": "Leg Press Calf Press",
+    "primaryMuscles": ["calves"],
+    "secondaryMuscles": [],
+    "equipment": "machine",
+    "movementPattern": "isolation_lower",
+    "strengthLift": null,
+    "instructions": "On the leg press, place the balls of your feet low on the platform. Press through your toes, pause at the top, and lower to a full stretch."
+  },
+  {
+    "seedKey": "decline-weighted-crunch",
+    "name": "Decline Weighted Crunch",
+    "primaryMuscles": ["abs"],
+    "secondaryMuscles": [],
+    "equipment": "bodyweight",
+    "movementPattern": "core",
+    "strengthLift": null,
+    "instructions": "Lie on a decline bench holding a weight at your chest. Curl your ribcage toward your hips and lower slowly."
+  },
+  {
+    "seedKey": "machine-shrug",
+    "name": "Machine Shrug",
+    "primaryMuscles": ["traps"],
+    "secondaryMuscles": ["forearms"],
+    "equipment": "machine",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Shrug straight up toward your ears and pause briefly at the top. Lower to a full stretch."
+  },
+  {
+    "seedKey": "cable-paused-shrug-in",
+    "name": "Cable Paused Shrug-In",
+    "primaryMuscles": ["traps"],
+    "secondaryMuscles": ["upper_back"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Shrug up and slightly in. Pause 1-2 seconds at the top, then lower to a stretch and pause again."
+  },
+  {
+    "seedKey": "cable-shoulder-press",
+    "name": "Cable Shoulder Press",
+    "primaryMuscles": ["front_delts", "side_delts"],
+    "secondaryMuscles": ["triceps"],
+    "equipment": "cable",
+    "movementPattern": "vertical_press",
+    "strengthLift": null,
+    "instructions": "Sit between two low pulleys and press the handles overhead. Lower until your elbows pass 90°."
+  },
+  {
+    "seedKey": "lying-leg-raise",
+    "name": "Lying Leg Raise",
+    "primaryMuscles": ["abs"],
+    "secondaryMuscles": [],
+    "equipment": "bodyweight",
+    "movementPattern": "core",
+    "strengthLift": null,
+    "instructions": "Lie on your back with your lower back pressed into the floor. Raise your legs slowly and lower them under control."
+  },
+  {
+    "seedKey": "modified-candlestick",
+    "name": "Modified Candlestick",
+    "primaryMuscles": ["abs"],
+    "secondaryMuscles": [],
+    "equipment": "bodyweight",
+    "movementPattern": "core",
+    "strengthLift": null,
+    "instructions": "Lie on your back and lift your hips toward the ceiling by curling your pelvis. Lower slowly without arching your lower back."
+  },
+  {
+    "seedKey": "cable-triceps-kickback",
+    "name": "Cable Triceps Kickback",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Hinge forward or stand upright with a low cable handle. Extend your arm behind you so your shoulder ends behind your torso."
+  },
+  {
+    "seedKey": "smith-static-lunge",
+    "name": "Smith Machine Static Lunge",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings"],
+    "equipment": "smith",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Stand in a split stance under the bar. Lower straight down and press back up, keeping most of your weight on the front leg."
+  },
+  {
+    "seedKey": "smith-static-lunge-elevated",
+    "name": "Smith Machine Static Lunge w/ Elevated Front Foot",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings"],
+    "equipment": "smith",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Put your front foot on a small box in a split stance under the bar. Lower straight down and press back up, minimizing help from the back leg."
+  },
+  {
+    "seedKey": "dumbbell-static-lunge",
+    "name": "Dumbbell Static Lunge",
+    "primaryMuscles": ["quads", "glutes"],
+    "secondaryMuscles": ["hamstrings"],
+    "equipment": "dumbbell",
+    "movementPattern": "lunge",
+    "strengthLift": null,
+    "instructions": "Stand in a split stance holding dumbbells. Lower straight down and press back up without stepping."
+  },
+  {
+    "seedKey": "cable-hip-abduction",
+    "name": "Cable Hip Abduction",
+    "primaryMuscles": ["glutes"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_lower",
+    "strengthLift": null,
+    "instructions": "Attach an ankle cuff to a low pulley. Move your leg out to the side under control, then return slowly."
+  },
+  {
+    "seedKey": "glute-ham-raise",
+    "name": "Glute-Ham Raise",
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["lower_back"],
+    "equipment": "bodyweight",
+    "movementPattern": "hinge",
+    "strengthLift": null,
+    "instructions": "Lock your feet in the machine. Lower your torso under control, then curl back up using your hamstrings and glutes."
+  },
+  {
+    "seedKey": "cable-rear-delt-flye-45",
+    "name": "1-Arm 45° Cable Rear Delt Flye",
+    "primaryMuscles": ["rear_delts"],
+    "secondaryMuscles": ["upper_back"],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Set the cable and pull one handle out and back at about 45°. Pause 1-2 seconds in the squeeze and contract your rear delts hard."
+  },
+  {
+    "seedKey": "swiss-ball-rollout",
+    "name": "Swiss Ball Rollout",
+    "primaryMuscles": ["abs"],
+    "secondaryMuscles": ["lats"],
+    "equipment": "bodyweight",
+    "movementPattern": "core",
+    "strengthLift": null,
+    "instructions": "Kneel with your forearms on a Swiss ball. Roll forward under control, then pull back using your abs."
+  },
+  {
+    "seedKey": "long-lever-plank",
+    "name": "Long-Lever Plank",
+    "primaryMuscles": ["abs"],
+    "secondaryMuscles": ["front_delts"],
+    "equipment": "bodyweight",
+    "movementPattern": "core",
+    "strengthLift": null,
+    "instructions": "Hold a plank with your elbows ahead of your shoulders. Keep your ribs down and your body in a straight line."
+  },
+  {
+    "seedKey": "katana-triceps-extension",
+    "name": "Katana Triceps Extension",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "movementPattern": "isolation_upper",
+    "strengthLift": null,
+    "instructions": "Face away from a low cable with the handle behind your head. Extend your arm up and across, keeping the elbow in place."
+  },
+  {
+    "seedKey": "incline-machine-press",
+    "name": "45° Incline Machine Press",
+    "primaryMuscles": ["chest", "front_delts"],
+    "secondaryMuscles": ["triceps"],
+    "equipment": "machine",
+    "movementPattern": "horizontal_press",
+    "strengthLift": null,
+    "instructions": "Set the seat so the handles line up with your upper chest. Press up and forward, then lower under control."
   }
 ]

@@ -109,6 +109,13 @@ export function validateProgramTree(t: unknown, knownExercises?: Set<string>): s
         bad(`${w}: unknown exercise ${ex.exercise}`);
       if (ex.supersetGroup !== null && !isNum(ex.supersetGroup)) bad(`${w}: bad supersetGroup`);
       if (!isStr(ex.notes)) bad(`${w}: notes must be text`);
+      if (ex.alternatives !== undefined) {
+        if (!Array.isArray(ex.alternatives) || !ex.alternatives.every((a) => isStr(a) && a.trim()))
+          bad(`${w}: alternatives must be a list of exercise names`);
+        else if (knownExercises)
+          for (const a of ex.alternatives as string[])
+            if (!knownExercises.has(a)) bad(`${w}: unknown alternative ${a}`);
+      }
       const rule = ex.progressionRule;
       if (!isObj(rule) || !inList(PROGRESSION_TYPES, rule.type)) bad(`${w}: bad progressionRule`);
       if (!Array.isArray(ex.sets) || ex.sets.length === 0)

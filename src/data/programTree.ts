@@ -19,6 +19,8 @@ export interface TreeExercise {
   supersetGroup: number | null;
   notes: string;
   progressionRule: ProgressionRule;
+  /** Suggested swaps, as seedKeys or custom exercise names. */
+  alternatives?: string[];
   sets: TreeSet[];
 }
 

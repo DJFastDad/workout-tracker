@@ -25,9 +25,9 @@ The app must be served over HTTPS to install (localhost does not work from a pho
 
 ## What is in it
 
-- Programs: 10 original built-in programs, filters, favorites, ratings, notes, start on a date, progress through weeks and days, JSON import and export.
+- Programs: 10 original built-in programs plus the Bodybuilding Transformation System (Beginner), with two program-prescribed alternatives per exercise, filters, favorites, ratings, notes, start on a date, progress through weeks and days, JSON import and export.
 - Builder and generator: build a program week by week, or generate one from goal, experience, days, time and equipment.
-- Workout logger: planned sets, previous-session values, set types, supersets, swaps, rest timer, warm-up suggestions, plate calculator, records detected as you log.
+- Workout logger: planned sets, previous-session values, set types, supersets, swaps (from your program's alternatives or similar exercises), rest timer, warm-up suggestions, plate calculator, records detected as you log.
 - Progress: record board, weekly report, history calendar, bodyweight, photos (stored on the device), per-exercise charts, Strength Score, Muscle Tracker, Training Trends, Year in review.
 - Settings: units, theme, plate inventory, increments, backup and restore (merge or replace), CSV export, erase all.
 - Share images (workout, record, year in review) are drawn on the device as PNG files. Nothing is uploaded.

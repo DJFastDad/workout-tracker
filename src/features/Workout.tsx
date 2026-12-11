@@ -109,6 +109,12 @@ export function WorkoutScreen() {
     return out;
   }, []);
 
+  const programAlts = useLiveQuery(async () => {
+    const out: Record<string, string[]> = {};
+    for (const pe of await db.programExercises.toArray())
+      if (pe.alternatives?.length) out[pe.id] = pe.alternatives;
+    return out;
+  }, []);
   const allExercises = useLiveQuery(() => db.exercises.filter((e) => !e.deletedAt).toArray(), []);
   const [now, setNow] = useState(() => Date.now());
   const [activeId, setActiveId] = useState<string | null>(null);
@@ -228,6 +234,21 @@ export function WorkoutScreen() {
         1000,
     ),
   );
+
+  const prescribedFor = (c: WorkoutCard | undefined): Exercise[] => {
+    if (!c || !allExercises || !programAlts) return [];
+    const ids = [
+      ...(c.we.programExerciseId ? (programAlts[c.we.programExerciseId] ?? []) : []),
+      ...(c.we.swappedFromExerciseId ? [c.we.swappedFromExerciseId] : []),
+    ];
+    const byId = new Map(allExercises.map((e) => [e.id, e]));
+    return [...new Set(ids)]
+      .filter((x) => x !== c.exercise.id)
+      .flatMap((x) => {
+        const e = byId.get(x);
+        return e && !e.archived ? [e] : [];
+      });
+  };
 
   const menuCard = cards.find((c) => c.we.id === menuFor) ?? null;
   const alternatives = (c: WorkoutCard | undefined): Exercise[] =>
@@ -435,6 +456,11 @@ export function WorkoutScreen() {
           suggested={
             picker.mode === 'swap'
               ? alternatives(cards.find((c) => c.we.id === picker.weId))
+              : undefined
+          }
+          prescribed={
+            picker.mode === 'swap'
+              ? prescribedFor(cards.find((c) => c.we.id === picker.weId))
               : undefined
           }
           onClose={() => setPicker(null)}

@@ -80,7 +80,7 @@ test('backup, CSV, erase and restore round trip', async ({ page }) => {
   await page.getByRole('button', { name: 'Erase everything' }).click();
   await expect(page.getByTestId('first-run')).toBeVisible();
   await page.getByTestId('first-run').locator('button.link').click();
-  await expect(page.getByTestId('program-card')).toHaveCount(10); // re-seeded
+  await expect(page.getByTestId('program-card')).toHaveCount(11); // re-seeded
   await nav(page, 'Train');
   await expect(page.getByText('Recent')).toHaveCount(0);
 

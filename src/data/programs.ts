@@ -51,6 +51,8 @@ export interface DetailExercise {
   pe: ProgramExercise;
   exercise: Exercise;
   sets: ProgramSet[];
+  /** Exercises the program suggests as swaps. */
+  alternatives: Exercise[];
 }
 export interface DetailDay {
   day: ProgramDay;
@@ -101,6 +103,10 @@ export async function getProgramDetail(programId: string): Promise<ProgramDetail
             pe,
             exercise,
             sets: (setsByPe.get(pe.id) ?? []).sort((a, b) => a.setIndex - b.setIndex),
+            alternatives: (pe.alternatives ?? []).flatMap((id) => {
+              const alt = exercises.get(id);
+              return alt ? [alt] : [];
+            }),
           },
         ];
       }),
@@ -128,8 +134,9 @@ export async function exportProgramTree(programId: string): Promise<ProgramTree 
     dayIndex: day.dayIndex,
     name: day.name,
     ...(day.notes ? { notes: day.notes } : {}),
-    exercises: exercises.map(({ pe, exercise, sets }) => ({
+    exercises: exercises.map(({ pe, exercise, sets, alternatives }) => ({
       exercise: keyOf(exercise),
+      ...(alternatives.length ? { alternatives: alternatives.map(keyOf) } : {}),
       supersetGroup: pe.supersetGroup,
       notes: pe.notes,
       progressionRule: pe.progressionRule,

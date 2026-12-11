@@ -202,10 +202,15 @@ export function ProgramDetail() {
                   <strong>{day.name}</strong>
                   {day.notes && <p className="muted">{day.notes}</p>}
                   <ul className="exlist">
-                    {exercises.map(({ pe, exercise, sets }) => (
+                    {exercises.map(({ pe, exercise, sets, alternatives }) => (
                       <li key={pe.id}>
                         <Link to={`/progress/exercise/${exercise.id}`}>{exercise.name}</Link>{' '}
                         <span className="muted">{summarizeSets(sets)}</span>
+                        {alternatives.length > 0 && (
+                          <div className="muted" data-testid="pe-alternatives">
+                            Alternatives: {alternatives.map((a) => a.name).join(', ')}
+                          </div>
+                        )}
                       </li>
                     ))}
                   </ul>

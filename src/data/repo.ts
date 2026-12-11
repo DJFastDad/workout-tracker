@@ -124,6 +124,26 @@ async function buildRows(
   };
 
   const newExercises: Exercise[] = [];
+  const resolveExercise = (name: string): string => {
+    const found = bySeed.get(name) ?? byName.get(name.toLowerCase());
+    if (found) return found;
+    const def = tree.customExercises?.find((c) => c.name.toLowerCase() === name.toLowerCase());
+    const custom: Exercise = {
+      ...stamp({}),
+      name,
+      primaryMuscles: def?.primaryMuscles ?? [],
+      secondaryMuscles: def?.secondaryMuscles ?? [],
+      equipment: def?.equipment ?? 'bodyweight',
+      movementPattern: def?.movementPattern ?? 'isolation_upper',
+      strengthLift: null,
+      instructions: '',
+      isCustom: true,
+      archived: false,
+    };
+    newExercises.push(custom);
+    byName.set(name.toLowerCase(), custom.id);
+    return custom.id;
+  };
   const days: ProgramDay[] = [];
   const progExercises: ProgramExercise[] = [];
   const sets: ProgramSet[] = [];
@@ -138,27 +158,7 @@ async function buildRows(
     };
     days.push(d);
     day.exercises.forEach((ex, order) => {
-      let exerciseId = bySeed.get(ex.exercise) ?? byName.get(ex.exercise.toLowerCase());
-      if (!exerciseId) {
-        const def = tree.customExercises?.find(
-          (c) => c.name.toLowerCase() === ex.exercise.toLowerCase(),
-        );
-        const custom: Exercise = {
-          ...stamp({}),
-          name: ex.exercise,
-          primaryMuscles: def?.primaryMuscles ?? [],
-          secondaryMuscles: def?.secondaryMuscles ?? [],
-          equipment: def?.equipment ?? 'bodyweight',
-          movementPattern: def?.movementPattern ?? 'isolation_upper',
-          strengthLift: null,
-          instructions: '',
-          isCustom: true,
-          archived: false,
-        };
-        newExercises.push(custom);
-        byName.set(custom.name.toLowerCase(), custom.id);
-        exerciseId = custom.id;
-      }
+      const exerciseId = resolveExercise(ex.exercise);
       const pe = {
         ...stamp({}),
         programDayId: d.id,
@@ -167,6 +167,9 @@ async function buildRows(
         supersetGroup: ex.supersetGroup,
         notes: ex.notes,
         progressionRule: ex.progressionRule,
+        ...(ex.alternatives?.length
+          ? { alternatives: ex.alternatives.map(resolveExercise).filter((id) => id !== exerciseId) }
+          : {}),
       };
       progExercises.push(pe);
       ex.sets.forEach((s, setIndex) =>

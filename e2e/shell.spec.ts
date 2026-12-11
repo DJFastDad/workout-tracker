@@ -19,7 +19,7 @@ test('shell loads, seeds once, and reloads offline', async ({ page, context }) =
     .getByRole('navigation', { name: 'Main' })
     .getByRole('link', { name: 'Programs' })
     .click();
-  await expect(page.getByTestId('program-card')).toHaveCount(10);
+  await expect(page.getByTestId('program-card')).toHaveCount(11);
 
   await context.setOffline(true);
   await page.reload();

@@ -14,15 +14,19 @@ interface Props {
   onClose: () => void;
   /** Exercises shown first and labelled, for example swap alternatives. */
   suggested?: Exercise[];
+  /** The program's own alternatives for this exercise, shown above everything else. */
+  prescribed?: Exercise[];
 }
 
 /** Searchable exercise list with a muscle filter and an inline way to add a custom exercise. */
-export function ExercisePicker({ heading, onPick, onClose, suggested }: Props) {
+export function ExercisePicker({ heading, onPick, onClose, suggested, prescribed }: Props) {
   const all = useLiveQuery(
     () => db.exercises.filter((e) => !e.archived && !e.deletedAt).toArray(),
     [],
   );
   const [q, setQ] = useState('');
+  const prescribedIds = new Set((prescribed ?? []).map((e) => e.id));
+  const similar = (suggested ?? []).filter((e) => !prescribedIds.has(e.id));
   const [muscle, setMuscle] = useState<string | null>(null);
   const [adding, setAdding] = useState(false);
   const [name, setName] = useState('');
@@ -104,11 +108,21 @@ export function ExercisePicker({ heading, onPick, onClose, suggested }: Props) {
               </Chip>
             ))}
           </div>
-          {suggested && suggested.length > 0 && !q && !muscle && (
+          {prescribed && prescribed.length > 0 && !q && !muscle && (
+            <>
+              <p className="phase">From your program</p>
+              <ul className="picklist" data-testid="picker-prescribed">
+                {prescribed.map((e) => (
+                  <PickRow key={e.id} e={e} onPick={onPick} />
+                ))}
+              </ul>
+            </>
+          )}
+          {similar.length > 0 && !q && !muscle && (
             <>
               <p className="phase">Similar exercises</p>
               <ul className="picklist">
-                {suggested.map((e) => (
+                {similar.map((e) => (
                   <PickRow key={e.id} e={e} onPick={onPick} />
                 ))}
               </ul>

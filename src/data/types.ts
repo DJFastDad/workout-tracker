@@ -93,6 +93,8 @@ export interface ProgramExercise extends BaseRecord {
   supersetGroup: number | null;
   notes: string;
   progressionRule: ProgressionRule;
+  /** Exercise ids the program suggests as swaps for this exercise. */
+  alternatives?: string[];
 }
 
 export interface ProgramSet extends BaseRecord {
